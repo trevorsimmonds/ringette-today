@@ -1,6 +1,6 @@
 {
  "source": "https://membres.ringuette-quebec.qc.ca/cedules_liste_web.asp",
- "updatedAt": "2026-11-25T19:22:37.986Z",
+ "updatedAt": "2026-11-28T23:43:56.537Z",
  "leagues": [
   {
    "id": 104,
@@ -1046,7 +1046,11 @@
    "arena": "Jim Durell Peplinski",
    "home": "Ottawa",
    "away": "West Ottawa",
-   "detailId": 23416
+   "detailId": 23416,
+   "score": {
+    "away": 3,
+    "home": 2
+   }
   },
   {
    "num": 2031,
