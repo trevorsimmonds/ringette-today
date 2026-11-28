@@ -1,6 +1,6 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-11-28T18:52:51.300Z",
+ "updatedAt": "2026-11-28T21:51:22.935Z",
  "today": "2026-11-28",
  "tournaments": [
   {
@@ -2114,7 +2114,10 @@
       "name": "BKRA",
       "id": 101414
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 7
+     }
     },
     {
      "num": null,
@@ -2132,7 +2135,10 @@
       "name": "Ottawa",
       "id": 102994
      },
-     "score": null
+     "score": {
+      "away": 8,
+      "home": 1
+     }
     },
     {
      "num": null,
@@ -2150,7 +2156,10 @@
       "name": "Ottawa-Killough",
       "id": 102859
      },
-     "score": null
+     "score": {
+      "away": 7,
+      "home": 4
+     }
     },
     {
      "num": null,
@@ -2168,7 +2177,10 @@
       "name": "CORA-Lugtigheid",
       "id": 102749
      },
-     "score": null
+     "score": {
+      "away": 10,
+      "home": 4
+     }
     },
     {
      "num": null,
@@ -2186,7 +2198,10 @@
       "name": "Laval",
       "id": 103231
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 9
+     }
     },
     {
      "num": null,
@@ -2204,7 +2219,10 @@
       "name": "Roussillon",
       "id": 104013
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 7
+     }
     },
     {
      "num": null,
@@ -2222,7 +2240,10 @@
       "name": "GCRA-Beauchamp",
       "id": 103223
      },
-     "score": null
+     "score": {
+      "away": 10,
+      "home": 0
+     }
     },
     {
      "num": null,
@@ -2244,7 +2265,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 7
+     }
     },
     {
      "num": null,
@@ -2284,7 +2308,10 @@
       "name": "Deux-Montagnes",
       "id": 103401
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 4
+     }
     },
     {
      "num": null,
@@ -2302,7 +2329,10 @@
       "name": "CRTR-Stephane",
       "id": 101369
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 0
+     }
     },
     {
      "num": null,
@@ -2320,7 +2350,10 @@
       "name": "Laval",
       "id": 103259
      },
-     "score": null
+     "score": {
+      "away": 6,
+      "home": 7
+     }
     },
     {
      "num": null,
@@ -3199,12 +3232,16 @@
      "time": "09:00",
      "arena": "BB Annex",
      "away": {
-      "name": "Demi-finale Groupe B Pos. 2",
-      "id": null
+      "name": "CORA-Lemire",
+      "id": 102837,
+      "round": "Demi-finale",
+      "slot": "Groupe B Pos. 2"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 1",
-      "id": null
+      "name": "BKRA-Red",
+      "id": 103487,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
@@ -3289,12 +3326,16 @@
      "time": "10:00",
      "arena": "BB Annex",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
+      "name": "WORA-Lagrois",
+      "id": 103019,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
      "home": {
-      "name": "Demi-finale Groupe B Pos. 1",
-      "id": null
+      "name": "Metcalfe",
+      "id": 102153,
+      "round": "Demi-finale",
+      "slot": "Groupe B Pos. 1"
      },
      "score": null
     },
@@ -3509,8 +3550,10 @@
       "id": null
      },
      "home": {
-      "name": "Finale Gagnant match NOVC09",
-      "id": null
+      "name": "Lévis-2",
+      "id": 103807,
+      "round": "Finale",
+      "slot": "Gagnant match NOVC09"
      },
      "score": null
     },
