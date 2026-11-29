@@ -1,7 +1,7 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-11-29T03:12:50.364Z",
- "today": "2026-11-28",
+ "updatedAt": "2026-11-29T07:17:25.975Z",
+ "today": "2026-11-29",
  "tournaments": [
   {
    "id": 23669,
@@ -2936,7 +2936,10 @@
       "name": "Ladies-2",
       "id": 104715
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 4
+     }
     },
     {
      "num": null,
@@ -2975,7 +2978,10 @@
       "name": "PCRA-B2",
       "id": 103751
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 6
+     }
     },
     {
      "num": null,
@@ -2993,7 +2999,10 @@
       "name": "PCRA-B1",
       "id": 101373
      },
-     "score": null
+     "score": {
+      "away": 0,
+      "home": 8
+     }
     },
     {
      "num": null,
@@ -3011,7 +3020,10 @@
       "name": "Saint-Laurent",
       "id": 103944
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 6
+     }
     },
     {
      "num": null,
@@ -3029,7 +3041,10 @@
       "name": "La Capitale-A4",
       "id": 102024
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 1
+     }
     },
     {
      "num": null,
@@ -3047,7 +3062,10 @@
       "name": "La Capitale-Belleville",
       "id": 102259
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 8
+     }
     },
     {
      "num": null,
@@ -3065,7 +3083,10 @@
       "name": "MER",
       "id": 102228
      },
-     "score": null
+     "score": {
+      "away": 0,
+      "home": 2
+     }
     },
     {
      "num": null,
@@ -3098,12 +3119,16 @@
      "time": "07:00",
      "arena": "BB Annex",
      "away": {
-      "name": "Quart de finale Groupe C Pos. 2",
-      "id": null
+      "name": "Roussillon",
+      "id": 104013,
+      "round": "Quart de finale",
+      "slot": "Groupe C Pos. 2"
      },
      "home": {
-      "name": "Quart de finale Groupe B Pos. 2",
-      "id": null
+      "name": "Metcalfe-Cyrenne",
+      "id": 102136,
+      "round": "Quart de finale",
+      "slot": "Groupe B Pos. 2"
      },
      "score": null
     },
@@ -3178,12 +3203,16 @@
      "time": "08:00",
      "arena": "BB Annex",
      "away": {
-      "name": "Demi-finale Groupe C Pos. 1",
-      "id": null
+      "name": "Lévis-2",
+      "id": 103818,
+      "round": "Demi-finale",
+      "slot": "Groupe C Pos. 1"
      },
      "home": {
-      "name": "Demi-finale Groupe B Pos. 1",
-      "id": null
+      "name": "Laval",
+      "id": 102785,
+      "round": "Demi-finale",
+      "slot": "Groupe B Pos. 1"
      },
      "score": null
     },
@@ -3462,8 +3491,10 @@
       "id": null
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 1",
-      "id": null
+      "name": "Saint-Laurent",
+      "id": 103972,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
@@ -3516,12 +3547,16 @@
      "time": "11:00",
      "arena": "Ray Bourque B",
      "away": {
-      "name": "Demi-finale Groupe B Pos. 2",
-      "id": null
+      "name": "Roussillon-1",
+      "id": 102010,
+      "round": "Demi-finale",
+      "slot": "Groupe B Pos. 2"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 1",
-      "id": null
+      "name": "PCRA",
+      "id": 101375,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
@@ -3594,12 +3629,16 @@
      "time": "12:00",
      "arena": "Ray Bourque B",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
+      "name": "Saint-Laurent",
+      "id": 104543,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
      "home": {
-      "name": "Demi-finale Groupe B Pos. 1",
-      "id": null
+      "name": "La Capitale-Belleville",
+      "id": 102259,
+      "round": "Demi-finale",
+      "slot": "Groupe B Pos. 1"
      },
      "score": null
     },
@@ -3786,12 +3825,16 @@
      "time": "15:00",
      "arena": "Ray Bourque A",
      "away": {
-      "name": "Finale Groupe A Pos. 2",
-      "id": null
+      "name": "MER",
+      "id": 102228,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 2"
      },
      "home": {
-      "name": "Finale Groupe A Pos. 1",
-      "id": null
+      "name": "Saint-Laurent",
+      "id": 103944,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
