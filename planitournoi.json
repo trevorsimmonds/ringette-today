@@ -1,6 +1,6 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-11-29T00:32:06.686Z",
+ "updatedAt": "2026-11-29T03:12:50.364Z",
  "today": "2026-11-28",
  "tournaments": [
   {
@@ -826,7 +826,7 @@
       "id": 103912
      },
      "score": {
-      "away": 13,
+      "away": 12,
       "home": 5
      }
     },
@@ -2529,7 +2529,10 @@
       "round": "Quart de finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 6
+     }
     },
     {
      "num": null,
@@ -2593,7 +2596,10 @@
       "name": "PCRA",
       "id": 101391
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 3
+     }
     },
     {
      "num": null,
@@ -2611,7 +2617,10 @@
       "name": "Lévis-2",
       "id": 103818
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 6
+     }
     },
     {
      "num": null,
@@ -2629,7 +2638,10 @@
       "name": "PCRA-B2",
       "id": 104537
      },
-     "score": null
+     "score": {
+      "away": 7,
+      "home": 2
+     }
     },
     {
      "num": null,
@@ -2672,7 +2684,10 @@
       "round": "Quart de finale",
       "slot": "Groupe B Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 10
+     }
     },
     {
      "num": null,
@@ -2711,7 +2726,10 @@
       "name": "PCRA",
       "id": 103907
      },
-     "score": null
+     "score": {
+      "away": 0,
+      "home": 6
+     }
     },
     {
      "num": null,
@@ -2729,7 +2747,10 @@
       "name": "BKRA",
       "id": 102361
      },
-     "score": null
+     "score": {
+      "away": 7,
+      "home": 4
+     }
     },
     {
      "num": null,
@@ -2747,7 +2768,10 @@
       "name": "PCRA-B3",
       "id": 101336
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 7
+     }
     },
     {
      "num": null,
@@ -2765,7 +2789,10 @@
       "name": "GAARA-Dino Mights",
       "id": 102033
      },
-     "score": null
+     "score": {
+      "away": 0,
+      "home": 7
+     }
     },
     {
      "num": null,
@@ -2783,7 +2810,10 @@
       "name": "4Cités",
       "id": 104046
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 1
+     }
     },
     {
      "num": null,
@@ -2801,7 +2831,10 @@
       "name": "PCRA",
       "id": 101394
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 1
+     }
     },
     {
      "num": null,
@@ -2819,7 +2852,10 @@
       "name": "WORA-Lachapelle",
       "id": 103017
      },
-     "score": null
+     "score": {
+      "away": 0,
+      "home": 7
+     }
     },
     {
      "num": null,
@@ -2837,7 +2873,10 @@
       "name": "Montréal Nord-B4",
       "id": 102070
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 8
+     }
     },
     {
      "num": null,
@@ -2855,7 +2894,10 @@
       "name": "GAARA-South Side Snipers",
       "id": 101402
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 2
+     }
     },
     {
      "num": null,
@@ -2873,7 +2915,10 @@
       "name": "Thetford Mines",
       "id": 102286
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 4
+     }
     },
     {
      "num": null,
@@ -2909,7 +2954,10 @@
       "name": "Roussillon-1",
       "id": 102010
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 5
+     }
     },
     {
      "num": null,
@@ -3184,12 +3232,16 @@
      "time": "08:00",
      "arena": "Westwood",
      "away": {
-      "name": "Demi-finale Groupe B Pos. 2",
-      "id": null
+      "name": "Thetford Mines",
+      "id": 102286,
+      "round": "Demi-finale",
+      "slot": "Groupe B Pos. 2"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 1",
-      "id": null
+      "name": "4Cités",
+      "id": 104046,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
@@ -3260,12 +3312,16 @@
      "time": "09:00",
      "arena": "Westwood",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
+      "name": "PCRA",
+      "id": 101392,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
      "home": {
-      "name": "Demi-finale Groupe B Pos. 1",
-      "id": null
+      "name": "Saint-Laurent",
+      "id": 103904,
+      "round": "Demi-finale",
+      "slot": "Groupe B Pos. 1"
      },
      "score": null
     },
@@ -3318,12 +3374,16 @@
      "time": "10:00",
      "arena": "Ray Bourque B",
      "away": {
-      "name": "Demi-finale Groupe B Pos. 2",
-      "id": null
+      "name": "Pierrefonds",
+      "id": 102670,
+      "round": "Demi-finale",
+      "slot": "Groupe B Pos. 2"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 1",
-      "id": null
+      "name": "PCRA",
+      "id": 103907,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
@@ -3336,12 +3396,16 @@
      "time": "10:00",
      "arena": "Westwood",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
+      "name": "Nepean-Jenson",
+      "id": 102770,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
      "home": {
-      "name": "Demi-finale Groupe B Pos. 1",
-      "id": null
+      "name": "La Capitale",
+      "id": 102239,
+      "round": "Demi-finale",
+      "slot": "Groupe B Pos. 1"
      },
      "score": null
     },
@@ -3412,12 +3476,16 @@
      "time": "11:00",
      "arena": "BB Annex",
      "away": {
-      "name": "Demi-finale Gagnant match BENC12",
-      "id": null
+      "name": "Lévis-2",
+      "id": 103488,
+      "round": "Demi-finale",
+      "slot": "Gagnant match BENC12"
      },
      "home": {
-      "name": "Demi-finale Gagnant match BENC11",
-      "id": null
+      "name": "Metcalfe-Beuman",
+      "id": 102556,
+      "round": "Demi-finale",
+      "slot": "Gagnant match BENC11"
      },
      "score": null
     },
@@ -3620,12 +3688,16 @@
      "time": "14:00",
      "arena": "BB Main",
      "away": {
-      "name": "Finale Groupe A Pos. 2",
-      "id": null
+      "name": "PEI",
+      "id": 101818,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 2"
      },
      "home": {
-      "name": "Finale Groupe A Pos. 1",
-      "id": null
+      "name": "PCRA",
+      "id": 101391,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
@@ -3692,12 +3764,16 @@
      "time": "15:00",
      "arena": "BB Annex",
      "away": {
-      "name": "Finale Groupe A Pos. 2",
-      "id": null
+      "name": "Metcalfe",
+      "id": 101988,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 2"
      },
      "home": {
-      "name": "Finale Groupe A Pos. 1",
-      "id": null
+      "name": "Deux-Montagnes",
+      "id": 103401,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
