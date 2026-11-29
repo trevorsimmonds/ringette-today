@@ -1,6 +1,6 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-11-29T07:17:25.975Z",
+ "updatedAt": "2026-11-29T19:11:28.721Z",
  "today": "2026-11-29",
  "tournaments": [
   {
@@ -3108,7 +3108,10 @@
       "round": "Quart de finale",
       "slot": "Groupe A Pos. 4"
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 2
+     }
     },
     {
      "num": null,
@@ -3130,7 +3133,10 @@
       "round": "Quart de finale",
       "slot": "Groupe B Pos. 2"
      },
-     "score": null
+     "score": {
+      "away": 8,
+      "home": 6
+     }
     },
     {
      "num": null,
@@ -3152,7 +3158,10 @@
       "round": "Quart de finale",
       "slot": "Meilleure 2 ème Pos."
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 10
+     }
     },
     {
      "num": null,
@@ -3170,7 +3179,10 @@
       "name": "Lévis-2",
       "id": 103229
      },
-     "score": null
+     "score": {
+      "away": 0,
+      "home": 2
+     }
     },
     {
      "num": null,
@@ -3192,7 +3204,10 @@
       "round": "Quart de finale",
       "slot": "Groupe A Pos. 3"
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 5
+     }
     },
     {
      "num": null,
@@ -3214,7 +3229,10 @@
       "round": "Demi-finale",
       "slot": "Groupe B Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 4
+     }
     },
     {
      "num": null,
@@ -3232,7 +3250,10 @@
       "name": "BKRA",
       "id": 102483
      },
-     "score": null
+     "score": {
+      "away": 7,
+      "home": 0
+     }
     },
     {
      "num": null,
@@ -3250,7 +3271,10 @@
       "name": "Des Moulins-B4",
       "id": 101454
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 4
+     }
     },
     {
      "num": null,
@@ -3272,7 +3296,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 1
+     }
     },
     {
      "num": null,
@@ -3294,7 +3321,10 @@
       "round": "Finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 7
+     }
     },
     {
      "num": null,
@@ -3312,7 +3342,10 @@
       "name": "PCRA-B2",
       "id": 103751
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 9
+     }
     },
     {
      "num": null,
@@ -3330,7 +3363,10 @@
       "name": "Ste-Marie",
       "id": 102252
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 3
+     }
     },
     {
      "num": null,
@@ -3352,7 +3388,10 @@
       "round": "Demi-finale",
       "slot": "Groupe B Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 6
+     }
     },
     {
      "num": null,
@@ -3374,7 +3413,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 5
+     }
     },
     {
      "num": null,
@@ -3392,7 +3434,10 @@
       "name": "PCRA",
       "id": 101388
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 5
+     }
     },
     {
      "num": null,
@@ -3414,7 +3459,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 6
+     }
     },
     {
      "num": null,
@@ -3436,7 +3484,10 @@
       "round": "Demi-finale",
       "slot": "Groupe B Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 0,
+      "home": 7
+     }
     },
     {
      "num": null,
@@ -3454,7 +3505,10 @@
       "name": "Junior C Visiteur",
       "id": 105700
      },
-     "score": null
+     "score": {
+      "away": 9,
+      "home": 3
+     }
     },
     {
      "num": null,
@@ -3476,7 +3530,10 @@
       "round": "Demi-finale",
       "slot": "Groupe B Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 6,
+      "home": 4
+     }
     },
     {
      "num": null,
@@ -3487,8 +3544,10 @@
      "time": "11:00",
      "arena": "Ray Bourque A",
      "away": {
-      "name": "Demi-finale Gagnant match ATOB19",
-      "id": null
+      "name": "Roussillon",
+      "id": 104013,
+      "round": "Demi-finale",
+      "slot": "Gagnant match ATOB19"
      },
      "home": {
       "name": "Saint-Laurent",
@@ -3496,7 +3555,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 5
+     }
     },
     {
      "num": null,
@@ -3518,7 +3580,10 @@
       "round": "Demi-finale",
       "slot": "Gagnant match BENC11"
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 4
+     }
     },
     {
      "num": null,
@@ -3529,14 +3594,21 @@
      "time": "11:00",
      "arena": "BB Main",
      "away": {
-      "name": "Finale Groupe A Pos. 2",
-      "id": null
+      "name": "Lévis-2",
+      "id": 103229,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 2"
      },
      "home": {
-      "name": "Finale Groupe A Pos. 1",
-      "id": null
+      "name": "PEI",
+      "id": 103362,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 1
+     }
     },
     {
      "num": null,
@@ -3558,7 +3630,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 0
+     }
     },
     {
      "num": null,
@@ -3569,8 +3644,10 @@
      "time": "12:00",
      "arena": "BB Annex",
      "away": {
-      "name": "Demi-finale Gagnant match ATOA11",
-      "id": null
+      "name": "BKRA",
+      "id": 101414,
+      "round": "Demi-finale",
+      "slot": "Gagnant match ATOA11"
      },
      "home": {
       "name": "Laval",
@@ -3578,7 +3655,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 2"
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 1
+     }
     },
     {
      "num": null,
@@ -3589,8 +3669,10 @@
      "time": "12:00",
      "arena": "BB Main",
      "away": {
-      "name": "Demi-finale Gagnant match ATOA10",
-      "id": null
+      "name": "Thetford Mines",
+      "id": 102162,
+      "round": "Demi-finale",
+      "slot": "Gagnant match ATOA10"
      },
      "home": {
       "name": "Metcalfe-Tomlinson",
@@ -3598,7 +3680,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 6,
+      "home": 4
+     }
     },
     {
      "num": null,
@@ -3609,8 +3694,10 @@
      "time": "12:00",
      "arena": "Ray Bourque A",
      "away": {
-      "name": "Demi-finale Gagnant match BENC14",
-      "id": null
+      "name": "La Capitale",
+      "id": 102735,
+      "round": "Demi-finale",
+      "slot": "Gagnant match BENC14"
      },
      "home": {
       "name": "PCRA",
@@ -3618,7 +3705,10 @@
       "round": "Demi-finale",
       "slot": "Gagnant match BENC13"
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 4
+     }
     },
     {
      "num": null,
@@ -3640,7 +3730,10 @@
       "round": "Demi-finale",
       "slot": "Groupe B Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 4
+     }
     },
     {
      "num": null,
@@ -3669,12 +3762,16 @@
      "time": "13:00",
      "arena": "Ray Bourque A",
      "away": {
-      "name": "Demi-finale Troisième 1 ère Pos.",
-      "id": null
+      "name": "MER-2",
+      "id": 101407,
+      "round": "Demi-finale",
+      "slot": "Troisième 1 ère Pos."
      },
      "home": {
-      "name": "Demi-finale Deuxième 1 ère Pos.",
-      "id": null
+      "name": "PCRA-B3",
+      "id": 101336,
+      "round": "Demi-finale",
+      "slot": "Deuxième 1 ère Pos."
      },
      "score": null
     },
@@ -3687,12 +3784,16 @@
      "time": "13:00",
      "arena": "Ray Bourque B",
      "away": {
-      "name": "Demi-finale Meilleure 2 ème Pos.",
-      "id": null
+      "name": "GAARA-Dino Mights",
+      "id": 102033,
+      "round": "Demi-finale",
+      "slot": "Meilleure 2 ème Pos."
      },
      "home": {
-      "name": "Demi-finale Meilleure 1 ère Pos.",
-      "id": null
+      "name": "Montréal Nord-B4",
+      "id": 102070,
+      "round": "Demi-finale",
+      "slot": "Meilleure 1 ère Pos."
      },
      "score": null
     },
@@ -3749,12 +3850,16 @@
      "time": "14:00",
      "arena": "Ray Bourque A",
      "away": {
-      "name": "Finale Gagnant match JUNB11",
-      "id": null
+      "name": "Saint-Laurent",
+      "id": 103904,
+      "round": "Finale",
+      "slot": "Gagnant match JUNB11"
      },
      "home": {
-      "name": "Finale Gagnant match JUNB10",
-      "id": null
+      "name": "Thetford Mines",
+      "id": 102286,
+      "round": "Finale",
+      "slot": "Gagnant match JUNB10"
      },
      "score": null
     },
@@ -3767,12 +3872,16 @@
      "time": "14:00",
      "arena": "BB Annex",
      "away": {
-      "name": "Finale Gagnant match NOVB14",
-      "id": null
+      "name": "WORA-Lagrois",
+      "id": 103019,
+      "round": "Finale",
+      "slot": "Gagnant match NOVB14"
      },
      "home": {
-      "name": "Finale Gagnant match NOVB13",
-      "id": null
+      "name": "BKRA-Red",
+      "id": 103487,
+      "round": "Finale",
+      "slot": "Gagnant match NOVB13"
      },
      "score": null
     },
@@ -3785,12 +3894,16 @@
      "time": "15:00",
      "arena": "BB Main",
      "away": {
-      "name": "Finale Gagnant match BENB14",
-      "id": null
+      "name": "La Capitale",
+      "id": 102239,
+      "round": "Finale",
+      "slot": "Gagnant match BENB14"
      },
      "home": {
-      "name": "Finale Gagnant match BENB13",
-      "id": null
+      "name": "PCRA",
+      "id": 103907,
+      "round": "Finale",
+      "slot": "Gagnant match BENB13"
      },
      "score": null
     },
@@ -3847,12 +3960,16 @@
      "time": "16:00",
      "arena": "BB Main",
      "away": {
-      "name": "Finale Gagnant match ATOA12",
-      "id": null
+      "name": "BKRA",
+      "id": 101414,
+      "round": "Finale",
+      "slot": "Gagnant match ATOA12"
      },
      "home": {
-      "name": "Finale Gagnant match ATOA13",
-      "id": null
+      "name": "Thetford Mines",
+      "id": 102162,
+      "round": "Finale",
+      "slot": "Gagnant match ATOA13"
      },
      "score": null
     },
@@ -3865,12 +3982,16 @@
      "time": "16:00",
      "arena": "Ray Bourque A",
      "away": {
-      "name": "Finale Gagnant match ATOB21",
-      "id": null
+      "name": "Saint-Laurent",
+      "id": 103972,
+      "round": "Finale",
+      "slot": "Gagnant match ATOB21"
      },
      "home": {
-      "name": "Finale Gagnant match ATOB20",
-      "id": null
+      "name": "Laval",
+      "id": 102785,
+      "round": "Finale",
+      "slot": "Gagnant match ATOB20"
      },
      "score": null
     },
@@ -3883,12 +4004,16 @@
      "time": "16:00",
      "arena": "BB Annex",
      "away": {
-      "name": "Finale Gagnant match BENC16",
-      "id": null
+      "name": "PCRA",
+      "id": 104640,
+      "round": "Finale",
+      "slot": "Gagnant match BENC16"
      },
      "home": {
-      "name": "Finale Gagnant match BENC15",
-      "id": null
+      "name": "Metcalfe-Beuman",
+      "id": 102556,
+      "round": "Finale",
+      "slot": "Gagnant match BENC15"
      },
      "score": null
     },
@@ -3901,12 +4026,16 @@
      "time": "17:00",
      "arena": "Ray Bourque A",
      "away": {
-      "name": "Finale Gagnant match INTA11",
-      "id": null
+      "name": "La Capitale-Belleville",
+      "id": 102259,
+      "round": "Finale",
+      "slot": "Gagnant match INTA11"
      },
      "home": {
-      "name": "Finale Gagnant match INTA10",
-      "id": null
+      "name": "Roussillon-1",
+      "id": 102010,
+      "round": "Finale",
+      "slot": "Gagnant match INTA10"
      },
      "score": null
     },
