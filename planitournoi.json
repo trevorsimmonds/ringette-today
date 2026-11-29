@@ -1,6 +1,6 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-11-29T19:11:28.721Z",
+ "updatedAt": "2026-11-29T20:50:32.339Z",
  "today": "2026-11-29",
  "tournaments": [
   {
@@ -3773,7 +3773,10 @@
       "round": "Demi-finale",
       "slot": "Deuxième 1 ère Pos."
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 2
+     }
     },
     {
      "num": null,
@@ -3795,7 +3798,10 @@
       "round": "Demi-finale",
       "slot": "Meilleure 1 ère Pos."
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 3
+     }
     },
     {
      "num": null,
@@ -3817,7 +3823,10 @@
       "round": "Finale",
       "slot": "Gagnant match NOVC09"
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 6
+     }
     },
     {
      "num": null,
@@ -3839,7 +3848,10 @@
       "round": "Finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 5
+     }
     },
     {
      "num": null,
@@ -3861,7 +3873,10 @@
       "round": "Finale",
       "slot": "Gagnant match JUNB10"
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 0
+     }
     },
     {
      "num": null,
@@ -4048,12 +4063,16 @@
      "time": "17:00",
      "arena": "BB Main",
      "away": {
-      "name": "Finale Gagnant match INTB19",
-      "id": null
+      "name": "MER-2",
+      "id": 101407,
+      "round": "Finale",
+      "slot": "Gagnant match INTB19"
      },
      "home": {
-      "name": "Finale Gagnant match INTB20",
-      "id": null
+      "name": "Montréal Nord-B4",
+      "id": 102070,
+      "round": "Finale",
+      "slot": "Gagnant match INTB20"
      },
      "score": null
     }
