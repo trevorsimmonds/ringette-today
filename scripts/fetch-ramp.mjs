@@ -76,6 +76,18 @@ async function get(url, expect, waits = RETRY_WAITS) {
 // SUMMARY is "Division: Home vs Away" (tournaments: "Tournament: Division: Home vs Away");
 // DESCRIPTION is "Game #260040\nFinal: 6 - 6\n<notes>" — score is home - away.
 // Times are the rink's local clock time whatever the TZID says.
+// Where "Home vs Away" splits. Playoff labels can hold " vs " themselves
+// ("U14AA Winner 4th vs 1st vs U14AA Winner 3rd vs 2nd", Ajax 2026): then split
+// where the second side starts like the first ("U14AA …"); else at the first " vs ".
+export function splitVs(matchup) {
+  const at = [];
+  for (let i = matchup.indexOf(' vs '); i >= 0; i = matchup.indexOf(' vs ', i + 1)) at.push(i);
+  if (at.length < 2) return at.length ? at[0] : -1;
+  const first = matchup.split(/\s+/)[0];
+  const same = at.filter((i) => matchup.slice(i + 4).trimStart().startsWith(`${first} `));
+  return same.length === 1 ? same[0] : at[0];
+}
+
 export function parseIcs(text) {
   const lines = String(text).replace(/\r\n[ \t]/g, '').replace(/\n[ \t]/g, '').split(/\r?\n/);
   const games = [];
@@ -102,7 +114,7 @@ function toGame(ev) {
   if (uid[1] === 'tournamentgame' && parts.length >= 3) tournament = parts.shift();
   const division = parts.shift() || '';
   const matchup = parts.join(': ');
-  const vs = matchup.indexOf(' vs ');
+  const vs = splitVs(matchup);
   if (vs < 0) return null;
   const desc = unescapeIcs(ev.DESCRIPTION).split('\n').map((s) => s.trim()).filter(Boolean);
   let score = null;

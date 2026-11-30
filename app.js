@@ -316,6 +316,11 @@
     [/^eastern( ontario)? rush$/, 'eastern rush'],
     [/^eastern( ontario)? surge$/, 'eastern surge'],
     [/^(gcra|gloucester cumberland( devils)?)$/, 'gcra'],
+    [/^metcalfe( hornets)?$/, 'metcalfe'],
+    [/^arnprior( devils)?$/, 'arnprior'],
+    [/^(clarence )?rockland( falcons)?$|^clarence( rockland)?( falcons)?$/, 'clarence rockland'],
+    [/^(kingston( panthers)?|kra)$/, 'kingston'],  // KRA: Kingston Ringette Association
+    [/^(upper ottawa valley|uov)$/, 'upper ottawa valley'],
     [/^(extreme (de l )?)?outaouais$/, 'outaouais'],
     [/^lac (saint|st) louis( lsl)?$|^lsl$/, 'lsl'],
   ];
@@ -439,6 +444,7 @@
   function applyPt(data) {
     for (const k of [...state.tourGames.keys()]) if (String(k).startsWith('pt')) state.tourGames.delete(k);
     state.ptTournaments = (data.tournaments || []).map(({ games, ...t }) => ({ ...t, n: (games || []).length }));
+    state.ptUpdatedAt = data.updatedAt ? new Date(data.updatedAt) : null;
     for (const [k, games] of normalizePt(data)) state.tourGames.set(k, games);
   }
   // Link Planitournoi teams to followed league teams (needs state.teams).
@@ -591,8 +597,19 @@
   // each semi the team(s) that can still come out of it. Only clear brackets:
   // the number of semis must match the labels, and their teams must be known.
   // Games fed by standings ("1st Place") are never worked out here.
-  const SEMI_REF = /\b(winner|loser)\b.*\bsemi|\bsemi\b.*\b(winner|loser)\b/i;
-  const semiKind = (label) => { const m = SEMI_REF.exec(label || ''); return m ? (m[1] || m[2]).toLowerCase() : null; };
+  // Also "Winner of Game 207" (Fredericton): the final names the semis by game
+  // number. The job doesn't keep RAMP's game numbers, so those finals are
+  // matched by count: as many earlier playoff games as numbers named.
+  // And "Winner 4th vs 1st" (Ajax): the winner of the 1st-vs-4th semi.
+  const SEMI_REF = /\b(winner|loser)\b.*\bsemi|\bsemi\b.*\b(winner|loser)\b|\b(winner|loser) of game\s*#?\s*\d+|\b(winner|loser)\s+(\d+)(?:st|nd|rd|th)\s+vs\.?\s+(\d+)(?:st|nd|rd|th)\b/i;
+  const semiKind = (label) => { const m = SEMI_REF.exec(label || ''); return m ? (m[1] || m[2] || m[3] || m[4]).toLowerCase() : null; };
+  // Which semi a label points at: "Semi 2" → "2", "Game 207" → "207", "4th vs 1st" → "1-4".
+  const semiRef = (l) => {
+    const m = /semi\s*-?\s*(\d+)/i.exec(l) || /of game\s*#?\s*(\d+)/i.exec(l);
+    if (m) return m[1];
+    const v = /(\d+)(?:st|nd|rd|th)\s+vs\.?\s+(\d+)(?:st|nd|rd|th)/i.exec(l);
+    return v ? [+v[1], +v[2]].sort((a, b) => a - b).join('-') : undefined;
+  };
   const isSlotName = (n) => {
     const x = String(n ?? '').trim();
     return !x || x === 'TBD' || /^(home|away)$/i.test(x)
@@ -615,10 +632,16 @@
         const kinds = [semiKind(g.homeSlot), semiKind(g.awaySlot)].filter(Boolean);
         if (kinds.every((k) => k === kinds[0])) g.round = kinds[0] === 'winner' ? 'Final' : 'Bronze';
       }
+      // "Winner of Game ###" can also feed semis from quarter-finals: only the
+      // last such games are the final (and bronze).
+      if (fed.some((g) => /of game/i.test(`${g.homeSlot} ${g.awaySlot}`))) {
+        const last = Math.max(...fed.map((g) => g.start.getTime()));
+        for (const g of fed) if (g.start.getTime() < last - 3 * 3600000) g.round = null;
+      }
       const firstFed = Math.min(...fed.map((g) => g.start.getTime()));
       const semis = list.filter((g) => !semiKind(g.homeSlot) && !semiKind(g.awaySlot) && g.start.getTime() < firstFed);
       const labels = fed.flatMap((g) => [g.homeSlot, g.awaySlot].filter((l) => semiKind(l)));
-      const nums = labels.map((l) => (/semi\s*-?\s*(\d+)/i.exec(l) || [])[1]);
+      const nums = labels.map(semiRef);
       const expected = nums.every(Boolean) ? new Set(nums).size : nums.some(Boolean) ? -1 : 1;
       if (expected < 1 || semis.length !== expected) continue;
       if (semis.some((x) => isSlotName(x.home.name) || isSlotName(x.away.name))) continue;  // semi teams not known yet
@@ -687,12 +710,16 @@
       if (g.cancelled) continue;
       const mine = state.tracked.has(g.home.id) || state.tracked.has(g.away.id);
       if (mine && !g.completed && on(g)) add(g);
-      // Quebec tournaments (Planitournoi): also that day's undecided playoff
-      // games in the same division, so finals get their teams as soon as posted.
-      if (mine && ptTid(g)) {
+      // Tournaments: also undecided playoff games in the same division within
+      // a few hours of now ("1st Place", "Winner of Game 207"…), so semis and finals get
+      // their teams as soon as the tournament posts them, whatever the wording.
+      if (mine && g.tournament) {
+        const pt = !!ptTid(g);
         for (const x of state.tourGames.get(g.tournament.aid) || []) {
-          if (x.completed || x.ptDivision !== g.ptDivision || dayKey(x.start) !== dayKey(g.start)) continue;
-          if ((!x.home.ptId || !x.away.ptId) && Math.abs(x.start.getTime() - t) <= LIVE_AFTER_MS) add(x);
+          if (x.completed || x.cancelled) continue;
+          if (pt ? x.ptDivision !== g.ptDivision : x.baseDivision !== g.baseDivision) continue;
+          const open = pt ? !x.home.ptId || !x.away.ptId : isSlotName(x.home.name) || isSlotName(x.away.name);
+          if (open && Math.abs(x.start.getTime() - t) <= LIVE_AFTER_MS) add(x);
         }
       }
       if (g.completed) continue;
@@ -1557,6 +1584,108 @@
   if ('serviceWorker' in navigator && location.protocol === 'https:') {
     navigator.serviceWorker.register('sw.js').catch(() => {});
   }
+
+  // ---------- tournament check (for the Thursday scheduled check) ----------
+  // Not part of the app's screens: run ringetteTodayCheck() in the browser's
+  // console on the live app. It reloads the data, then looks at every
+  // tournament in the next `days` days with an Ottawa-area team for the kinds of
+  // problems that have bitten before: team names the app can't match, playoff
+  // wording it doesn't understand, games the live-score helper can't look up,
+  // a missing time zone, data the GitHub jobs haven't refreshed, missing logos.
+  // With probe (default), it also asks the helper for one game per tournament.
+  // Returns { summary, problems, headsUp, tournaments }; nothing is sent anywhere.
+  const LOCAL_TEAM = /\b(west ottawa|wora|ottawa|nepean|gloucester|cumberland|gcra|cora|metcalfe|kanata|orl[eé]ans|arnprior|clarence|rockland|kingston|upper ottawa valley|eastern ontario)\b/i;
+  const STANDINGS_LABEL = /\b\d+\s*(st|nd|rd|th|er|e|ème)\b|\bplace\b|\bpos\.?\s*\d|\bgroup|\bgroupe|\bpool|\bmeilleure?|\bbest\b|\bpremier|\bdeuxi[eè]me|\bclassement|\bseed/i;
+  const PT_REF_LABEL = /\b(winner|loser) of game\s*\w+/i;
+  window.ringetteTodayCheck = async ({ days = 10, probe = true } = {}) => {
+    await load({ force: true });
+    const nowMs = Date.now(), until = nowMs + days * DAY;
+    const problems = [], headsUp = [], tournaments = [];
+    const add = (list, tournament, what, detail) => list.push({ tournament, what, detail });
+    const hours = (d) => (d ? (nowMs - d.getTime()) / 3600000 : Infinity);
+    // Data freshness (the jobs run every 15–60 minutes; GitHub sometimes skips runs).
+    if (hours(state.rampUpdatedAt) > 3) add(problems, null, 'RAMP data is stale', `ramp.json last changed ${state.rampUpdatedAt ? fmtAgo(state.rampUpdatedAt) : 'never'}: is the "Update RAMP schedules" job running?`);
+    if (hours(state.ptUpdatedAt) > 3) add(problems, null, 'Quebec tournament data is stale', `planitournoi.json last changed ${state.ptUpdatedAt ? fmtAgo(state.ptUpdatedAt) : 'never'}: is the "Update Quebec tournaments" job running?`);
+    if (hours(state.lerqUpdatedAt) > 30) add(headsUp, null, 'LERQ data is old', `quebec.json last changed ${state.lerqUpdatedAt ? fmtAgo(state.lerqUpdatedAt) : 'never'} (the job runs every 3 hours).`);
+    for (const [aid, games] of state.tourGames) {
+      const pt = String(aid).startsWith('pt');
+      const meta = pt ? state.ptTournaments.find((t) => `pt${t.id}` === String(aid)) : state.tournaments.find((t) => t.aid === aid);
+      if (!meta) continue;
+      const start = parseLocal(meta.start), end = parseLocal(meta.end);
+      if (!start || !end || end.getTime() + DAY < nowMs || start.getTime() > until) continue;
+      const name = meta.name;
+      const real = (t) => (pt ? !!t.ptId : !isSlotName(t.name));
+      const localTeams = new Map();
+      for (const g of games) for (const t of [g.home, g.away]) if (real(t) && LOCAL_TEAM.test(t.ptName || t.name)) localTeams.set(t.ptName || t.name, { t, g });
+      if (!localTeams.size) continue;
+      // 1. Ottawa-area teams the app can't connect to a league team (so nobody following them sees these games).
+      const unmatched = [...localTeams.values()].filter(({ t }) => (pt ? String(t.id).startsWith('pt:') : String(t.id).startsWith('ramp:') || (t.rampId && !state.teams.has(t.id))));
+      const matched = [...localTeams.values()].filter((x) => !unmatched.includes(x));
+      for (const { t, g } of unmatched) {
+        // A problem when the league has a team of that club and age the app
+        // should have matched; otherwise the team just isn't in a league the app follows.
+        const tn = t.ptName || t.name, al = ageLevel(g.ptDivision || g.division) || ageLevel(tn);
+        const keys = new Set(clubGuesses(tn).map((c) => c.key));
+        const likely = al ? [...state.teams.values()].filter((lt) => {
+          const tl = ageLevel(lt.baseDivision || lt.division) || ageLevel(lt.name);
+          return tl && tl.age === al.age && keys.has(clubOf(lt.name).key);
+        }) : [];
+        if (likely.length) add(problems, name, 'Ottawa-area team not matched', `"${tn}" (${g.ptDivision || g.division}) isn't linked to ${likely.slice(0, 3).map((x) => `"${x.name}"`).join(' or ')}, so people following that team won't see these games.`);
+        else add(headsUp, name, 'Team not in a followed league', `"${tn}" (${g.ptDivision || g.division}): no league team of that club and age to link it to.`);
+      }
+      const localDivs = new Set([...localTeams.values()].map(({ g }) => (pt ? g.ptDivision : g.baseDivision)));
+      // 2. Playoff wording the app doesn't understand.
+      const labels = new Set();
+      for (const g of games) {
+        if (!localDivs.has(pt ? g.ptDivision : g.baseDivision)) continue;  // only divisions with Ottawa-area teams
+        const ls = pt ? [g.home, g.away].filter((t) => !t.ptId).map((t) => t.ptName)
+          : [g.homeSlot, g.awaySlot, ...[g.home, g.away].filter((t) => isSlotName(t.name)).map((t) => t.name)].filter(Boolean);
+        for (const l of ls) if (l && !/^(home|away|tbd|tba)$/i.test(l.trim())) labels.add(l.trim());
+      }
+      // Labels that name the games feeding them ("w 212", "Winner Semi 1") must be
+      // ones the app can read; labels that don't ("U14B Final") get their teams
+      // from the standings, which the app shows once the tournament posts them.
+      const REFS = /\b(winner|loser|gagnant|perdant|vainqueur)\b|\b[wl]\s*#?\d+\b|\bgame\s*#?\s*\d|\bmatch\s*#?\s*\w*\d/i;
+      const understood = (l) => STANDINGS_LABEL.test(l) && !REFS.test(l) || !!semiKind(l) || PT_REF_LABEL.test(pt ? ptPlaceholder(l) : l);
+      const unread = [...labels].filter((l) => REFS.test(l) && !understood(l));
+      const plainLabels = [...labels].filter((l) => !REFS.test(l) && !understood(l));
+      for (const l of unread.slice(0, 4)) add(problems, name, 'Playoff wording not understood', `"${l}": the app can't tell which games feed this one, so it can't show possible semis or finals.`);
+      if (unread.length > 4) add(problems, name, 'Playoff wording not understood', `…and ${unread.length - 4} more labels like these.`);
+      if (plainLabels.length) add(headsUp, name, 'Playoff teams set by the tournament', `${plainLabels.slice(0, 4).map((l) => `"${l}"`).join(', ')}${plainLabels.length > 4 ? '…' : ''}: no games named, so these show once the tournament posts the teams.`);
+      // 3. Games the live-score helper can't look up.
+      const noKey = games.filter((g) => !liveKey(g));
+      if (noKey.length) add(problems, name, 'Live results not possible', `${noKey.length} of ${games.length} games have no game number or ID the helper can use.`);
+      // 4. Time zone: RAMP tournaments outside Ontario/Quebec need tz in tournaments.json.
+      const prov = /,\s*([A-Z]{2})\s*$/.exec(meta.city || '')?.[1];
+      if (!pt && prov && !['ON', 'QC'].includes(prov) && !meta.tz) add(problems, name, 'Time zone missing', `${meta.city} may not be on Ottawa time: add "tz" to tournaments.json.`);
+      // 5. Logos (cosmetic).
+      const divs = new Set(matched.concat(unmatched).map(({ g }) => g.baseDivision));
+      const noLogo = new Set();
+      for (const g of games) if (divs.has(g.baseDivision)) for (const t of [g.home, g.away]) if (real(t) && !logoFor(t.logoName || t.name, t.logoLeague || g.league)) noLogo.add(t.ptName || t.name);
+      if (noLogo.size) add(headsUp, name, 'No logo', [...noLogo].slice(0, 8).join(', ') + (noLogo.size > 8 ? `, and ${noLogo.size - 8} more` : ''));
+      // 6. Can the helper read this tournament's games? One game, a played one if any.
+      let helper = null;
+      if (probe) {
+        const sample = games.find((g) => g.completed && liveKey(g)) || games.find((g) => liveKey(g));
+        const k = sample && liveKey(sample);
+        if (k) {
+          try {
+            const [, tid, num] = k.split(':');
+            const url = k.startsWith('pt:') ? `${LIVE_URL}/pt/${tid}?g=${num}` : `${LIVE_URL}/games?g=${k}`;
+            const res = await fetch(url, { signal: AbortSignal.timeout(12000) });
+            const j = await res.json();
+            const v = j.games && Object.values(j.games)[0];
+            const ok = res.ok && v && !v.error && (k.startsWith('pt:') ? v.home && v.away : v.teams);
+            helper = ok ? 'reads games' : `couldn't read game ${k} (${(v && v.error) || j.error || `HTTP ${res.status}`})`;
+            if (!ok) add(problems, name, 'Live-score helper can\'t read games', helper);
+          } catch (err) { helper = `no answer (${err.message})`; add(problems, name, 'Live-score helper didn\'t answer', helper); }
+        }
+      }
+      tournaments.push({ name, start: meta.start, end: meta.end, source: pt ? 'Planitournoi' : 'RAMP', teams: matched.map(({ t }) => t.ptName || t.name), unmatched: unmatched.map(({ t }) => t.ptName || t.name), games: games.length, playoffLabels: [...labels].slice(0, 12), helper });
+    }
+    const summary = `${tournaments.length} tournament(s) with Ottawa-area teams in the next ${days} days: ${problems.length} problem(s), ${headsUp.length} heads-up.`;
+    return { summary, checkedAt: new Date().toISOString(), problems, headsUp, tournaments };
+  };
 
   render();
   load().finally(() => pollLive());

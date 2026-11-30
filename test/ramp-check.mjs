@@ -6,7 +6,7 @@ import { readFile, writeFile, mkdtemp, mkdir, copyFile, readdir } from 'node:fs/
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { parseIcs, parseMenu, seasonOf, withIds, isSlot, parseLiveScore, addLiveScores, parseGameTeams, fillPlayoffTeams } from '../scripts/fetch-ramp.mjs';
+import { parseIcs, parseMenu, seasonOf, withIds, isSlot, parseLiveScore, addLiveScores, parseGameTeams, fillPlayoffTeams, splitVs } from '../scripts/fetch-ramp.mjs';
 
 const dir = new URL('./ramp/', import.meta.url).pathname;
 const script = new URL('../scripts/fetch-ramp.mjs', import.meta.url).pathname;
@@ -68,6 +68,11 @@ check(parseLiveScore(await read('frederictonearlybird.ca_division_0_0_game_view_
 const fg = [{ GID: 2129109, sDate: '2026-11-27T11:15:00', eDate: '2026-11-27T12:15:00', homeDID: 0, HomeTeamName: 'West Ottawa U14AA', AwayTeamName: 'FYRA U14 Tier 1 Stars', homeScore: null, awayScore: null, completed: false, cancelledHome: false }];
 await addLiveScores(fg, 'https://www.frederictonearlybird.ca', 'America/Moncton', Date.parse('2026-11-27T13:30:00-04:00'), fake);
 check(fg[0].homeScore === 7 && fg[0].awayScore === 0 && fg[0].completed === true && !fg[0].live, 'live: a page marked Final makes the game final, before the calendar has it');
+
+// "Home vs Away" when the labels hold " vs " themselves (Ajax 2026 final)
+const sv = (m) => { const i = splitVs(m); return [m.slice(0, i), m.slice(i + 4)]; };
+check(JSON.stringify(sv('U14AA Winner 4th vs 1st vs U14AA Winner 3rd vs 2nd')) === JSON.stringify(['U14AA Winner 4th vs 1st', 'U14AA Winner 3rd vs 2nd']), 'calendar: "Winner 4th vs 1st vs Winner 3rd vs 2nd" split between the two labels');
+check(JSON.stringify(sv('West Ottawa U14AA vs FYRA U14 Tier 1 Stars')) === JSON.stringify(['West Ottawa U14AA', 'FYRA U14 Tier 1 Stars']), 'calendar: ordinary "A vs B" unchanged');
 
 // Playoff teams from the game page (the calendar still has placeholders)
 check(isSlot('2nd Place U19AA') && isSlot('Winner Semi 1 U19B') && isSlot('BLUE SEMI WINNER') && !isSlot('Eastern Ontario U19AA Surge') && !isSlot('Gloucester Cumberland Devils U14AA - McDonald'), 'playoff placeholders recognised anywhere in the name');

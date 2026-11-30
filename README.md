@@ -48,6 +48,28 @@ The LERQ U16 AA and U19 AA schedules come from Ringuette Québec's public schedu
 
 Not on the list (no RAMP schedule found): the one-day 3v3 events in West Ferris, Chatham and St. Thomas, the Walden Winter Carnival, and the Stouffville adult pre-season.
 
+## Checking before a tournament weekend
+
+The app has a built-in check for the tournaments coming up. On the live app,
+open the browser's console and run:
+
+    await ringetteTodayCheck()          // next 10 days
+    await ringetteTodayCheck({ days: 14, probe: false })
+
+For every tournament in that window with an Ottawa-area team it reports:
+
+- **Problems:** Ottawa-area teams the app can't link to their league team;
+  playoff labels that name the games feeding them in wording the app can't
+  read; games the live-score helper can't look up; RAMP tournaments outside
+  Ontario/Quebec without a `tz` in tournaments.json; the live-score helper not
+  reading that tournament's games; RAMP or Quebec tournament data more than 3
+  hours old.
+- **Heads-up:** teams with no league team to link to (FUN1, Novice…); playoff
+  games whose teams come from the standings; teams with no logo; old LERQ data.
+
+It reads the app's own data and asks the helper for one game per tournament.
+Nothing is sent anywhere else. A Claude scheduled task runs it every Thursday.
+
 ## Putting it online (pick one)
 
 A PWA has to be served over HTTPS to install on a phone.
