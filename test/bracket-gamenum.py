@@ -10,6 +10,7 @@ PORT = sys.argv[1] if len(sys.argv) > 1 else '8796'
 BASE = json.load(open('ramp.json'))
 WO, FYRA, SHED, NC = ('West Ottawa U14AA', 411786), ('FYRA U14 Tier 1 Stars', 418685), ('Shediac/Cap Pele U14 Tier 1 Xplosion', 411785), ('Nova Central U14 Tier 1 (Halfyard)', 411783)
 SEMI1, SEMI2, FINAL = 2129264, 2129269, 2129283
+KEITH, MOORE = 409192, 409185
 def data(semis_teams=False, semis_scores=False):
     d = json.loads(json.dumps(BASE))
     for g in d['tournaments']['1941']['games']:
@@ -34,6 +35,15 @@ def ajax(played=False):
             g['HomeTeamName'], g['homeTID'], g['AwayTeamName'], g['awayTID'] = 'Guelph U14AA', 401129, 'Nepean Ravens U14AA - Price', 398266
             if played: g['homeScore'], g['awayScore'], g['completed'] = 1, 4, True
     return json.dumps(d)
+def arnprior():
+    # Arnprior 2026: the U16 B final is just "U16 B Final" vs "U16 B Final" (top two from the standings).
+    d = json.loads(json.dumps(BASE))
+    for g in d['tournaments']['3023']['games']:
+        if g['GID'] == 2141647:
+            g['HomeTeamName'], g['homeTID'], g['homeScore'] = 'West Ottawa Wild U16B - Keith', KEITH, 7
+            g['AwayTeamName'], g['awayTID'], g['awayScore'] = 'Gloucester Cumberland Devils U16B - Moore', MOORE, 4
+            g['completed'] = True
+    return json.dumps(d)
 async def run(b, title, at, body, teams='401648', helper=None, tab='upcoming', tz='America/Moncton', day='2026-11-29', offset='-04:00'):
     ctx = await b.new_context(viewport={'width': 390, 'height': 900}, timezone_id=tz)
     asked = []
@@ -53,7 +63,7 @@ async def run(b, title, at, body, teams='401648', helper=None, tab='upcoming', t
     await pg.clock.install(time=f'{day}T{at}:00{offset}')
     await pg.goto(f'http://localhost:{PORT}/#teams={teams}'); await pg.wait_for_timeout(2500)
     if tab == 'results': await pg.click('[data-view=results]'); await pg.wait_for_timeout(300)
-    cards = await pg.evaluate("""() => [...document.querySelectorAll('main .card')].filter(c => /U14 Tier 1|U14AA/.test(c.innerText) && /Lady Beaverbrook|Willie|Ajax|Pickering|Don Beer|Chestnut/i.test(c.innerText)).map(c => c.innerText.replace(/\\s+/g, ' ').replace(/ — (standings|tournament website)[^)]*\\)?/g, '').slice(0, 260))""")
+    cards = await pg.evaluate("""() => [...document.querySelectorAll('main .card, main .champ-banner')].filter(c => c.classList.contains('champ-banner') || /U14 Tier 1|U14AA|U16B/.test(c.innerText) && /Lady Beaverbrook|Willie|Ajax|Pickering|Don Beer|Chestnut|Nick Smith/i.test(c.innerText)).map(c => c.innerText.replace(/\\s+/g, ' ').replace(/ — (standings|tournament website)[^)]*\\)?/g, '').slice(0, 260))""")
     print(f'== {title} ({at}) helper asked: {sorted(set(asked)) or "never"}')
     for c in cards: print('   ', c)
     if errs: print('   ERRORS', errs)
@@ -99,6 +109,12 @@ async def main():
         f = [x for x in c if '2:00 PM' in x]
         check(len(f) == 1 and 'Gorham' in f[0] and 'Nepean' in f[0] and 'FROM BRACKET' in f[0].upper(), 'Ajax: final shows Gorham vs Nepean from the semi results')
         check(not e, 'Ajax: no page errors')
+        # 7. Arnprior: a final named only "U16 B Final" still gets its banners
+        ar = dict(tz='America/Toronto', day='2026-11-29', offset='-05:00', tab='results')
+        a, c, e = await run(b, 'Arnprior final, following the winner', '14:00', arnprior(), teams=str(KEITH), **ar)
+        check(any('CHAMPIONS' in x.upper() and 'Keith' in x and '7–4' in x for x in c), 'Arnprior: Champions banner for Keith')
+        a, c, e = await run(b, 'Arnprior final, following the loser', '14:00', arnprior(), teams=str(MOORE), **ar)
+        check(any('FINALISTS' in x.upper() and 'Moore' in x for x in c), 'Arnprior: Finalists banner for Moore')
         print('All checks passed' if not bad else f'{bad} check(s) failed')
         await b.close(); sys.exit(1 if bad else 0)
 asyncio.run(main())

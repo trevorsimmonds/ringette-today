@@ -616,6 +616,8 @@
       || /^(\d+\s*(st|nd|rd|th)\b|winner|loser|tbd|tba|to be determined|semi|final|pool|group|quarter)/i.test(x)
       || /\b(semi|winner|loser|quarter final|\d+(st|nd|rd|th) place)\b|\bfinal$/i.test(x);
   };
+  const PLAIN_FINAL = /\bfinale?\b/i;
+  const NOT_FINAL = /semi|demi|quart|quarter|consol|bronze|petite|3rd|third|winner|loser|gagnant|perdant/i;
   function computeBrackets(all) {
     const groups = new Map();
     for (const g of all) {
@@ -626,6 +628,12 @@
       groups.get(k).push(g);
     }
     for (const list of groups.values()) {
+      // A final whose teams come from the standings ("U16 B Final", Arnprior
+      // 2026): no semis named, but it's still the final (Champions banner).
+      for (const g of list) {
+        const ls = [g.homeSlot, g.awaySlot].filter(Boolean);
+        if (ls.length && ls.every((l) => PLAIN_FINAL.test(l) && !NOT_FINAL.test(l))) g.round = 'Final';
+      }
       const fed = list.filter((g) => semiKind(g.homeSlot) || semiKind(g.awaySlot));
       if (!fed.length) continue;
       for (const g of fed) {
