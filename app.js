@@ -629,13 +629,24 @@
   };
   const PLAIN_FINAL = /\bfinale?\b/i;
   const NOT_FINAL = /semi|demi|quart|quarter|consol|bronze|petite|3rd|third|winner|loser|gagnant|perdant/i;
+  // Some divisions run as separate pools, each with its own playoff ("U12A
+  // PURPLE 1st Place" / "U12A YELLOW…", Ajax 2026). A game's pool is the one
+  // its labels name, if they name exactly one ("1st Pool A vs 2nd Pool B" is a
+  // cross-pool game and stays with the whole division).
+  const POOL_WORD = /\b(?:pool|group|groupe)\s+([a-z0-9]+)\b|\b(purple|yellow|red|blue|green|white|black|gold|silver|orange|pink|grey|gray|navy|maroon|teal)\b/gi;
+  const poolOf = (g) => {
+    const found = new Set();
+    for (const l of [g.homeSlot, g.awaySlot]) for (const m of String(l || '').matchAll(POOL_WORD)) found.add((m[1] ? `pool ${m[1]}` : m[2]).toLowerCase());
+    return found.size === 1 ? [...found][0] : '';
+  };
+  const bracketKey = (g) => `${g.tournament ? `t${g.tournament.aid}` : `l${g.league ? g.league.key : ''}`}|${g.baseDivision}|${poolOf(g)}`;
   function computeBrackets(all) {
     const groups = new Map();
     for (const g of all) {
       g.bracket = null; g.round = null;
       if (g.ptRound === 'finale') g.round = 'Final';  // Quebec tournaments say so on the page
       if (!(g.homeSlot || g.awaySlot) || g.cancelled) continue;
-      const k = `${g.tournament ? `t${g.tournament.aid}` : `l${g.league ? g.league.key : ''}`}|${g.baseDivision}`;
+      const k = bracketKey(g);
       if (!groups.has(k)) groups.set(k, []);
       groups.get(k).push(g);
     }
@@ -1685,13 +1696,16 @@
         if (!playoff.length || /\bfun\s*\d|\bu[79]\b|novice c/i.test(div)) continue;  // FUN: no standings or finals
         if (!playoff.some((g) => g.round === 'Final')) add(problems, name, 'Final not recognized', `${div}: ${playoff.length} playoff game(s) but none the app sees as the final (labels like ${[...new Set(playoff.flatMap((g) => (pt ? [g.home.ptName, g.away.ptName] : [g.homeSlot, g.awaySlot])).filter(Boolean))].slice(0, 3).map((l) => `"${l}"`).join(', ')}), so no Champions or Finalists banner. The final may not be on the schedule yet, or its wording may be new.`);
         if (pt) continue;
-        const fed = playoff.filter((g) => semiKind(g.homeSlot) || semiKind(g.awaySlot));
-        if (!fed.length) continue;
-        const firstFed = Math.min(...fed.map((g) => g.start.getTime()));
-        const before = playoff.filter((g) => !semiKind(g.homeSlot) && !semiKind(g.awaySlot) && g.start.getTime() < firstFed);
-        const refs = fed.flatMap((g) => [g.homeSlot, g.awaySlot].filter((l) => semiKind(l))).map(semiRef);
-        const expected = refs.every(Boolean) ? new Set(refs).size : refs.some(Boolean) ? -1 : 1;
-        if (expected !== before.length) add(problems, name, 'Semi-finals don\'t line up', `${div}: the final names ${expected < 1 ? 'its semis in mixed wording' : `${expected} semi-final(s)`} but the app finds ${before.length} playoff game(s) before it, so it can't show possible finals.`);
+        for (const pool of new Set(playoff.map(poolOf))) {
+          const inPool = playoff.filter((g) => poolOf(g) === pool);
+          const fed = inPool.filter((g) => semiKind(g.homeSlot) || semiKind(g.awaySlot));
+          if (!fed.length) continue;
+          const firstFed = Math.min(...fed.map((g) => g.start.getTime()));
+          const before = inPool.filter((g) => !semiKind(g.homeSlot) && !semiKind(g.awaySlot) && g.start.getTime() < firstFed);
+          const refs = fed.flatMap((g) => [g.homeSlot, g.awaySlot].filter((l) => semiKind(l))).map(semiRef);
+          const expected = refs.every(Boolean) ? new Set(refs).size : refs.some(Boolean) ? -1 : 1;
+          if (expected !== before.length) add(problems, name, 'Semi-finals don\'t line up', `${div}${pool ? ` (${pool})` : ''}: the final names ${expected < 1 ? 'its semis in mixed wording' : `${expected} semi-final(s)`} but the app finds ${before.length} playoff game(s) before it, so it can't show possible finals.`);
+        }
       }
       // 3. Games the live-score helper can't look up.
       const noKey = games.filter((g) => !liveKey(g));

@@ -35,6 +35,19 @@ def ajax(played=False):
             g['HomeTeamName'], g['homeTID'], g['AwayTeamName'], g['awayTID'] = 'Guelph U14AA', 401129, 'Nepean Ravens U14AA - Price', 398266
             if played: g['homeScore'], g['awayScore'], g['completed'] = 1, 4, True
     return json.dumps(d)
+MACKEY, FOREST, LUGG, DOHERTY, WATERLOO = 409133, 399349, 409131, 409132, 398670
+def ajax_u12(played=False):
+    # Ajax U12A: two pools (PURPLE, YELLOW), each with "2nd vs 3rd" then "1st vs Winner 3rd vs 2nd".
+    d = json.loads(json.dumps(BASE))
+    for g in d['tournaments']['3044']['games']:
+        if g['GID'] == 2137551:  # PURPLE semi
+            g['HomeTeamName'], g['homeTID'], g['AwayTeamName'], g['awayTID'] = 'Ottawa Ice U12A - Doherty', DOHERTY, 'Waterloo Wildfire U12A', WATERLOO
+        if g['GID'] == 2137552:  # YELLOW semi
+            g['HomeTeamName'], g['homeTID'], g['AwayTeamName'], g['awayTID'] = 'West Ottawa Wild U12A - Mackey', MACKEY, 'Forest Xtreme U12A', FOREST
+            if played: g['homeScore'], g['awayScore'], g['completed'] = 3, 1, True
+        if g['GID'] == 2137554:  # YELLOW final: 1st place known
+            g['HomeTeamName'], g['homeTID'] = 'Nepean Ravens U12A - Lugg', LUGG
+    return json.dumps(d)
 def arnprior():
     # Arnprior 2026: the U16 B final is just "U16 B Final" vs "U16 B Final" (top two from the standings).
     d = json.loads(json.dumps(BASE))
@@ -63,7 +76,7 @@ async def run(b, title, at, body, teams='401648', helper=None, tab='upcoming', t
     await pg.clock.install(time=f'{day}T{at}:00{offset}')
     await pg.goto(f'http://localhost:{PORT}/#teams={teams}'); await pg.wait_for_timeout(2500)
     if tab == 'results': await pg.click('[data-view=results]'); await pg.wait_for_timeout(300)
-    cards = await pg.evaluate("""() => [...document.querySelectorAll('main .card, main .champ-banner')].filter(c => c.classList.contains('champ-banner') || /U14 Tier 1|U14AA|U16B/.test(c.innerText) && /Lady Beaverbrook|Willie|Ajax|Pickering|Don Beer|Chestnut|Nick Smith/i.test(c.innerText)).map(c => c.innerText.replace(/\\s+/g, ' ').replace(/ — (standings|tournament website)[^)]*\\)?/g, '').slice(0, 260))""")
+    cards = await pg.evaluate("""() => [...document.querySelectorAll('main .card, main .champ-banner')].filter(c => c.classList.contains('champ-banner') || /U14 Tier 1|U14AA|U16B|U12A/.test(c.innerText) && /Lady Beaverbrook|Willie|Ajax|Pickering|Don Beer|Chestnut|Nick Smith|Community Arena/i.test(c.innerText)).map(c => c.innerText.replace(/\\s+/g, ' ').replace(/ — (standings|tournament website)[^)]*\\)?/g, '').slice(0, 260))""")
     print(f'== {title} ({at}) helper asked: {sorted(set(asked)) or "never"}')
     for c in cards: print('   ', c)
     if errs: print('   ERRORS', errs)
@@ -109,6 +122,19 @@ async def main():
         f = [x for x in c if '2:00 PM' in x]
         check(len(f) == 1 and 'Gorham' in f[0] and 'Nepean' in f[0] and 'FROM BRACKET' in f[0].upper(), 'Ajax: final shows Gorham vs Nepean from the semi results')
         check(not e, 'Ajax: no page errors')
+        # 8. Ajax U12A: two pools in one division, each with its own final
+        aj = dict(tz='America/Toronto', day='2026-12-06', offset='-05:00')
+        a, c, e = await run(b, 'Ajax U12A pools: semis seeded', '08:30', ajax_u12(), teams=str(MACKEY), **aj)
+        f2, f1 = [x for x in c if '2:00 PM' in x and 'U12A' in x], [x for x in c if '1:00 PM' in x and 'U12A' in x]
+        check(len(f2) == 1 and 'If Mackey wins the 9:00 semi' in f2[0] and 'Nepean' in f2[0], 'Ajax U12A: Yellow possible final "if Mackey wins the 9:00 semi" vs Nepean')
+        check(not f1, 'Ajax U12A: the Purple final is not on Mackey\'s list')
+        a, c, e = await run(b, 'Ajax U12A pools: Mackey won the semi', '11:00', ajax_u12(True), teams=str(MACKEY), **aj)
+        f2 = [x for x in c if '2:00 PM' in x and 'U12A' in x]
+        check(len(f2) == 1 and 'Mackey' in f2[0] and 'Nepean' in f2[0] and 'FROM BRACKET' in f2[0].upper(), 'Ajax U12A: Yellow final Mackey vs Nepean from the semi result')
+        a, c, e = await run(b, 'Ajax U12A pools: following Ottawa Ice (Purple)', '08:30', ajax_u12(), teams=str(DOHERTY), **aj)
+        f1, f2 = [x for x in c if '1:00 PM' in x and 'U12A' in x], [x for x in c if '2:00 PM' in x and 'U12A' in x]
+        check(len(f1) == 1 and 'If Doherty wins the 8:00 semi' in f1[0] and not f2, 'Ajax U12A: Purple possible final for Ottawa Ice, no Yellow final')
+        check(not e, 'Ajax U12A: no page errors')
         # 7. Arnprior: a final named only "U16 B Final" still gets its banners
         ar = dict(tz='America/Toronto', day='2026-11-29', offset='-05:00', tab='results')
         a, c, e = await run(b, 'Arnprior final, following the winner', '14:00', arnprior(), teams=str(KEITH), **ar)
