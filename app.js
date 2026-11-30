@@ -408,6 +408,15 @@
     .replace(/^(la coupe|le défi|tournoi)\s+(de ringuette\s+|ringuette\s+)?(de la |de l'|des |du |de |d')?/i, '')
     .replace(/\s+(édition\s+)?20\d\d$/i, '').trim() || name;
 
+  const PT_ROUND = /^(finale consolation|finale|demi-finale|quart de finale|huiti[eè]me de finale)\b/i;
+  const ptRoundOf = (g) => {
+    for (const x of [g.home, g.away]) {
+      const r = (x.round || '').trim() || (!x.id && (PT_ROUND.exec(x.name || '') || [])[1]) || '';
+      if (r) return r.toLowerCase();
+    }
+    return null;
+  };
+
   function normalizePt(data) {
     const out = new Map();
     for (const t of data.tournaments || []) {
@@ -433,6 +442,8 @@
           home: team(g.home, g.score && g.score.home),
           away: team(g.away, g.score && g.score.away),
           division, baseDivision: division, ptDivision: g.division,
+          // The round, from the teams ("Finale") or the placeholder ("Finale Gagnant match 0115").
+          ptRound: ptRoundOf(g),
           league: null, type: '', notes: '',
           completed: !!g.score, cancelled: false,
           tournament: source,
@@ -622,6 +633,7 @@
     const groups = new Map();
     for (const g of all) {
       g.bracket = null; g.round = null;
+      if (g.ptRound === 'finale') g.round = 'Final';  // Quebec tournaments say so on the page
       if (!(g.homeSlot || g.awaySlot) || g.cancelled) continue;
       const k = `${g.tournament ? `t${g.tournament.aid}` : `l${g.league ? g.league.key : ''}`}|${g.baseDivision}`;
       if (!groups.has(k)) groups.set(k, []);
@@ -637,8 +649,12 @@
       const fed = list.filter((g) => semiKind(g.homeSlot) || semiKind(g.awaySlot));
       if (!fed.length) continue;
       for (const g of fed) {
-        const kinds = [semiKind(g.homeSlot), semiKind(g.awaySlot)].filter(Boolean);
-        if (kinds.every((k) => k === kinds[0])) g.round = kinds[0] === 'winner' ? 'Final' : 'Bronze';
+        // Both sides from earlier games: final (winners) or bronze (losers).
+        // One side only: "1st Place vs Winner 3rd vs 2nd" (Ajax) is a final, but
+        // "2nd Place vs Loser of Game 33" (Kingston's step-ladder) is a semi.
+        const kinds = [semiKind(g.homeSlot), semiKind(g.awaySlot)];
+        if (kinds[0] && kinds[0] === kinds[1]) g.round = kinds[0] === 'winner' ? 'Final' : 'Bronze';
+        else if (kinds.includes('winner') && !kinds.includes('loser')) g.round = 'Final';
       }
       // "Winner of Game ###" can also feed semis from quarter-finals: only the
       // last such games are the final (and bronze).
@@ -1656,10 +1672,27 @@
       const REFS = /\b(winner|loser|gagnant|perdant|vainqueur)\b|\b[wl]\s*#?\d+\b|\bgame\s*#?\s*\d|\bmatch\s*#?\s*\w*\d/i;
       const understood = (l) => STANDINGS_LABEL.test(l) && !REFS.test(l) || !!semiKind(l) || PT_REF_LABEL.test(pt ? ptPlaceholder(l) : l);
       const unread = [...labels].filter((l) => REFS.test(l) && !understood(l));
-      const plainLabels = [...labels].filter((l) => !REFS.test(l) && !understood(l));
+      const plainLabels = [...labels].filter((l) => !REFS.test(l) && !understood(l) && !(PLAIN_FINAL.test(l) && !NOT_FINAL.test(l)));
       for (const l of unread.slice(0, 4)) add(problems, name, 'Playoff wording not understood', `"${l}": the app can't tell which games feed this one, so it can't show possible semis or finals.`);
       if (unread.length > 4) add(problems, name, 'Playoff wording not understood', `…and ${unread.length - 4} more labels like these.`);
       if (plainLabels.length) add(headsUp, name, 'Playoff teams set by the tournament', `${plainLabels.slice(0, 4).map((l) => `"${l}"`).join(', ')}${plainLabels.length > 4 ? '…' : ''}: no games named, so these show once the tournament posts the teams.`);
+      // What the app will make of each playoff division: is there a final (for
+      // the Champions/Finalists banners), and do a final's semi-final links add
+      // up (for possible finals)? Arnprior 2026 had finals labelled just "Final".
+      for (const div of localDivs) {
+        const inDiv = games.filter((g) => (pt ? g.ptDivision : g.baseDivision) === div && !g.cancelled);
+        const playoff = pt ? inDiv.filter((g) => g.ptRound) : inDiv.filter((g) => g.homeSlot || g.awaySlot);
+        if (!playoff.length || /\bfun\s*\d|\bu[79]\b|novice c/i.test(div)) continue;  // FUN: no standings or finals
+        if (!playoff.some((g) => g.round === 'Final')) add(problems, name, 'Final not recognized', `${div}: ${playoff.length} playoff game(s) but none the app sees as the final (labels like ${[...new Set(playoff.flatMap((g) => (pt ? [g.home.ptName, g.away.ptName] : [g.homeSlot, g.awaySlot])).filter(Boolean))].slice(0, 3).map((l) => `"${l}"`).join(', ')}), so no Champions or Finalists banner. The final may not be on the schedule yet, or its wording may be new.`);
+        if (pt) continue;
+        const fed = playoff.filter((g) => semiKind(g.homeSlot) || semiKind(g.awaySlot));
+        if (!fed.length) continue;
+        const firstFed = Math.min(...fed.map((g) => g.start.getTime()));
+        const before = playoff.filter((g) => !semiKind(g.homeSlot) && !semiKind(g.awaySlot) && g.start.getTime() < firstFed);
+        const refs = fed.flatMap((g) => [g.homeSlot, g.awaySlot].filter((l) => semiKind(l))).map(semiRef);
+        const expected = refs.every(Boolean) ? new Set(refs).size : refs.some(Boolean) ? -1 : 1;
+        if (expected !== before.length) add(problems, name, 'Semi-finals don\'t line up', `${div}: the final names ${expected < 1 ? 'its semis in mixed wording' : `${expected} semi-final(s)`} but the app finds ${before.length} playoff game(s) before it, so it can't show possible finals.`);
+      }
       // 3. Games the live-score helper can't look up.
       const noKey = games.filter((g) => !liveKey(g));
       if (noKey.length) add(problems, name, 'Live results not possible', `${noKey.length} of ${games.length} games have no game number or ID the helper can use.`);
@@ -1691,8 +1724,22 @@
       }
       tournaments.push({ name, start: meta.start, end: meta.end, source: pt ? 'Planitournoi' : 'RAMP', teams: matched.map(({ t }) => t.ptName || t.name), unmatched: unmatched.map(({ t }) => t.ptName || t.name), games: games.length, playoffLabels: [...labels].slice(0, 12), helper });
     }
-    const summary = `${tournaments.length} tournament(s) with Ottawa-area teams in the next ${days} days: ${problems.length} problem(s), ${headsUp.length} heads-up.`;
-    return { summary, checkedAt: new Date().toISOString(), problems, headsUp, tournaments };
+    // One line per tournament and kind of finding: "U14A: …" ×5 becomes one line naming the divisions.
+    const merge = (list) => {
+      const out = [], by = new Map();
+      for (const x of list) {
+        const k = `${x.tournament}|${x.what}`;
+        if (!by.has(k)) { by.set(k, { ...x, more: [] }); out.push(by.get(k)); } else by.get(k).more.push(x.detail);
+      }
+      return out.map(({ more, ...x }) => {
+        if (!more.length) return x;
+        const divs = more.map((d) => /^([^:"]{1,24}):/.exec(d)?.[1]).filter(Boolean);
+        return { ...x, detail: `${x.detail} Same in ${divs.length === more.length ? divs.join(', ') : `${more.length} more`}.` };
+      });
+    };
+    const P = merge(problems), H = merge(headsUp);
+    const summary = `${tournaments.length} tournament(s) with Ottawa-area teams in the next ${days} days: ${P.length} problem(s), ${H.length} heads-up.`;
+    return { summary, checkedAt: new Date().toISOString(), problems: P, headsUp: H, tournaments };
   };
 
   render();

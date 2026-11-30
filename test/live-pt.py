@@ -7,14 +7,15 @@ from playwright.async_api import async_playwright
 PORT = sys.argv[1] if len(sys.argv) > 1 else '8765'
 IRVINE = {'name': 'West Ottawa U16B Irvine', 'id': 101900}
 LEVIS = {'name': 'Lévis 2', 'id': 101908}
-def pt(score10=None, codes=False):
+def pt(score10=None, codes=False, final_done=False):
     return json.dumps({'source': 'test', 'updatedAt': '2026-11-22T14:00:00Z', 'today': '2026-11-22', 'tournaments': [{
         'id': 23700, 'name': 'Tournoi Test de Lévis', 'slug': 'tournoi-test', 'city': 'Lévis', 'province': 'quebec',
         'start': '2026-11-21', 'end': '2026-11-22', 'url': 'https://www.planitournoi.com/tournament_public.php?tournament_id=23700', 'standings': {},
         'games': [
             {'num': None if codes else 10, **({'code': 'CADB02'} if codes else {}), 'gameId': 900010, 'division': 'Fém Junior B', 'date': '2026-11-22', 'time': '09:00', 'arena': 'Aréna de Lévis - Glace 1', 'away': IRVINE, 'home': LEVIS, 'score': score10},
             {'num': 11, 'gameId': 900011, 'division': 'Fém Junior B', 'date': '2026-11-22', 'time': '09:15', 'arena': 'Aréna de Lévis - Glace 2', 'away': {'name': 'Bellechasse', 'id': 101886}, 'home': {'name': 'Sept-Îles', 'id': 101870}, 'score': None},
-            {'num': None if codes else 20, **({'code': 'CADB05'} if codes else {}), 'gameId': 900020, 'division': 'Fém Junior B', 'date': '2026-11-22', 'time': '15:15', 'arena': 'Aréna de Lévis - Glace 1', 'away': {'name': 'Finale Gagnant match 0010', 'id': None}, 'home': {'name': 'Finale Gagnant match 0011', 'id': None}, 'score': None},
+            {'num': None if codes else 20, **({'code': 'CADB05'} if codes else {}), 'gameId': 900020, 'division': 'Fém Junior B', 'date': '2026-11-22', 'time': '15:15', 'arena': 'Aréna de Lévis - Glace 1',
+             **({'away': dict(IRVINE, round='Finale'), 'home': {'name': 'Sept-Îles', 'id': 101870, 'round': 'Finale'}, 'score': {'away': 4, 'home': 2}} if final_done else {'away': {'name': 'Finale Gagnant match 0010', 'id': None}, 'home': {'name': 'Finale Gagnant match 0011', 'id': None}, 'score': None})},
             {'num': 30, 'gameId': 900030, 'division': 'Fém Cadette B', 'date': '2026-11-22', 'time': '15:30', 'arena': 'Aréna de Lévis - Glace 2', 'away': {'name': 'Finale Gagnant match 0040', 'id': None}, 'home': {'name': 'Finale Gagnant match 0041', 'id': None}, 'score': None},
         ]}]})
 HELPER = {'900010': {'num': 10, 'away': IRVINE, 'home': LEVIS, 'score': {'away': 5, 'home': 3}},
@@ -41,7 +42,7 @@ async def run(b, title, at, body, teams='409191', helper='ok', tab='upcoming'):
     await pg.clock.install(time=f'2026-11-22T{at}:00-05:00')
     await pg.goto(f'http://localhost:{PORT}/#teams={teams}'); await pg.wait_for_timeout(2500)
     if tab == 'results': await pg.click('[data-view=results]'); await pg.wait_for_timeout(300)
-    cards = await pg.evaluate("""() => [...document.querySelectorAll('main .card')].filter(c => /Lévis/i.test(c.innerText)).map(c => c.innerText.replace(/\\s+/g, ' ').replace(/ — (standings|tournament website)[^)]*\\)/g, '').slice(0, 240))""")
+    cards = await pg.evaluate("""() => [...document.querySelectorAll('main .card, main .champ-banner')].filter(c => /Lévis/i.test(c.innerText)).map(c => c.innerText.replace(/\\s+/g, ' ').replace(/ — (standings|tournament website)[^)]*\\)/g, '').slice(0, 240))""")
     print(f'== {title} ({at}, {tab}) helper asked: {asked or "never"}')
     for c in cards: print('   ', c)
     if errs: print('   ERRORS', errs)
@@ -65,6 +66,8 @@ async def main():
         check(a == ['/pt/23700?g=900020'], 'finished game no longer asked about, the final still is')
         a, c, e = await run(b, 'game codes instead of numbers (Pointe-Claire)', '12:00', pt(codes=True), tab='results')
         check(a == ['/pt/23700?g=900010,900020'] and any('Irvine 5' in x and 'Lévis 2 3' in x for x in c), 'game codes: result picked up by game ID')
+        a, c, e = await run(b, 'Quebec final played, Irvine won', '18:00', pt(score10={'away': 5, 'home': 3}, final_done=True), tab='results')
+        check(any('CHAMPIONS' in x.upper() and 'Irvine' in x and '4–2' in x for x in c), 'Quebec final: Champions banner (round "Finale" from Planitournoi)')
         a, c, e = await run(b, 'not following anyone there', '12:00', pt(), teams='398264')
         check(a == [], 'no requests when no followed team plays there')
         print('All checks passed' if not bad else f'{bad} check(s) failed')

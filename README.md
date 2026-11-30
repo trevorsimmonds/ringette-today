@@ -60,7 +60,9 @@ For every tournament in that window with an Ottawa-area team it reports:
 
 - **Problems:** Ottawa-area teams the app can't link to their league team;
   playoff labels that name the games feeding them in wording the app can't
-  read; games the live-score helper can't look up; RAMP tournaments outside
+  read; divisions with playoffs where no game counts as the final (no
+  Champions/Finalists banner) or where a final's semi-final links don't add
+  up (no possible finals); games the live-score helper can't look up; RAMP tournaments outside
   Ontario/Quebec without a `tz` in tournaments.json; the live-score helper not
   reading that tournament's games; RAMP or Quebec tournament data more than 3
   hours old.
