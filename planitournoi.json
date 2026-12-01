@@ -1,6 +1,6 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-11-30T08:07:51.174Z",
+ "updatedAt": "2026-12-01T04:59:11.242Z",
  "today": "2026-11-30",
  "tournaments": [
   {
@@ -1806,7 +1806,7 @@
      "time": "07:00",
      "arena": "Glace Branchaud",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 4",
+      "name": "Demi-finale Groupe A Pos. 3",
       "id": null
      },
      "home": {
@@ -1857,7 +1857,7 @@
      "time": "07:15",
      "arena": "Glace Kruger",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 3",
+      "name": "Demi-finale Groupe A Pos. 4",
       "id": null
      },
      "home": {
@@ -2010,7 +2010,7 @@
      "time": "10:00",
      "arena": "Glace C - Gerik",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 4",
+      "name": "Demi-finale Groupe A Pos. 3",
       "id": null
      },
      "home": {
@@ -2027,7 +2027,7 @@
      "time": "10:00",
      "arena": "Glace Branchaud",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 3",
+      "name": "Demi-finale Groupe A Pos. 4",
       "id": null
      },
      "home": {
@@ -2146,7 +2146,7 @@
      "time": "12:15",
      "arena": "Glace Branchaud",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 4",
+      "name": "Demi-finale Groupe A Pos. 3",
       "id": null
      },
      "home": {
@@ -2248,7 +2248,7 @@
      "time": "13:30",
      "arena": "Glace D - Dilawri Auto",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 3",
+      "name": "Demi-finale Groupe A Pos. 4",
       "id": null
      },
      "home": {
