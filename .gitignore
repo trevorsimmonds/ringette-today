@@ -5,3 +5,6 @@ logos/*
 .wrangler/
 node_modules/
 worker/.stats.env
+
+# helper usage reports (scripts/helper-insights.mjs): kept on this Mac only
+stats/
