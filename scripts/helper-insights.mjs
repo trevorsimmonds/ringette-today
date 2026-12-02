@@ -11,6 +11,7 @@
 //   node scripts/helper-insights.mjs --sample     one log entry (IP addresses removed), to see the fields
 //
 // Each run also saves its report in stats/ (kept out of git):
+//   stats/helper-insights.html (the report as a page: open it in a browser),
 //   stats/helper-insights.txt (latest report), stats/helper-insights.json
 //   (latest summary), and stats/helper-insights-YYYY-MM-DD.txt (one per day).
 //
@@ -19,6 +20,7 @@
 // Account › Account Analytics › Read (for the 7-day counts).
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
+import { htmlReport } from './helper-insights-html.mjs';
 
 const WORKER = 'ringette-live';
 const TZ = 'America/Toronto';
@@ -188,11 +190,37 @@ const endpointOf = (url) => { try { const p = new URL(url).pathname; return p ==
 const originOf = (o) => (!o ? 'no origin (direct visit, bot or script)' : /trevorsimmonds\.github\.io/.test(o) ? 'the live app (github.io)' : /localhost|127\.0\.0\.1/.test(o) ? 'local testing (localhost)' : o.replace(/^https?:\/\//, '').replace(/\/.*$/, ''));
 
 // ---------- game names, from the app's own data files ----------
-export async function gameNames(root = ROOT) {
+export async function gameNames(root = ROOT, { history = false } = {}) {
   const names = new Map();
   const read = async (f) => { try { return JSON.parse(await readFile(new URL(f, root), 'utf8')); } catch { return null; } };
-  const ramp = await read('ramp.json');
-  const tours = (await read('tournaments.json'))?.tournaments || [];
+  // Finished tournaments drop out of the data files; earlier versions in git still have them.
+  if (history) {
+    const { execFileSync } = await import('node:child_process');
+    const cwd = new URL('.', root).pathname;
+    for (const file of ['planitournoi.json', 'ramp.json']) {
+      let revs = [];
+      try { revs = execFileSync('git', ['log', '--format=%H', '-n', '12', '--since=21 days ago', '--', file], { cwd, encoding: 'utf8' }).split('\n').filter(Boolean); } catch { /* not a git folder */ }
+      for (const rev of revs.reverse()) {
+        try { addNames(names, file, JSON.parse(execFileSync('git', ['show', `${rev}:${file}`], { cwd, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 })), await read('tournaments.json')); } catch { /* skip */ }
+      }
+    }
+  }
+  addNames(names, 'ramp.json', await read('ramp.json'), await read('tournaments.json'));
+  addNames(names, 'planitournoi.json', await read('planitournoi.json'));
+  return names;
+}
+function addNames(names, file, data, toursFile) {
+  if (!data) return;
+  if (file === 'planitournoi.json') {
+    for (const t of data.tournaments || []) for (const g of t.games || []) {
+      const n = `${(g.date || '').slice(5).replace('-', '/')} ${g.home?.name || '?'} vs ${g.away?.name || '?'} · ${t.name}`;
+      if (g.gameId) names.set(`pt:${t.id}:${g.gameId}`, n);
+      if (g.num != null) names.set(`pt:${t.id}:${g.num}`, n);
+    }
+    return;
+  }
+  const ramp = data;
+  const tours = toursFile?.tournaments || [];
   const siteOf = (t) => (/fredericton/i.test(t?.site || t?.city || '') ? 'fredericton' : 'ontario');
   const label = (g, where) => `${(g.sDate || '').slice(5, 10).replace('-', '/')} ${g.HomeTeamName || '?'} vs ${g.AwayTeamName || '?'}${where ? ` · ${where}` : ''}`;
   for (const [key, lg] of Object.entries(ramp?.leagues || {})) for (const g of lg.games || []) names.set(`${key}:${g.GID}`, label(g, key.toUpperCase()));
@@ -200,13 +228,6 @@ export async function gameNames(root = ROOT) {
     const meta = tours.find((x) => String(x.aid) === aid);
     for (const g of t.games || []) names.set(`${siteOf(meta)}:${g.GID}`, label(g, meta?.short || meta?.name || `tournament ${aid}`));
   }
-  const pt = await read('planitournoi.json');
-  for (const t of pt?.tournaments || []) for (const g of t.games || []) {
-    const n = `${(g.date || '').slice(5).replace('-', '/')} ${g.home?.name || '?'} vs ${g.away?.name || '?'} · ${t.name}`;
-    if (g.gameId) names.set(`pt:${t.id}:${g.gameId}`, n);
-    if (g.num != null) names.set(`pt:${t.id}:${g.num}`, n);
-  }
-  return names;
 }
 
 // ---------- the summary ----------
@@ -219,6 +240,8 @@ export function summarize(events, names = new Map()) {
   const devKey = (r) => { const d = device(r.ua); return `${d.os}|${d.browser}|${r.city || r.region || r.country || '?'}|${r.asn || ''}|${r.ua || ''}`; };
   const byDay = new Map(), byOs = new Map(), byBrowser = new Map(), byPlace = new Map(), byCountry = new Map(), byEndpoint = new Map(), byOrigin = new Map(), byStatus = new Map(), byKind = new Map();
   const gameReq = new Map(), gameDevs = new Map(), devicesByDay = new Map(), devOs = new Map();
+  const hours = new Map(), byProvince = new Map(), peopleDevs = new Set(); let peopleRequests = 0;
+  const hourKey = (ts) => { const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' }).formatToParts(new Date(ts)).map((x) => [x.type, x.value])); return `${p.year}-${p.month}-${p.day}T${p.hour}`; };
   const wall = [], cpu = [];
   const lastSeen = new Map(); let sessions = 0; const sessionMinutes = [];
   const sessStart = new Map();
@@ -231,7 +254,15 @@ export function summarize(events, names = new Map()) {
     if (r.wallMs) wall.push(r.wallMs); if (r.cpuMs) cpu.push(r.cpuMs);
     if (!devicesByDay.has(day)) devicesByDay.set(day, new Set()); devicesByDay.get(day).add(k);
     devOs.set(k, d.os);
-    for (const g of gamesAsked(r.url)) { inc(gameReq, g); if (!gameDevs.has(g)) gameDevs.set(g, new Set()); gameDevs.get(g).add(k); }
+    if (d.kind === 'person') {
+      peopleRequests++; peopleDevs.add(k);
+      const hk = hourKey(r.ts);
+      if (!hours.has(hk)) hours.set(hk, { requests: 0, devices: new Set() });
+      hours.get(hk).requests++; hours.get(hk).devices.add(k);
+      inc(byProvince, [r.region, r.country].filter(Boolean).join(', ') || 'unknown');
+      // games: people only (not checks from the Claude app or test browsers)
+      for (const g of gamesAsked(r.url)) { inc(gameReq, g); if (!gameDevs.has(g)) gameDevs.set(g, new Set()); gameDevs.get(g).add(k); }
+    }
     const prev = lastSeen.get(k);
     if (!prev || r.ts - prev > SESSION_GAP_MS) { if (prev) sessionMinutes.push((prev - sessStart.get(k)) / 60000); sessions++; sessStart.set(k, r.ts); }
     lastSeen.set(k, r.ts);
@@ -240,6 +271,9 @@ export function summarize(events, names = new Map()) {
   const top = (m, n = 15) => [...m].sort((a, b) => b[1] - a[1]).slice(0, n);
   const devicesByOs = new Map(); for (const os of devOs.values()) inc(devicesByOs, os);
   return {
+    peopleRequests, peopleDevices: peopleDevs.size,
+    hours: [...hours].sort((a, b) => (a[0] < b[0] ? -1 : 1)).map(([hour, v]) => ({ hour, requests: v.requests, devices: v.devices.size })),
+    provinces: top(byProvince, 12),
     from: rows[0]?.ts ? new Date(rows[0].ts).toISOString() : null,
     to: rows.at(-1)?.ts ? new Date(rows.at(-1).ts).toISOString() : null,
     requests: rows.length,
@@ -328,7 +362,7 @@ async function main(argv) {
   }
   let hourly = null;
   try { hourly = await fetchHourly({ account, token, days: 7 }); } catch { /* the token may not have Account Analytics; the logs part still works */ }
-  const s = summarize(events, await gameNames());
+  const s = summarize(events, await gameNames(ROOT, { history: true }));
   const text = report(s, hourly, days);
   const json = JSON.stringify({ ...s, hourly, ranAt: new Date().toISOString(), days }, null, 2);
   console.log(argv.includes('--json') ? json : text);
@@ -336,6 +370,7 @@ async function main(argv) {
   await save('helper-insights.txt', `${text}\n`);
   await save('helper-insights.json', `${json}\n`);
   await save(`helper-insights-${today}.txt`, `${text}\n`);
+  await save('helper-insights.html', htmlReport(s, hourly, { tz: TZ }));
   console.error(`\nSaved to ${saved.join(', ')}`);
 }
 

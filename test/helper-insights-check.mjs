@@ -64,6 +64,12 @@ const denied = async () => new Response(JSON.stringify({ success: false, errors:
 let err; try { await fetchEvents({ account: 'a', token: 't', from: 0, to: 1, fetchFn: denied }); } catch (e) { err = e; }
 check(err && err.status === 403, 'a token without the logs permission is reported, not hidden');
 
+// the page
+const { htmlReport } = await import('../scripts/helper-insights-html.mjs');
+const page = htmlReport(s, [{ dimensions: { datetimeHour: '2026-11-29T16:00:00Z' }, sum: { requests: 30 } }]);
+check(page.startsWith('<!doctype html>') && page.includes('Who\'s following the live scores') && !page.includes('203.0.113') && !/<script[^>]+src=/.test(page), 'the page: self-contained, no IP addresses, no outside scripts');
+check(s.peopleDevices === 3 && s.peopleRequests === 40 && s.hours.length > 0 && s.provinces.length > 0, 'people-only figures for the page (Claude app and test browsers left out)');
+
 // real game names from the app's data files
 const real = await gameNames();
 check(real.size > 1000 && [...real.values()].some((n) => /Fredericton|Early Bird/.test(n)), `game names from ramp.json and planitournoi.json (${real.size})`);
