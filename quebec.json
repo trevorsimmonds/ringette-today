@@ -1,6 +1,6 @@
 {
  "source": "https://membres.ringuette-quebec.qc.ca/cedules_liste_web.asp",
- "updatedAt": "2026-11-30T13:53:50.522Z",
+ "updatedAt": "2026-12-03T02:32:25.435Z",
  "leagues": [
   {
    "id": 104,
@@ -1060,7 +1060,11 @@
    "arena": "Bob Birnie - Pointe-Claire",
    "home": "Lac St-Louis",
    "away": "BLL",
-   "detailId": 23332
+   "detailId": 23332,
+   "score": {
+    "away": 4,
+    "home": 5
+   }
   },
   {
    "num": 1046,
@@ -1104,7 +1108,11 @@
    "arena": "Kirkland - LSL",
    "home": "Lac St-Louis",
    "away": "Eastern surge",
-   "detailId": 23334
+   "detailId": 23334,
+   "score": {
+    "away": 6,
+    "home": 1
+   }
   },
   {
    "num": 2034,
