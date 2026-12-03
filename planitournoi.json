@@ -1,7 +1,7 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-01T04:59:11.242Z",
- "today": "2026-11-30",
+ "updatedAt": "2026-12-03T13:55:00.560Z",
+ "today": "2026-12-03",
  "tournaments": [
   {
    "id": 23693,
@@ -45,7 +45,10 @@
       "name": "South Side Snipers",
       "id": 101612
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 6
+     }
     },
     {
      "num": 2,
