@@ -116,23 +116,23 @@ async def main():
         # 6. Ajax: semis seeded, final named "Winner 4th vs 1st" / "Winner 3rd vs 2nd"
         aj = dict(tz='America/Toronto', day='2026-12-06', offset='-05:00')
         a, c, e = await run(b, 'Ajax: semis seeded, not played', '08:00', ajax(), **aj)
-        f = [x for x in c if '2:00 PM' in x]
+        f = [x for x in c if '2:00 PM –' in x]
         check(len(f) == 1 and 'POSSIBLE GAME' in f[0] and 'If Gorham wins the 8:15 semi' in f[0], 'Ajax: possible final "if Gorham wins the 8:15 semi"')
         a, c, e = await run(b, 'Ajax: semis played', '11:00', ajax(True), **aj)
-        f = [x for x in c if '2:00 PM' in x]
+        f = [x for x in c if '2:00 PM –' in x]
         check(len(f) == 1 and 'Gorham' in f[0] and 'Nepean' in f[0] and 'FROM BRACKET' in f[0].upper(), 'Ajax: final shows Gorham vs Nepean from the semi results')
         check(not e, 'Ajax: no page errors')
         # 8. Ajax U12A: two pools in one division, each with its own final
         aj = dict(tz='America/Toronto', day='2026-12-06', offset='-05:00')
         a, c, e = await run(b, 'Ajax U12A pools: semis seeded', '08:30', ajax_u12(), teams=str(MACKEY), **aj)
-        f2, f1 = [x for x in c if '2:00 PM' in x and 'U12A' in x], [x for x in c if '1:00 PM' in x and 'U12A' in x]
+        f2, f1 = [x for x in c if '2:00 PM –' in x and 'U12A' in x], [x for x in c if '1:00 PM –' in x and 'U12A' in x]
         check(len(f2) == 1 and 'If Mackey wins the 9:00 semi' in f2[0] and 'Nepean' in f2[0], 'Ajax U12A: Yellow possible final "if Mackey wins the 9:00 semi" vs Nepean')
         check(not f1, 'Ajax U12A: the Purple final is not on Mackey\'s list')
         a, c, e = await run(b, 'Ajax U12A pools: Mackey won the semi', '11:00', ajax_u12(True), teams=str(MACKEY), **aj)
-        f2 = [x for x in c if '2:00 PM' in x and 'U12A' in x]
+        f2 = [x for x in c if '2:00 PM –' in x and 'U12A' in x]
         check(len(f2) == 1 and 'Mackey' in f2[0] and 'Nepean' in f2[0] and 'FROM BRACKET' in f2[0].upper(), 'Ajax U12A: Yellow final Mackey vs Nepean from the semi result')
         a, c, e = await run(b, 'Ajax U12A pools: following Ottawa Ice (Purple)', '08:30', ajax_u12(), teams=str(DOHERTY), **aj)
-        f1, f2 = [x for x in c if '1:00 PM' in x and 'U12A' in x], [x for x in c if '2:00 PM' in x and 'U12A' in x]
+        f1, f2 = [x for x in c if '1:00 PM –' in x and 'U12A' in x], [x for x in c if '2:00 PM –' in x and 'U12A' in x]
         check(len(f1) == 1 and 'If Doherty wins the 8:00 semi' in f1[0] and not f2, 'Ajax U12A: Purple possible final for Ottawa Ice, no Yellow final')
         check(not e, 'Ajax U12A: no page errors')
         # 7. Arnprior: a final named only "U16 B Final" still gets its banners

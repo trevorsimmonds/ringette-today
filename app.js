@@ -328,7 +328,7 @@
   function clubOf(name) {
     const [base, coach = ''] = String(name).split(/\s+-\s+/);
     let key = plain(base).replace(/\(.*?\)/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim().split(' ')
-      .filter((w) => w && !/^(u|m)?\d{1,2}(aa|bb|a|b|c)?$/.test(w) && !/^(aa|bb|a|b|c|fem|feminin)$/.test(w))
+      .filter((w) => w && !/^(u|m)?\d{1,2}(aa|bb|a|b|c)?$/.test(w) && !/^(aa|bb|a|b|c|fem|feminin|fun\d?)$/.test(w))
       .join(' ');
     const raw = key;
     for (const [re, to] of CLUB_ALIASES) if (re.test(key)) { key = to; break; }
@@ -340,7 +340,10 @@
     const m = /\b[um]\s?(\d{1,2})\s?(aa|bb|a|b|c)?\b/i.exec(s || '') || /\b(\d{2})\s?(aa|bb|a|b|c)\b/i.exec(s || '');
     if (m) return { age: +m[1], level: (m[2] || '').toUpperCase() };
     const q = /\b(novice|atome|benjamine?|junior|cadette?)\b\s*(aa|bb|a|b|c)?\b/i.exec(plain(s || ''));
-    return q ? { age: QC_AGES[q[1].toLowerCase()], level: (q[2] || '').toUpperCase() } : null;
+    if (q) return { age: QC_AGES[q[1].toLowerCase()], level: (q[2] || '').toUpperCase() };
+    // FUN levels by age group: FUN1 ~U7, FUN2 U9, FUN3 U10 (Quebec's Novice).
+    const f = /\bfun\s?([123])\b/i.exec(s || '');
+    return f ? { age: { 1: 7, 2: 9, 3: 10 }[f[1]], level: '' } : null;
   }
   // Club and coach guesses for a tournament team name, best first. Some names
   // have no " - " before the coach ("West Ottawa U16B Irvine"), so shorter
@@ -355,6 +358,13 @@
         const raw = key;
         for (const [re, to] of CLUB_ALIASES) if (re.test(key)) { key = to; break; }
         out.push({ key, raw, coach: w.slice(i).join(' ') });
+      }
+      // Club last ("U16A Sirenko WORA"): only trusted when the coach matches too.
+      for (let i = 1; i < w.length; i++) {
+        let key = w.slice(i).join(' ');
+        const raw = key;
+        for (const [re, to] of CLUB_ALIASES) if (re.test(key)) { key = to; break; }
+        out.push({ key, raw, coach: w.slice(0, i).join(' '), suffix: true });
       }
     }
     return out;
@@ -388,6 +398,7 @@
         if (!club.key) continue;
         const cands = sameAge.filter((t) => clubOf(t.name).key === club.key);
         if (!cands.length) continue;
+        if (club.suffix) { const c = cands.find((t) => clubOf(t.name).coach === club.coach); if (c) { hit = c; break; } continue; }
         hit = (club.coach && cands.find((t) => plain(t.name).includes(club.coach)))
           || cands.find((t) => state.tracked.has(t.id)) || cands[0];
         break;
@@ -518,6 +529,17 @@
       });
     }
     for (const g of all) if (!g.end) g.end = new Date(g.start.getTime() + 3600000);
+    // Listed end times are shown as the source has them, even when they run
+    // into the next game on the same ice (Ajax 2026 lists every game as two
+    // hours, with a game every hour). The Thursday check counts these so the
+    // organizer can be told; the app doesn't change them.
+    state.overlapEnds = new Map();  // tournament → games ending after the next one on that ice starts
+    for (const list of state.byIce.values()) {
+      list.forEach((g, i) => {
+        const next = list.slice(i + 1).find((x) => x.start > g.start);
+        if (g.tournament && next && next.start < g.end) state.overlapEnds.set(g.tournament.aid, (state.overlapEnds.get(g.tournament.aid) || 0) + 1);
+      });
+    }
     state.byBuilding = new Map();
     for (const g of all) {
       if (g.cancelled) continue;
@@ -1629,7 +1651,7 @@
   // a missing time zone, data the GitHub jobs haven't refreshed, missing logos.
   // With probe (default), it also asks the helper for one game per tournament.
   // Returns { summary, problems, headsUp, tournaments }; nothing is sent anywhere.
-  const LOCAL_TEAM = /\b(west ottawa|wora|ottawa|nepean|gloucester|cumberland|gcra|cora|metcalfe|kanata|orl[eé]ans|arnprior|clarence|rockland|kingston|upper ottawa valley|eastern ontario)\b/i;
+  const LOCAL_TEAM = /\b(west ottawa|wora|ottawa|nepean|gloucester|cumberland|gcra|cora|metcalfe|kanata|orl[eé]ans|arnprior|clarence|rockland|kingston|kra|upper ottawa valley|eastern ontario)\b/i;
   const STANDINGS_LABEL = /\b\d+\s*(st|nd|rd|th|er|e|ème)\b|\bplace\b|\bpos\.?\s*\d|\bgroup|\bgroupe|\bpool|\bmeilleure?|\bbest\b|\bpremier|\bdeuxi[eè]me|\bclassement|\bseed/i;
   const PT_REF_LABEL = /\b(winner|loser) of game\s*\w+/i;
   window.ringetteTodayCheck = async ({ days = 10, probe = true } = {}) => {
@@ -1710,6 +1732,9 @@
       // 3. Games the live-score helper can't look up.
       const noKey = games.filter((g) => !liveKey(g));
       if (noKey.length) add(problems, name, 'Live results not possible', `${noKey.length} of ${games.length} games have no game number or ID the helper can use.`);
+      // End times that run into the next game on the same ice (Ajax 2026: two hours, a game every hour).
+      const overlaps = (state.overlapEnds && state.overlapEnds.get(aid)) || 0;
+      if (overlaps >= 5) add(headsUp, name, 'End times run into the next game', `${overlaps} games are listed as ending after the next game on the same ice starts (the app shows them as listed, so before/after says "overlaps"). Worth telling the organizer.`);
       // 4. Time zone: RAMP tournaments outside Ontario/Quebec need tz in tournaments.json.
       const prov = /,\s*([A-Z]{2})\s*$/.exec(meta.city || '')?.[1];
       if (!pt && prov && !['ON', 'QC'].includes(prov) && !meta.tz) add(problems, name, 'Time zone missing', `${meta.city} may not be on Ottawa time: add "tz" to tournaments.json.`);
