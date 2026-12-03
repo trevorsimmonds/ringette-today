@@ -53,9 +53,13 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add planitournoi.json
             git commit -m "Update Quebec tournaments"
-            # The LERQ job may have pushed in the meantime.
-            git pull --rebase
-            git push
+            # Another job may push at the same moment, so get the latest and
+            # try again (a few times, a little apart) if the push is rejected.
+            for i in 1 2 3 4 5; do
+              git pull --rebase && git push && break
+              [ "$i" = 5 ] && exit 1
+              sleep $((i * 5))
+            done
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
       - name: Republish the site
