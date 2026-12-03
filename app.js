@@ -576,6 +576,16 @@
         out = { key: `bldg:${m[1].trim()}`, name: m[1].trim(), pad: `${kind} ${m[3].toUpperCase()}` };
       }
     }
+    // The same without a dash: "Ajax Community Arena 3", "Don Beer Arena 1",
+    // "Countryside Arena Pad 2" (building "Ajax Community Arena", pad "Arena 3").
+    if (out.key.startsWith('rink:')) {
+      const m = /^(.+?)\s+(pad|arena|rink|ice)\s+([a-z]|\d{1,2})$/i.exec(arena.trim());
+      if (m) {
+        const kind = m[2][0].toUpperCase() + m[2].slice(1).toLowerCase();
+        const name = kind === 'Arena' ? `${m[1].trim()} Arena` : m[1].trim();
+        out = { key: `bldg:${name}`, name, pad: `${kind} ${m[3].toUpperCase()}` };
+      }
+    }
     buildingCache.set(arena, out);
     return out;
   }
