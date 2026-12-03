@@ -1,6 +1,6 @@
 // Ringette Today service worker: caches the app shell so it opens offline.
 // Schedule data is fetched by the app itself and kept in localStorage.
-const CACHE = 'ringette-today-v39';
+const CACHE = 'ringette-today-v40';
 const SHELL = [
   './',
   'index.html',

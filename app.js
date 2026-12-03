@@ -1745,6 +1745,22 @@
       // End times that run into the next game on the same ice (Ajax 2026: two hours, a game every hour).
       const overlaps = (state.overlapEnds && state.overlapEnds.get(aid)) || 0;
       if (overlaps >= 5) add(headsUp, name, 'End times run into the next game', `${overlaps} games are listed as ending after the next game on the same ice starts (the app shows them as listed, so before/after says "overlaps"). Worth telling the organizer.`);
+      // Pads of one building the app doesn't group (Ajax 2026: "Ajax Community
+      // Arena 1"–"4" had no dash, so the rink popup showed each pad alone).
+      const stems = new Map();
+      for (const g of games) {
+        if (g.cancelled || !g.arena || buildingOf(g.arena).key.startsWith('bldg:')) continue;
+        const m = /^(.+?)\s*(?:[-–,]\s*)?(?:pad|arena|rink|ice|glace|sheet|surface|patinoire)?\s*#?\s*(?:[a-z]|\d{1,2})$/i.exec(g.arena.trim());
+        if (!m || m[1].trim().length < 4) continue;
+        const k = plain(m[1]).replace(/[^a-z0-9]+/g, ' ').trim();
+        if (!stems.has(k)) stems.set(k, new Set());
+        stems.get(k).add(g.arena.trim());
+      }
+      for (const set of stems.values()) {
+        if (set.size < 2) continue;
+        const list = [...set].sort();
+        add(problems, name, 'Pads not grouped', `${list.map((x) => `"${x}"`).join(', ')} look like pads of one building, but the app treats each as its own rink, so the rink popup and "also here" don't show the other pads. Teach buildingOf this naming.`);
+      }
       // 4. Time zone: RAMP tournaments outside Ontario/Quebec need tz in tournaments.json.
       const prov = /,\s*([A-Z]{2})\s*$/.exec(meta.city || '')?.[1];
       if (!pt && prov && !['ON', 'QC'].includes(prov) && !meta.tz) add(problems, name, 'Time zone missing', `${meta.city} may not be on Ottawa time: add "tz" to tournaments.json.`);
