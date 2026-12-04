@@ -1,6 +1,6 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-04T11:13:41.620Z",
+ "updatedAt": "2026-12-04T19:41:55.045Z",
  "today": "2026-12-04",
  "tournaments": [
   {
@@ -185,7 +185,10 @@
       "name": "Vortex de Gatineau",
       "id": 101732
      },
-     "score": null
+     "score": {
+      "away": 0,
+      "home": 7
+     }
     },
     {
      "num": 10,
@@ -202,7 +205,10 @@
       "name": "Avalanches",
       "id": 101696
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 0
+     }
     },
     {
      "num": 11,
@@ -219,7 +225,10 @@
       "name": "Vortex de Gatineau",
       "id": 101732
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 8
+     }
     },
     {
      "num": 12,
@@ -236,7 +245,10 @@
       "name": "BKRA Flames Blue",
       "id": 102380
      },
-     "score": null
+     "score": {
+      "away": 8,
+      "home": 4
+     }
     },
     {
      "num": 13,
