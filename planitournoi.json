@@ -1,7 +1,7 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-03T13:55:00.560Z",
- "today": "2026-12-03",
+ "updatedAt": "2026-12-04T11:13:41.620Z",
+ "today": "2026-12-04",
  "tournaments": [
   {
    "id": 23693,
@@ -65,7 +65,10 @@
       "name": "Vortex de Gatineau - Brousseau",
       "id": 101730
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 8
+     }
     },
     {
      "num": 3,
@@ -82,7 +85,10 @@
       "name": "Ice breakers",
       "id": 104545
      },
-     "score": null
+     "score": {
+      "away": 12,
+      "home": 5
+     }
     },
     {
      "num": 4,
@@ -99,7 +105,10 @@
       "name": "Nepean Ravens",
       "id": 102249
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 4
+     }
     },
     {
      "num": 5,
@@ -116,7 +125,10 @@
       "name": "Nepean Ravens Fun 3-Gauthier",
       "id": 102985
      },
-     "score": null
+     "score": {
+      "away": 7,
+      "home": 10
+     }
     },
     {
      "num": 6,
@@ -133,7 +145,10 @@
       "name": "Open A - Villeneuve",
       "id": 102979
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 1
+     }
     },
     {
      "num": 7,
@@ -150,7 +165,10 @@
       "name": "South Side Snipers",
       "id": 101612
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 6
+     }
     },
     {
      "num": 8,
