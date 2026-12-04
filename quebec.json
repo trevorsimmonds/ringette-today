@@ -1,6 +1,6 @@
 {
  "source": "https://membres.ringuette-quebec.qc.ca/cedules_liste_web.asp",
- "updatedAt": "2026-12-03T02:32:25.435Z",
+ "updatedAt": "2026-12-04T04:28:40.315Z",
  "leagues": [
   {
    "id": 104,
@@ -1036,7 +1036,11 @@
    "arena": "Bob Birnie - Pointe-Claire",
    "home": "Lac St-Louis",
    "away": "BLL",
-   "detailId": 23417
+   "detailId": 23417,
+   "score": {
+    "away": 3,
+    "home": 5
+   }
   },
   {
    "num": 1044,
