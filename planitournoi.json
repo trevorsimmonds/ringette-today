@@ -1,6 +1,6 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-04T19:41:55.045Z",
+ "updatedAt": "2026-12-04T19:52:25.038Z",
  "today": "2026-12-04",
  "tournaments": [
   {
@@ -265,7 +265,10 @@
       "name": "Ice breakers",
       "id": 104545
      },
-     "score": null
+     "score": {
+      "away": 14,
+      "home": 13
+     }
     },
     {
      "num": 14,
@@ -282,7 +285,10 @@
       "name": "Power",
       "id": 101745
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 3
+     }
     },
     {
      "num": 15,
@@ -316,7 +322,10 @@
       "name": "Vortex de Gatineau - Fortin",
       "id": 101734
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 6
+     }
     },
     {
      "num": 17,
