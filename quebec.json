@@ -1,6 +1,6 @@
 {
  "source": "https://membres.ringuette-quebec.qc.ca/cedules_liste_web.asp",
- "updatedAt": "2026-12-04T04:28:40.315Z",
+ "updatedAt": "2026-12-04T14:58:25.767Z",
  "leagues": [
   {
    "id": 104,
@@ -1088,7 +1088,11 @@
    "arena": "St-Basile-Jean Rougeau",
    "home": "Rive-Sud",
    "away": "Eastern surge",
-   "detailId": 23333
+   "detailId": 23333,
+   "score": {
+    "away": 1,
+    "home": 8
+   }
   },
   {
    "num": 1047,
