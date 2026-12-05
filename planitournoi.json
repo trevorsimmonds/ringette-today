@@ -1,7 +1,7 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-05T02:24:49.633Z",
- "today": "2026-12-04",
+ "updatedAt": "2026-12-05T11:07:47.690Z",
+ "today": "2026-12-05",
  "tournaments": [
   {
    "id": 23693,
@@ -525,7 +525,10 @@
       "name": "Intrépides",
       "id": 102013
      },
-     "score": null
+     "score": {
+      "away": 6,
+      "home": 6
+     }
     },
     {
      "num": 27,
@@ -562,7 +565,10 @@
       "name": "Faucons LSH",
       "id": 101623
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 3
+     }
     },
     {
      "num": 29,
@@ -599,7 +605,10 @@
       "name": "Phénix ARSEB",
       "id": 103080
      },
-     "score": null
+     "score": {
+      "away": 7,
+      "home": 3
+     }
     },
     {
      "num": 31,
@@ -667,7 +676,10 @@
       "name": "Rockets",
       "id": 101747
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 5
+     }
     },
     {
      "num": 35,
@@ -684,7 +696,10 @@
       "name": "Avalanches",
       "id": 102055
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 2
+     }
     },
     {
      "num": 36,
@@ -701,7 +716,10 @@
       "name": "BKRA Open A",
       "id": 102095
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 5
+     }
     },
     {
      "num": 37,
@@ -718,7 +736,10 @@
       "name": "Des moulins 2",
       "id": 101611
      },
-     "score": null
+     "score": {
+      "away": 0,
+      "home": 7
+     }
     },
     {
      "num": 38,
@@ -735,7 +756,10 @@
       "name": "Vortex de Gatineau - De Granpré",
       "id": 101690
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 2
+     }
     },
     {
      "num": 39,
@@ -752,7 +776,10 @@
       "name": "Aigles de Montréal-Nord",
       "id": 101670
      },
-     "score": null
+     "score": {
+      "away": 6,
+      "home": 1
+     }
     },
     {
      "num": 40,
@@ -769,7 +796,10 @@
       "name": "Mustang B1",
       "id": 101610
      },
-     "score": null
+     "score": {
+      "away": 0,
+      "home": 5
+     }
     },
     {
      "num": 41,
@@ -786,7 +816,10 @@
       "name": "Avalanches de Ste-Julie",
       "id": 101620
      },
-     "score": null
+     "score": {
+      "away": 6,
+      "home": 0
+     }
     },
     {
      "num": 42,
@@ -803,7 +836,10 @@
       "name": "Phénix ARSEB",
       "id": 103080
      },
-     "score": null
+     "score": {
+      "away": 9,
+      "home": 5
+     }
     },
     {
      "num": 43,
