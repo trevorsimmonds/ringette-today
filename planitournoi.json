@@ -1,6 +1,6 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-05T11:07:47.690Z",
+ "updatedAt": "2026-12-05T19:12:55.211Z",
  "today": "2026-12-05",
  "tournaments": [
   {
@@ -625,7 +625,10 @@
       "name": "Sharks Laval",
       "id": 101693
      },
-     "score": null
+     "score": {
+      "away": 0,
+      "home": 7
+     }
     },
     {
      "num": 32,
@@ -642,7 +645,10 @@
       "name": "Avalanches de Sainte-Julie",
       "id": 101685
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 5
+     }
     },
     {
      "num": 33,
@@ -659,7 +665,10 @@
       "name": "Intrépides",
       "id": 101802
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 2
+     }
     },
     {
      "num": 34,
@@ -856,7 +865,10 @@
       "name": "BKRA Flames Red",
       "id": 102373
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 8
+     }
     },
     {
      "num": 44,
@@ -873,7 +885,10 @@
       "name": "Vortex de Gatineau - Brousseau",
       "id": 101730
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 3
+     }
     },
     {
      "num": 45,
@@ -890,7 +905,10 @@
       "name": "Vortex de Gatineau - Fortin",
       "id": 101734
      },
-     "score": null
+     "score": {
+      "away": 8,
+      "home": 2
+     }
     },
     {
      "num": 46,
@@ -907,7 +925,10 @@
       "name": "Intrépides",
       "id": 101802
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 1
+     }
     },
     {
      "num": 47,
@@ -924,7 +945,10 @@
       "name": "Faucons LSH Benjamine A",
       "id": 101633
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 2
+     }
     },
     {
      "num": 48,
@@ -941,7 +965,10 @@
       "name": "Vortex de Gatineau - Dorval",
       "id": 101731
      },
-     "score": null
+     "score": {
+      "away": 6,
+      "home": 3
+     }
     },
     {
      "num": 49,
@@ -958,7 +985,10 @@
       "name": "Avalanches de Ste-Julie",
       "id": 101664
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 4
+     }
     },
     {
      "num": 50,
@@ -975,7 +1005,10 @@
       "name": "Coyotes deux-montagnes",
       "id": 101963
      },
-     "score": null
+     "score": {
+      "away": 7,
+      "home": 0
+     }
     },
     {
      "num": 51,
@@ -992,7 +1025,10 @@
       "name": "Coyotes deux-montagnes",
       "id": 101911
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 10
+     }
     },
     {
      "num": 52,
@@ -1009,7 +1045,10 @@
       "name": "Avalanches de Sainte-Julie",
       "id": 101685
      },
-     "score": null
+     "score": {
+      "away": 0,
+      "home": 1
+     }
     },
     {
      "num": 53,
@@ -1026,7 +1065,10 @@
       "name": "Xtreme St-Laurent",
       "id": 103538
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 7
+     }
     },
     {
      "num": 54,
@@ -1043,7 +1085,10 @@
       "name": "BKRA",
       "id": 103492
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 2
+     }
     },
     {
      "num": 55,
@@ -1060,7 +1105,10 @@
       "name": "Nepean Ravens Fun 3-Gauthier",
       "id": 102985
      },
-     "score": null
+     "score": {
+      "away": 8,
+      "home": 12
+     }
     },
     {
      "num": 56,
@@ -1077,7 +1125,10 @@
       "name": "Valkyries de Ste-Marie",
       "id": 102233
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 10
+     }
     },
     {
      "num": 57,
@@ -1094,7 +1145,10 @@
       "name": "Vortex de Gatineau",
       "id": 101726
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 4
+     }
     },
     {
      "num": 58,
@@ -1111,7 +1165,10 @@
       "name": "Pierrefonds Lynx",
       "id": 102083
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 1
+     }
     },
     {
      "num": 59,
@@ -1128,7 +1185,10 @@
       "name": "Vortex de Gatineau",
       "id": 101625
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 8
+     }
     },
     {
      "num": 60,
@@ -1145,7 +1205,10 @@
       "name": "BKRA Flames Red",
       "id": 102373
      },
-     "score": null
+     "score": {
+      "away": 0,
+      "home": 7
+     }
     },
     {
      "num": 61,
@@ -1162,7 +1225,10 @@
       "name": "Avalanches",
       "id": 102055
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 3
+     }
     },
     {
      "num": 63,
@@ -1179,7 +1245,10 @@
       "name": "Avalanches de Ste-Julie",
       "id": 101703
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 1
+     }
     },
     {
      "num": 64,
@@ -1196,7 +1265,10 @@
       "name": "Avalanches",
       "id": 101696
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 0
+     }
     },
     {
      "num": 65,
@@ -1213,7 +1285,10 @@
       "name": "Vortex de Gatineau",
       "id": 102710
      },
-     "score": null
+     "score": {
+      "away": 9,
+      "home": 3
+     }
     },
     {
      "num": 66,
@@ -1230,7 +1305,10 @@
       "name": "Vortex de Gatineau - Proulx",
       "id": 101733
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 4
+     }
     },
     {
      "num": 67,
@@ -1247,7 +1325,10 @@
       "name": "Vortex de Gatineau - Villeneuve",
       "id": 101727
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 1
+     }
     },
     {
      "num": 68,
@@ -1264,7 +1345,10 @@
       "name": "Coyotes",
       "id": 101621
      },
-     "score": null
+     "score": {
+      "away": 7,
+      "home": 7
+     }
     },
     {
      "num": 69,
@@ -1281,7 +1365,10 @@
       "name": "BKRA",
       "id": 103492
      },
-     "score": null
+     "score": {
+      "away": 6,
+      "home": 10
+     }
     },
     {
      "num": 70,
@@ -1298,7 +1385,10 @@
       "name": "Avalanches",
       "id": 101631
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 3
+     }
     },
     {
      "num": 71,
@@ -1315,7 +1405,10 @@
       "name": "Lynx de Pierrefonds",
       "id": 102370
      },
-     "score": null
+     "score": {
+      "away": 6,
+      "home": 2
+     }
     },
     {
      "num": 72,
