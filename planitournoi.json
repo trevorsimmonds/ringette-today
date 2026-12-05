@@ -1,6 +1,6 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-04T19:52:25.038Z",
+ "updatedAt": "2026-12-05T02:24:49.633Z",
  "today": "2026-12-04",
  "tournaments": [
   {
@@ -305,7 +305,10 @@
       "name": "Sharks de Laval",
       "id": 103441
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 8
+     }
     },
     {
      "num": 16,
@@ -342,7 +345,10 @@
       "name": "Lynx de Pierrefonds",
       "id": 102370
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 2
+     }
     },
     {
      "num": 18,
@@ -359,7 +365,10 @@
       "name": "Coyotes deux-montagnes",
       "id": 101963
      },
-     "score": null
+     "score": {
+      "away": 7,
+      "home": 0
+     }
     },
     {
      "num": 19,
@@ -376,7 +385,10 @@
       "name": "BKRA",
       "id": 102164
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 1
+     }
     },
     {
      "num": 20,
@@ -393,7 +405,10 @@
       "name": "Avalanches de Ste-Julie",
       "id": 101703
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 2
+     }
     },
     {
      "num": 21,
@@ -410,7 +425,10 @@
       "name": "Les Intrépides",
       "id": 102068
      },
-     "score": null
+     "score": {
+      "away": 8,
+      "home": 1
+     }
     },
     {
      "num": 22,
@@ -427,7 +445,10 @@
       "name": "Faucons Longueuil St Hubert",
       "id": 101803
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 0
+     }
     },
     {
      "num": 23,
@@ -444,7 +465,10 @@
       "name": "Avalanches",
       "id": 101631
      },
-     "score": null
+     "score": {
+      "away": 0,
+      "home": 4
+     }
     },
     {
      "num": 24,
@@ -461,7 +485,10 @@
       "name": "Vortex de Gatineau - Proulx",
       "id": 101733
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 0
+     }
     },
     {
      "num": 25,
@@ -478,7 +505,10 @@
       "name": "Coyotes",
       "id": 102283
      },
-     "score": null
+     "score": {
+      "away": 6,
+      "home": 6
+     }
     },
     {
      "num": 26,
@@ -512,7 +542,10 @@
       "name": "Avalanches de Ste-Julie",
       "id": 101664
      },
-     "score": null
+     "score": {
+      "away": 8,
+      "home": 1
+     }
     },
     {
      "num": 28,
@@ -546,7 +579,10 @@
       "name": "BKRA Flames",
       "id": 102378
      },
-     "score": null
+     "score": {
+      "away": 7,
+      "home": 6
+     }
     },
     {
      "num": 30,
