@@ -1,6 +1,6 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-05T19:12:55.211Z",
+ "updatedAt": "2026-12-06T01:11:34.448Z",
  "today": "2026-12-05",
  "tournaments": [
   {
@@ -1425,7 +1425,10 @@
       "name": "Vortex de Gatineau - Laurier",
       "id": 101729
      },
-     "score": null
+     "score": {
+      "away": 0,
+      "home": 5
+     }
     },
     {
      "num": 73,
@@ -1442,7 +1445,10 @@
       "name": "Rockets",
       "id": 101747
      },
-     "score": null
+     "score": {
+      "away": 7,
+      "home": 3
+     }
     },
     {
      "num": 74,
@@ -1459,7 +1465,10 @@
       "name": "Valkyrie",
       "id": 101785
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 3
+     }
     },
     {
      "num": 75,
@@ -1476,7 +1485,10 @@
       "name": "Aigles de Montréal-Nord",
       "id": 101670
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 1
+     }
     },
     {
      "num": 76,
@@ -1493,7 +1505,10 @@
       "name": "Vortex de Gatineau",
       "id": 101735
      },
-     "score": null
+     "score": {
+      "away": 8,
+      "home": 1
+     }
     },
     {
      "num": 77,
@@ -1510,7 +1525,10 @@
       "name": "BKRA Flames Blue",
       "id": 102380
      },
-     "score": null
+     "score": {
+      "away": 0,
+      "home": 7
+     }
     },
     {
      "num": 78,
@@ -1527,7 +1545,10 @@
       "name": "Vortex de Gatineau - Liddle",
       "id": 101739
      },
-     "score": null
+     "score": {
+      "away": 8,
+      "home": 1
+     }
     },
     {
      "num": 79,
@@ -1544,7 +1565,10 @@
       "name": "Vortex de Gatineau",
       "id": 101627
      },
-     "score": null
+     "score": {
+      "away": 6,
+      "home": 2
+     }
     },
     {
      "num": 80,
@@ -1561,7 +1585,10 @@
       "name": "Sharks de Laval",
       "id": 103441
      },
-     "score": null
+     "score": {
+      "away": 0,
+      "home": 4
+     }
     },
     {
      "num": 81,
@@ -1578,7 +1605,10 @@
       "name": "Coyotes",
       "id": 102283
      },
-     "score": null
+     "score": {
+      "away": 7,
+      "home": 3
+     }
     },
     {
      "num": 82,
@@ -1595,7 +1625,10 @@
       "name": "Coyotes deux-montagnes",
       "id": 101911
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 6
+     }
     },
     {
      "num": 83,
@@ -1612,7 +1645,10 @@
       "name": "Vortex de Gatineau",
       "id": 101736
      },
-     "score": null
+     "score": {
+      "away": 7,
+      "home": 2
+     }
     },
     {
      "num": 84,
@@ -1629,7 +1665,10 @@
       "name": "Vortex de Gatineau - Bruneau",
       "id": 101740
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 4
+     }
     },
     {
      "num": 85,
@@ -1646,7 +1685,10 @@
       "name": "Mustang B1",
       "id": 101610
      },
-     "score": null
+     "score": {
+      "away": 10,
+      "home": 4
+     }
     },
     {
      "num": 86,
@@ -1663,7 +1705,10 @@
       "name": "Open A - Villeneuve",
       "id": 102979
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 4
+     }
     },
     {
      "num": 87,
@@ -1680,7 +1725,10 @@
       "name": "uOttawa Gee-Gees",
       "id": 103058
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 5
+     }
     },
     {
      "num": 88,
@@ -1697,7 +1745,10 @@
       "name": "Vortex de Gatineau",
       "id": 101628
      },
-     "score": null
+     "score": {
+      "away": 0,
+      "home": 2
+     }
     },
     {
      "num": 89,
@@ -1714,7 +1765,10 @@
       "name": "Phénix 1",
       "id": 101613
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 1
+     }
     },
     {
      "num": 90,
@@ -1731,7 +1785,10 @@
       "name": "Avalanches de Ste-Julie",
       "id": 101620
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 1
+     }
     },
     {
      "num": 91,
@@ -1748,7 +1805,10 @@
       "name": "Sharks Laval",
       "id": 101693
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 7
+     }
     },
     {
      "num": 92,
@@ -1765,7 +1825,10 @@
       "name": "Vortex de Gatineau",
       "id": 101625
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 3
+     }
     },
     {
      "num": 93,
@@ -1782,7 +1845,10 @@
       "name": "Faucons LSH Benjamine A",
       "id": 101633
      },
-     "score": null
+     "score": {
+      "away": 6,
+      "home": 3
+     }
     },
     {
      "num": 94,
@@ -1799,7 +1865,10 @@
       "name": "VDR",
       "id": 101968
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 2
+     }
     },
     {
      "num": 95,
@@ -1816,7 +1885,10 @@
       "name": "Nepean Ravens",
       "id": 102249
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 5
+     }
     },
     {
      "num": 96,
@@ -1833,7 +1905,10 @@
       "name": "Avalanches de Sainte-Julie",
       "id": 101695
      },
-     "score": null
+     "score": {
+      "away": 7,
+      "home": 2
+     }
     },
     {
      "num": 97,
@@ -2013,12 +2088,16 @@
      "time": "07:00",
      "arena": "Glace Branchaud",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 3",
-      "id": null
+      "name": "Power",
+      "id": 101745,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 3"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
+      "name": "Avalanches de Sainte-Julie",
+      "id": 101685,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
      "score": null
     },
@@ -2030,12 +2109,16 @@
      "time": "07:00",
      "arena": "Glace C - Gerik",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 3",
-      "id": null
+      "name": "Vortex de Gatineau - Fortin",
+      "id": 101734,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 3"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
+      "name": "Vortex de Gatineau - Proulx",
+      "id": 101733,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
      "score": null
     },
@@ -2047,12 +2130,16 @@
      "time": "07:15",
      "arena": "Glace D - Dilawri Auto",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 3",
-      "id": null
+      "name": "Avalanches de Ste-Julie",
+      "id": 101664,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 3"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
+      "name": "Vortex de Gatineau",
+      "id": 101627,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
      "score": null
     },
@@ -2064,12 +2151,16 @@
      "time": "07:15",
      "arena": "Glace Kruger",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 4",
-      "id": null
+      "name": "Faucons LSH Benjamine A",
+      "id": 101633,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 4"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 1",
-      "id": null
+      "name": "Vortex de Gatineau",
+      "id": 101628,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
@@ -2098,12 +2189,16 @@
      "time": "08:00",
      "arena": "Glace C - Gerik",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 3",
-      "id": null
+      "name": "Vortex de Gatineau",
+      "id": 101726,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 3"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
+      "name": "BKRA Flames Blue",
+      "id": 102380,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
      "score": null
     },
@@ -2166,12 +2261,16 @@
      "time": "09:00",
      "arena": "Glace Branchaud",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 3",
-      "id": null
+      "name": "Avalanches",
+      "id": 101696,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 3"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
+      "name": "Xtreme St-Laurent",
+      "id": 103538,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
      "score": null
     },
@@ -2255,8 +2354,10 @@
       "id": null
      },
      "home": {
-      "name": "Finale Groupe A Pos. 1",
-      "id": null
+      "name": "Valkyries de Ste-Marie",
+      "id": 102233,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
@@ -2268,12 +2369,16 @@
      "time": "10:15",
      "arena": "Glace Kruger",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 3",
-      "id": null
+      "name": "Coyotes",
+      "id": 102283,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 3"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
+      "name": "BKRA",
+      "id": 103492,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
      "score": null
     },
@@ -2285,12 +2390,16 @@
      "time": "11:15",
      "arena": "Glace C - Gerik",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 3",
-      "id": null
+      "name": "Vortex de Gatineau - Dorval",
+      "id": 101731,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 3"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
+      "name": "BKRA",
+      "id": 102164,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
      "score": null
     },
@@ -2323,8 +2432,10 @@
       "id": null
      },
      "home": {
-      "name": "Finale Groupe A Pos. 1",
-      "id": null
+      "name": "BKRA Flames Red",
+      "id": 102373,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
@@ -2380,23 +2491,6 @@
      "score": null
     },
     {
-     "num": 117,
-     "gameId": 430075,
-     "division": "Fém Novice C",
-     "date": "2026-12-06",
-     "time": "12:30",
-     "arena": "Glace D - Dilawri Auto",
-     "away": {
-      "name": "Demi-finale Groupe A Pos. 3",
-      "id": null
-     },
-     "home": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
-     },
-     "score": null
-    },
-    {
      "num": 130,
      "gameId": 430122,
      "division": "Fém Benjamine B",
@@ -2408,8 +2502,31 @@
       "id": null
      },
      "home": {
-      "name": "Finale Groupe A Pos. 1",
-      "id": null
+      "name": "Coyotes",
+      "id": 101621,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 1"
+     },
+     "score": null
+    },
+    {
+     "num": 151,
+     "gameId": 434824,
+     "division": "Fém Novice C",
+     "date": "2026-12-06",
+     "time": "12:30",
+     "arena": "Glace D - Dilawri Auto",
+     "away": {
+      "name": "Vortex de Gatineau - Laurier",
+      "id": 101729,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 3"
+     },
+     "home": {
+      "name": "Vortex de Gatineau - Villeneuve",
+      "id": 101727,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
      "score": null
     },
@@ -2442,8 +2559,10 @@
       "id": null
      },
      "home": {
-      "name": "Finale Groupe A Pos. 1",
-      "id": null
+      "name": "Sharks Laval",
+      "id": 101693,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
@@ -2493,8 +2612,10 @@
       "id": null
      },
      "home": {
-      "name": "Finale Groupe A Pos. 1",
-      "id": null
+      "name": "Vortex de Gatineau",
+      "id": 101732,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
@@ -2527,8 +2648,10 @@
       "id": null
      },
      "home": {
-      "name": "Finale Groupe A Pos. 1",
-      "id": null
+      "name": "Vortex de Gatineau - Brousseau",
+      "id": 101730,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
@@ -2567,23 +2690,6 @@
      "score": null
     },
     {
-     "num": 118,
-     "gameId": 430076,
-     "division": "Fém Novice C",
-     "date": "2026-12-06",
-     "time": "15:45",
-     "arena": "Glace D - Dilawri Auto",
-     "away": {
-      "name": "Finale Gagnant match 0117",
-      "id": null
-     },
-     "home": {
-      "name": "Finale Groupe A Pos. 1",
-      "id": null
-     },
-     "score": null
-    },
-    {
      "num": 128,
      "gameId": 430116,
      "division": "Fém Benjamine A",
@@ -2597,6 +2703,25 @@
      "home": {
       "name": "Finale consolation Perdant du match 0125",
       "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 152,
+     "gameId": 434825,
+     "division": "Fém Novice C",
+     "date": "2026-12-06",
+     "time": "15:45",
+     "arena": "Glace D - Dilawri Auto",
+     "away": {
+      "name": "Finale Gagnant match 0151",
+      "id": null
+     },
+     "home": {
+      "name": "Nepean Ravens Fun 3-Gauthier",
+      "id": 102985,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
