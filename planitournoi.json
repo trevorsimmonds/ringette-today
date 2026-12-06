@@ -1,6 +1,6 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-06T01:11:34.448Z",
+ "updatedAt": "2026-12-06T01:38:51.416Z",
  "today": "2026-12-05",
  "tournaments": [
   {
@@ -1925,7 +1925,10 @@
       "name": "BKRA Flames",
       "id": 102378
      },
-     "score": null
+     "score": {
+      "away": 0,
+      "home": 6
+     }
     },
     {
      "num": 98,
@@ -1942,7 +1945,10 @@
       "name": "Vortex de Gatineau",
       "id": 101629
      },
-     "score": null
+     "score": {
+      "away": 9,
+      "home": 2
+     }
     },
     {
      "num": 99,
@@ -2244,12 +2250,16 @@
      "time": "09:00",
      "arena": "Glace C - Gerik",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 3",
-      "id": null
+      "name": "Intrépides",
+      "id": 102013,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 3"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
+      "name": "BKRA Flames",
+      "id": 102378,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
      "score": null
     },
@@ -2464,12 +2474,16 @@
      "time": "12:15",
      "arena": "Glace Branchaud",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 3",
-      "id": null
+      "name": "Vortex de Gatineau",
+      "id": 101629,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 3"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
+      "name": "Avalanches",
+      "id": 101631,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
      "score": null
     },
@@ -2542,8 +2556,10 @@
       "id": null
      },
      "home": {
-      "name": "Finale Groupe A Pos. 1",
-      "id": null
+      "name": "Coyotes deux-montagnes",
+      "id": 101911,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
@@ -2574,12 +2590,16 @@
      "time": "13:30",
      "arena": "Glace D - Dilawri Auto",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 4",
-      "id": null
+      "name": "Pierrefonds Lynx",
+      "id": 102083,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 4"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 1",
-      "id": null
+      "name": "Nepean Ravens",
+      "id": 102249,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
