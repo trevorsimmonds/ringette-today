@@ -1,7 +1,7 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-06T01:38:51.416Z",
- "today": "2026-12-05",
+ "updatedAt": "2026-12-06T07:24:23.630Z",
+ "today": "2026-12-06",
  "tournaments": [
   {
    "id": 23693,
@@ -1965,7 +1965,10 @@
       "name": "Vortex de Gatineau",
       "id": 102710
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 4
+     }
     },
     {
      "num": 100,
@@ -1982,7 +1985,10 @@
       "name": "Faucons Longueuil St Hubert",
       "id": 101803
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 4
+     }
     },
     {
      "num": 101,
@@ -1999,7 +2005,10 @@
       "name": "Vortex de Gatineau - Tremblay",
       "id": 101738
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 5
+     }
     },
     {
      "num": 102,
@@ -2016,7 +2025,10 @@
       "name": "BKRA Open A",
       "id": 102095
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 2
+     }
     },
     {
      "num": 103,
@@ -2033,7 +2045,10 @@
       "name": "Des moulins 2",
       "id": 101611
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 8
+     }
     },
     {
      "num": 104,
@@ -2050,7 +2065,10 @@
       "name": "Phénix 5",
       "id": 101617
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 1
+     }
     },
     {
      "num": 105,
@@ -2067,7 +2085,10 @@
       "name": "Vortex de Gatineau - Bruneau",
       "id": 101740
      },
-     "score": null
+     "score": {
+      "away": 9,
+      "home": 2
+     }
     },
     {
      "num": 106,
@@ -2084,7 +2105,10 @@
       "name": "OPEN A BOUCHERVILLE",
       "id": 102251
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 4
+     }
     },
     {
      "num": 126,
@@ -2233,12 +2257,16 @@
      "time": "08:15",
      "arena": "Glace D - Dilawri Auto",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 3",
-      "id": null
+      "name": "Phénix ARSEB",
+      "id": 103080,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 3"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
+      "name": "Vortex de Gatineau",
+      "id": 102710,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
      "score": null
     },
@@ -2292,12 +2320,16 @@
      "time": "09:15",
      "arena": "Glace Kruger",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 3",
-      "id": null
+      "name": "Rockets",
+      "id": 101747,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 3"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
+      "name": "Faucons Longueuil St Hubert",
+      "id": 101803,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
      "score": null
     },
@@ -2309,12 +2341,16 @@
      "time": "09:15",
      "arena": "Glace D - Dilawri Auto",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 3",
-      "id": null
+      "name": "Phénix 1",
+      "id": 101613,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 3"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
+      "name": "South Side Snipers",
+      "id": 101612,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
      "score": null
     },
@@ -2326,12 +2362,16 @@
      "time": "10:00",
      "arena": "Glace C - Gerik",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 3",
-      "id": null
+      "name": "BKRA Open A",
+      "id": 102095,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 3"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
+      "name": "uOttawa Gee-Gees",
+      "id": 103058,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
      "score": null
     },
@@ -2343,12 +2383,16 @@
      "time": "10:00",
      "arena": "Glace Branchaud",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 4",
-      "id": null
+      "name": "OPEN A BOUCHERVILLE",
+      "id": 102251,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 4"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 1",
-      "id": null
+      "name": "Open A - Villeneuve",
+      "id": 102979,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
@@ -2499,8 +2543,10 @@
       "id": null
      },
      "home": {
-      "name": "Finale Groupe A Pos. 1",
-      "id": null
+      "name": "Sharks de Laval",
+      "id": 103441,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
@@ -2615,8 +2661,10 @@
       "id": null
      },
      "home": {
-      "name": "Finale Groupe A Pos. 1",
-      "id": null
+      "name": "Vortex de Gatineau - Tremblay",
+      "id": 101738,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
@@ -2704,8 +2752,10 @@
       "id": null
      },
      "home": {
-      "name": "Finale Groupe A Pos. 1",
-      "id": null
+      "name": "Des moulins 2",
+      "id": 101611,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
@@ -4344,6 +4394,3823 @@
      },
      "home": {
       "name": "Finale Gagnant match 0078",
+      "id": null
+     },
+     "score": null
+    }
+   ]
+  },
+  {
+   "id": 23692,
+   "name": "Tournoi ringuette de Pierrefonds 2027 Pierrefonds Ringette Tournament",
+   "slug": "tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament",
+   "city": "Pierrefonds",
+   "province": "quebec",
+   "start": "2027-01-07",
+   "end": "2027-01-10",
+   "url": "https://www.planitournoi.com/tournament_public.php?tournament_id=23692&filter_division=0&team_id=0&field_id=0&date=0&dropdown=1&lang=fr",
+   "standings": {
+    "Fém U12 A": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u12-a-91021/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
+    "Fém U12 B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u12-b-91022/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
+    "Fém U16 A": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u16-a-91028/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
+    "Fém U14 B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u14-b-91025/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
+    "Fém U19 A": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u19-a-91033/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
+    "Fém U14 A": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u14-a-91024/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
+    "Fém U19 B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u19-b-91034/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
+    "Fém 21+ B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-21-b-91030/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
+    "Fém 21+ A": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-21-a-91029/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
+    "Fém U10 C": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u10-c-92047/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
+    "Fém U19 AA": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u19-aa-91032/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
+    "Fém U16 AA": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u16-aa-91027/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
+    "Fém U10 B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u10-b-91020/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
+    "Fém Open A": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-open-a-91035/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
+    "Fém U16 B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u16-b-91909/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html"
+   },
+   "games": [
+    {
+     "num": null,
+     "code": "015A",
+     "gameId": 434169,
+     "division": "Fém U12 A",
+     "date": "2027-01-07",
+     "time": "18:15",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Pierrefonds Lynx",
+      "id": 101580,
+      "slot": "(2)"
+     },
+     "home": {
+      "name": "L'Association de Ringuette de Pointe-Claire",
+      "id": 102905,
+      "slot": "(2)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "026B",
+     "gameId": 434181,
+     "division": "Fém U12 B",
+     "date": "2027-01-07",
+     "time": "18:15",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "Lynx Pierrefonds",
+      "id": 103449,
+      "slot": "(1)"
+     },
+     "home": {
+      "name": "PCRA Power Atom B-2",
+      "id": 104536,
+      "slot": "(1)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "061A",
+     "gameId": 434221,
+     "division": "Fém U16 A",
+     "date": "2027-01-07",
+     "time": "18:15",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Power",
+      "id": 103844,
+      "slot": "(3)"
+     },
+     "home": {
+      "name": "Pierrefonds Lynx",
+      "id": 101572,
+      "slot": "(3)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "062A",
+     "gameId": 434222,
+     "division": "Fém U16 A",
+     "date": "2027-01-07",
+     "time": "18:30",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Avalanche",
+      "id": 102928,
+      "slot": "(4)"
+     },
+     "home": {
+      "name": "Les abeilles",
+      "id": 102919,
+      "slot": "(4)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "033B",
+     "gameId": 434189,
+     "division": "Fém U14 B",
+     "date": "2027-01-07",
+     "time": "19:20",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "Faucons",
+      "id": 103578,
+      "slot": "(5)"
+     },
+     "home": {
+      "name": "Pierrefonds Lynx",
+      "id": 101582,
+      "slot": "(5)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "087A",
+     "gameId": 434251,
+     "division": "Fém U19 A",
+     "date": "2027-01-07",
+     "time": "19:20",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Montréal-Nord",
+      "id": 102890,
+      "slot": "(7)"
+     },
+     "home": {
+      "name": "4-Cites",
+      "id": 102866,
+      "slot": "(7)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "150A",
+     "gameId": 434331,
+     "division": "Fém U14 A",
+     "date": "2027-01-07",
+     "time": "19:20",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Les Intrépides",
+      "id": 102891,
+      "slot": "(6)"
+     },
+     "home": {
+      "name": "BKRA Flames",
+      "id": 102867,
+      "slot": "(6)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "106B",
+     "gameId": 434273,
+     "division": "Fém U19 B",
+     "date": "2027-01-07",
+     "time": "19:40",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "4 Cités",
+      "id": 102970,
+      "slot": "(8)"
+     },
+     "home": {
+      "name": "Mustang",
+      "id": 102920,
+      "slot": "(8)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "126B",
+     "gameId": 434295,
+     "division": "Fém 21+ B",
+     "date": "2027-01-07",
+     "time": "20:25",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "Pierrefonds Lynx B2",
+      "id": 101574,
+      "slot": "(9)"
+     },
+     "home": {
+      "name": "Pierrefonds Lynx B4",
+      "id": 102853,
+      "slot": "(9)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "127B",
+     "gameId": 434296,
+     "division": "Fém 21+ B",
+     "date": "2027-01-07",
+     "time": "20:30",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Pierrefonds Lynx B1",
+      "id": 101565,
+      "slot": "(10)"
+     },
+     "home": {
+      "name": "Pierrefonds Lynx B3",
+      "id": 101578,
+      "slot": "(10)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "113A",
+     "gameId": 434281,
+     "division": "Fém 21+ A",
+     "date": "2027-01-07",
+     "time": "20:50",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "BKRA-2",
+      "id": 102956,
+      "slot": "(11)"
+     },
+     "home": {
+      "name": "Pierrefonds Lynx A1",
+      "id": 101566,
+      "slot": "(11)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "008C",
+     "gameId": 434161,
+     "division": "Fém U10 C",
+     "date": "2027-01-08",
+     "time": "07:45",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Lynx",
+      "id": 103284,
+      "slot": "(13)"
+     },
+     "home": {
+      "name": "Coyotes de Deux-Montagnes",
+      "id": 103963,
+      "slot": "(13)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "151A",
+     "gameId": 434332,
+     "division": "Fém U14 A",
+     "date": "2027-01-08",
+     "time": "07:45",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "PEI WAVE - Bailey",
+      "id": 102875,
+      "slot": "(12)"
+     },
+     "home": {
+      "name": "Les Intrépides",
+      "id": 102891,
+      "slot": "(12)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "170AA",
+     "gameId": 434351,
+     "division": "Fém U19 AA",
+     "date": "2027-01-08",
+     "time": "07:45",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "Calgary RAID",
+      "id": 102863,
+      "slot": "(14)"
+     },
+     "home": {
+      "name": "london lynx",
+      "id": 102941,
+      "slot": "(14)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "027B",
+     "gameId": 434182,
+     "division": "Fém U12 B",
+     "date": "2027-01-08",
+     "time": "08:00",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "PCRA Power Atom B-2",
+      "id": 104536,
+      "slot": "(16)"
+     },
+     "home": {
+      "name": "U12B Cybulski",
+      "id": 102925,
+      "slot": "(16)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "042AA",
+     "gameId": 434199,
+     "division": "Fém U16 AA",
+     "date": "2027-01-08",
+     "time": "08:00",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Lac St-Louis",
+      "id": 101559,
+      "slot": "(17)"
+     },
+     "home": {
+      "name": "PEI WAVE - Deagle",
+      "id": 102879,
+      "slot": "(17)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "152A",
+     "gameId": 434333,
+     "division": "Fém U14 A",
+     "date": "2027-01-08",
+     "time": "08:00",
+     "arena": "DDO 2",
+     "away": {
+      "name": "Central Alberta sting AA",
+      "id": 103168,
+      "slot": "(15)"
+     },
+     "home": {
+      "name": "BKRA Flames",
+      "id": 102867,
+      "slot": "(15)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "153A",
+     "gameId": 434334,
+     "division": "Fém U14 A",
+     "date": "2027-01-08",
+     "time": "08:15",
+     "arena": "DDO 3",
+     "away": {
+      "name": "Lévis",
+      "id": 102901,
+      "slot": "(18)"
+     },
+     "home": {
+      "name": "Nova Central U14AA",
+      "id": 103043,
+      "slot": "(18)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "063A",
+     "gameId": 434223,
+     "division": "Fém U16 A",
+     "date": "2027-01-08",
+     "time": "08:30",
+     "arena": "DDO 1",
+     "away": {
+      "name": "Pierrefonds Lynx",
+      "id": 101572,
+      "slot": "(19)"
+     },
+     "home": {
+      "name": "HCL U16A Mullowney",
+      "id": 102937,
+      "slot": "(19)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "001B",
+     "gameId": 434153,
+     "division": "Fém U10 B",
+     "date": "2027-01-08",
+     "time": "08:45",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "U10 Nepean Ouellette",
+      "id": 102916,
+      "slot": "(20)"
+     },
+     "home": {
+      "name": "PCRA",
+      "id": 102975,
+      "slot": "(20)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "009C",
+     "gameId": 434162,
+     "division": "Fém U10 C",
+     "date": "2027-01-08",
+     "time": "08:45",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Orbite novice c",
+      "id": 104011,
+      "slot": "(21)"
+     },
+     "home": {
+      "name": "Nepean Ravens Fun 3- Gauthier",
+      "id": 102986,
+      "slot": "(21)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "002B",
+     "gameId": 434154,
+     "division": "Fém U10 B",
+     "date": "2027-01-08",
+     "time": "09:00",
+     "arena": "DDO 2",
+     "away": {
+      "name": "Pierrefonds Lynx",
+      "id": 101573,
+      "slot": "(22)"
+     },
+     "home": {
+      "name": "AMRA Lotan",
+      "id": 103264,
+      "slot": "(22)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "016A",
+     "gameId": 434170,
+     "division": "Fém U12 A",
+     "date": "2027-01-08",
+     "time": "09:00",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "L'Association de Ringuette de Pointe-Claire",
+      "id": 102905,
+      "slot": "(23)"
+     },
+     "home": {
+      "name": "Nepean Ravens U12A Lugg",
+      "id": 102883,
+      "slot": "(23)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "171AA",
+     "gameId": 434352,
+     "division": "Fém U19 AA",
+     "date": "2027-01-08",
+     "time": "09:00",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "LSL U19AA",
+      "id": 101501,
+      "slot": "(24)"
+     },
+     "home": {
+      "name": "PEI WAVE - MacKinnon",
+      "id": 102880,
+      "slot": "(24)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "043AA",
+     "gameId": 434200,
+     "division": "Fém U16 AA",
+     "date": "2027-01-08",
+     "time": "09:15",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Les Cyclones de Québec",
+      "id": 102899,
+      "slot": "(26)"
+     },
+     "home": {
+      "name": "Richmond Hill Lightning",
+      "id": 102946,
+      "slot": "(26)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "154A",
+     "gameId": 434335,
+     "division": "Fém U14 A",
+     "date": "2027-01-08",
+     "time": "09:15",
+     "arena": "DDO 3",
+     "away": {
+      "name": "PEI WAVE - Fraser",
+      "id": 102874,
+      "slot": "(25)"
+     },
+     "home": {
+      "name": "Nepean U14AA- Price",
+      "id": 102886,
+      "slot": "(25)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "064A",
+     "gameId": 434224,
+     "division": "Fém U16 A",
+     "date": "2027-01-08",
+     "time": "09:30",
+     "arena": "DDO 1",
+     "away": {
+      "name": "Power",
+      "id": 103844,
+      "slot": "(27)"
+     },
+     "home": {
+      "name": "PEI EDGE - Morley",
+      "id": 102876,
+      "slot": "(27)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "034B",
+     "gameId": 434190,
+     "division": "Fém U14 B",
+     "date": "2027-01-08",
+     "time": "09:55",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Les Acadiennes",
+      "id": 102911,
+      "slot": "(28)"
+     },
+     "home": {
+      "name": "Waterloo Wildfire 14B",
+      "id": 102889,
+      "slot": "(28)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "035B",
+     "gameId": 434191,
+     "division": "Fém U14 B",
+     "date": "2027-01-08",
+     "time": "09:55",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Pierrefonds Lynx",
+      "id": 101582,
+      "slot": "(29)"
+     },
+     "home": {
+      "name": "Vortex de Gatineau B1",
+      "id": 103432,
+      "slot": "(29)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "017A",
+     "gameId": 434171,
+     "division": "Fém U12 A",
+     "date": "2027-01-08",
+     "time": "10:10",
+     "arena": "DDO 2",
+     "away": {
+      "name": "Storm Devils",
+      "id": 102963,
+      "slot": "(30)"
+     },
+     "home": {
+      "name": "Pierrefonds Lynx",
+      "id": 101580,
+      "slot": "(30)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "088A",
+     "gameId": 434252,
+     "division": "Fém U19 A",
+     "date": "2027-01-08",
+     "time": "10:10",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "4-Cites",
+      "id": 102866,
+      "slot": "(31)"
+     },
+     "home": {
+      "name": "PEI EDGE - Gallant",
+      "id": 102877,
+      "slot": "(31)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "028B",
+     "gameId": 434183,
+     "division": "Fém U12 B",
+     "date": "2027-01-08",
+     "time": "10:25",
+     "arena": "DDO 3",
+     "away": {
+      "name": "Vortex Gatineau - Atome B1",
+      "id": 102932,
+      "slot": "(32)"
+     },
+     "home": {
+      "name": "Lynx Pierrefonds",
+      "id": 103449,
+      "slot": "(32)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "172AA",
+     "gameId": 434353,
+     "division": "Fém U19 AA",
+     "date": "2027-01-08",
+     "time": "10:25",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "Cyclones",
+      "id": 102882,
+      "slot": "(33)"
+     },
+     "home": {
+      "name": "Kitchener Wildcats U19AA",
+      "id": 102881,
+      "slot": "(33)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "044AA",
+     "gameId": 434201,
+     "division": "Fém U16 AA",
+     "date": "2027-01-08",
+     "time": "10:40",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Rive-sud",
+      "id": 102884,
+      "slot": "(35)"
+     },
+     "home": {
+      "name": "Calgary Apex",
+      "id": 102865,
+      "slot": "(35)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "065A",
+     "gameId": 434225,
+     "division": "Fém U16 A",
+     "date": "2027-01-08",
+     "time": "10:40",
+     "arena": "DDO 1",
+     "away": {
+      "name": "Nova Central U16A",
+      "id": 103319,
+      "slot": "(34)"
+     },
+     "home": {
+      "name": "Les abeilles",
+      "id": 102919,
+      "slot": "(34)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "136A",
+     "gameId": 434306,
+     "division": "Fém Open A",
+     "date": "2027-01-08",
+     "time": "10:55",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "BKRA Open A",
+      "id": 103039,
+      "slot": "(36)"
+     },
+     "home": {
+      "name": "Pierrefonds/DDO Lynx",
+      "id": 102980,
+      "slot": "(36)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "137A",
+     "gameId": 434307,
+     "division": "Fém Open A",
+     "date": "2027-01-08",
+     "time": "10:55",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Ringuette VDR",
+      "id": 102940,
+      "slot": "(37)"
+     },
+     "home": {
+      "name": "Montréal-Nord",
+      "id": 102965,
+      "slot": "(37)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "089A",
+     "gameId": 434253,
+     "division": "Fém U19 A",
+     "date": "2027-01-08",
+     "time": "11:10",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "Rafales Cadette A",
+      "id": 102926,
+      "slot": "(39)"
+     },
+     "home": {
+      "name": "Abeilles",
+      "id": 102957,
+      "slot": "(39)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "155A",
+     "gameId": 434336,
+     "division": "Fém U14 A",
+     "date": "2027-01-08",
+     "time": "11:10",
+     "arena": "DDO 2",
+     "away": {
+      "name": "London Lynx U14AA",
+      "id": 102903,
+      "slot": "(38)"
+     },
+     "home": {
+      "name": "Central Alberta sting AA",
+      "id": 103168,
+      "slot": "(38)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "156A",
+     "gameId": 434337,
+     "division": "Fém U14 A",
+     "date": "2027-01-08",
+     "time": "11:25",
+     "arena": "DDO 3",
+     "away": {
+      "name": "Nova Central U14AA",
+      "id": 103043,
+      "slot": "(40)"
+     },
+     "home": {
+      "name": "Firebirds Thetford",
+      "id": 105965,
+      "slot": "(40)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "066A",
+     "gameId": 434226,
+     "division": "Fém U16 A",
+     "date": "2027-01-08",
+     "time": "11:40",
+     "arena": "DDO 1",
+     "away": {
+      "name": "Eclairs",
+      "id": 102950,
+      "slot": "(41)"
+     },
+     "home": {
+      "name": "Avalanche",
+      "id": 102928,
+      "slot": "(41)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "173AA",
+     "gameId": 434354,
+     "division": "Fém U19 AA",
+     "date": "2027-01-08",
+     "time": "11:40",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "Laurentides",
+      "id": 102912,
+      "slot": "(42)"
+     },
+     "home": {
+      "name": "Richmond Hill",
+      "id": 102862,
+      "slot": "(42)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "045AA",
+     "gameId": 434202,
+     "division": "Fém U16 AA",
+     "date": "2027-01-08",
+     "time": "11:55",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Waterloo U16AA Ward",
+      "id": 102888,
+      "slot": "(43)"
+     },
+     "home": {
+      "name": "Eastman Flames",
+      "id": 102864,
+      "slot": "(43)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "080B",
+     "gameId": 434243,
+     "division": "Fém U16 B",
+     "date": "2027-01-08",
+     "time": "12:05",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Firebirds Junior B",
+      "id": 102936,
+      "slot": "(44)"
+     },
+     "home": {
+      "name": "PCRA Power",
+      "id": 102909,
+      "slot": "(44)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "081B",
+     "gameId": 434244,
+     "division": "Fém U16 B",
+     "date": "2027-01-08",
+     "time": "12:05",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Colibris B2",
+      "id": 102927,
+      "slot": "(45)"
+     },
+     "home": {
+      "name": "U16 B Winer- City of Ottawa Ringette Association",
+      "id": 102949,
+      "slot": "(45)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "090A",
+     "gameId": 434254,
+     "division": "Fém U19 A",
+     "date": "2027-01-08",
+     "time": "12:20",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "NB U19A",
+      "id": 103975,
+      "slot": "(47)"
+     },
+     "home": {
+      "name": "Montréal-Nord",
+      "id": 102890,
+      "slot": "(47)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "114A",
+     "gameId": 434282,
+     "division": "Fém 21+ A",
+     "date": "2027-01-08",
+     "time": "12:20",
+     "arena": "DDO 2",
+     "away": {
+      "name": "Roussillon 1",
+      "id": 102953,
+      "slot": "(46)"
+     },
+     "home": {
+      "name": "Pierrefonds Lynx A1",
+      "id": 101566,
+      "slot": "(46)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "107B",
+     "gameId": 434274,
+     "division": "Fém U19 B",
+     "date": "2027-01-08",
+     "time": "12:35",
+     "arena": "DDO 3",
+     "away": {
+      "name": "Valkyries Ste-Marie",
+      "id": 102921,
+      "slot": "(48)"
+     },
+     "home": {
+      "name": "Pierrefonds Lynx",
+      "id": 101571,
+      "slot": "(48)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "003B",
+     "gameId": 434155,
+     "division": "Fém U10 B",
+     "date": "2027-01-08",
+     "time": "12:50",
+     "arena": "DDO 1",
+     "away": {
+      "name": "U10 Nepean Ouellette",
+      "id": 102916,
+      "slot": "(49)"
+     },
+     "home": {
+      "name": "Pierrefonds Lynx",
+      "id": 101573,
+      "slot": "(49)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "036B",
+     "gameId": 434192,
+     "division": "Fém U14 B",
+     "date": "2027-01-08",
+     "time": "13:05",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Vortex de Gatineau B1",
+      "id": 103432,
+      "slot": "(50)"
+     },
+     "home": {
+      "name": "Les Acadiennes",
+      "id": 102911,
+      "slot": "(50)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "037B",
+     "gameId": 434193,
+     "division": "Fém U14 B",
+     "date": "2027-01-08",
+     "time": "13:05",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Faucons",
+      "id": 103578,
+      "slot": "(51)"
+     },
+     "home": {
+      "name": "Waterloo Wildfire 14B",
+      "id": 102889,
+      "slot": "(51)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "174AA",
+     "gameId": 434355,
+     "division": "Fém U19 AA",
+     "date": "2027-01-08",
+     "time": "13:05",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "Rive-Sud",
+      "id": 102914,
+      "slot": "(52)"
+     },
+     "home": {
+      "name": "Calgary RAID",
+      "id": 102863,
+      "slot": "(52)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "010C",
+     "gameId": 434163,
+     "division": "Fém U10 C",
+     "date": "2027-01-08",
+     "time": "13:20",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Orbite novice c",
+      "id": 104011,
+      "slot": "(55)"
+     },
+     "home": {
+      "name": "Lynx",
+      "id": 103284,
+      "slot": "(55)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "018A",
+     "gameId": 434172,
+     "division": "Fém U12 A",
+     "date": "2027-01-08",
+     "time": "13:20",
+     "arena": "DDO 2",
+     "away": {
+      "name": "Firebirds",
+      "id": 102900,
+      "slot": "(53)"
+     },
+     "home": {
+      "name": "Storm Devils",
+      "id": 102963,
+      "slot": "(53)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "091A",
+     "gameId": 434255,
+     "division": "Fém U19 A",
+     "date": "2027-01-08",
+     "time": "13:20",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "Valkyries",
+      "id": 103766,
+      "slot": "(54)"
+     },
+     "home": {
+      "name": "Firebirds",
+      "id": 102887,
+      "slot": "(54)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "011C",
+     "gameId": 434164,
+     "division": "Fém U10 C",
+     "date": "2027-01-08",
+     "time": "13:35",
+     "arena": "DDO 3",
+     "away": {
+      "name": "Nepean Ravens Fun 3- Gauthier",
+      "id": 102986,
+      "slot": "(56)"
+     },
+     "home": {
+      "name": "Coyotes de Deux-Montagnes",
+      "id": 103963,
+      "slot": "(56)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "004B",
+     "gameId": 434156,
+     "division": "Fém U10 B",
+     "date": "2027-01-08",
+     "time": "13:50",
+     "arena": "DDO 1",
+     "away": {
+      "name": "PCRA",
+      "id": 102975,
+      "slot": "(57)"
+     },
+     "home": {
+      "name": "AMRA Lotan",
+      "id": 103264,
+      "slot": "(57)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "067A",
+     "gameId": 434227,
+     "division": "Fém U16 A",
+     "date": "2027-01-08",
+     "time": "14:15",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "HCL U16A Mullowney",
+      "id": 102937,
+      "slot": "(59)"
+     },
+     "home": {
+      "name": "Power",
+      "id": 103844,
+      "slot": "(59)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "157A",
+     "gameId": 434338,
+     "division": "Fém U14 A",
+     "date": "2027-01-08",
+     "time": "14:15",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Nepean U14AA- Price",
+      "id": 102886,
+      "slot": "(58)"
+     },
+     "home": {
+      "name": "Lévis",
+      "id": 102901,
+      "slot": "(58)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "029B",
+     "gameId": 434184,
+     "division": "Fém U12 B",
+     "date": "2027-01-08",
+     "time": "14:20",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "U12B Cybulski",
+      "id": 102925,
+      "slot": "(60)"
+     },
+     "home": {
+      "name": "Vortex Gatineau - Atome B1",
+      "id": 102932,
+      "slot": "(60)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "138A",
+     "gameId": 434308,
+     "division": "Fém Open A",
+     "date": "2027-01-08",
+     "time": "14:20",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "Colibris",
+      "id": 102893,
+      "slot": "(61)"
+     },
+     "home": {
+      "name": "BKRA Open A",
+      "id": 103039,
+      "slot": "(61)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "115A",
+     "gameId": 434283,
+     "division": "Fém 21+ A",
+     "date": "2027-01-08",
+     "time": "14:30",
+     "arena": "DDO 2",
+     "away": {
+      "name": "Pierrefonds Lynx A2",
+      "id": 101567,
+      "slot": "(62)"
+     },
+     "home": {
+      "name": "BKRA-2",
+      "id": 102956,
+      "slot": "(62)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "128B",
+     "gameId": 434297,
+     "division": "Fém 21+ B",
+     "date": "2027-01-08",
+     "time": "14:30",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "Valkyries Inter B1 Ste-Marie",
+      "id": 105956,
+      "slot": "(63)"
+     },
+     "home": {
+      "name": "Pierrefonds Lynx B2",
+      "id": 101574,
+      "slot": "(63)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "019A",
+     "gameId": 434173,
+     "division": "Fém U12 A",
+     "date": "2027-01-08",
+     "time": "14:45",
+     "arena": "DDO 3",
+     "away": {
+      "name": "Nepean Ravens U12A Lugg",
+      "id": 102883,
+      "slot": "(64)"
+     },
+     "home": {
+      "name": "Pierrefonds Lynx",
+      "id": 101580,
+      "slot": "(64)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "068A",
+     "gameId": 434228,
+     "division": "Fém U16 A",
+     "date": "2027-01-08",
+     "time": "15:15",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Pierrefonds Lynx",
+      "id": 101572,
+      "slot": "(66)"
+     },
+     "home": {
+      "name": "Nova Central U16A",
+      "id": 103319,
+      "slot": "(66)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "158A",
+     "gameId": 434339,
+     "division": "Fém U14 A",
+     "date": "2027-01-08",
+     "time": "15:15",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Les Intrépides",
+      "id": 102891,
+      "slot": "(65)"
+     },
+     "home": {
+      "name": "London Lynx U14AA",
+      "id": 102903,
+      "slot": "(65)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "046AA",
+     "gameId": 434203,
+     "division": "Fém U16 AA",
+     "date": "2027-01-08",
+     "time": "15:30",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Calgary Apex",
+      "id": 102865,
+      "slot": "(69)"
+     },
+     "home": {
+      "name": "Lac St-Louis",
+      "id": 101559,
+      "slot": "(69)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "116A",
+     "gameId": 434284,
+     "division": "Fém 21+ A",
+     "date": "2027-01-08",
+     "time": "15:30",
+     "arena": "DDO 2",
+     "away": {
+      "name": "Avalanches Sainte-Julie",
+      "id": 102907,
+      "slot": "(67)"
+     },
+     "home": {
+      "name": "Blainville 3",
+      "id": 102906,
+      "slot": "(67)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "129B",
+     "gameId": 434298,
+     "division": "Fém 21+ B",
+     "date": "2027-01-08",
+     "time": "15:30",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "Lotbinière B1",
+      "id": 102947,
+      "slot": "(68)"
+     },
+     "home": {
+      "name": "Pierrefonds Lynx B1",
+      "id": 101565,
+      "slot": "(68)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "175AA",
+     "gameId": 434356,
+     "division": "Fém U19 AA",
+     "date": "2027-01-08",
+     "time": "15:30",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "Z2 Blaze",
+      "id": 103255,
+      "slot": "(70)"
+     },
+     "home": {
+      "name": "Cyclones",
+      "id": 102882,
+      "slot": "(70)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "092A",
+     "gameId": 434256,
+     "division": "Fém U19 A",
+     "date": "2027-01-08",
+     "time": "15:45",
+     "arena": "DDO 3",
+     "away": {
+      "name": "Rafales Cadette A",
+      "id": 102926,
+      "slot": "(71)"
+     },
+     "home": {
+      "name": "PEI EDGE - Gallant",
+      "id": 102877,
+      "slot": "(71)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "069A",
+     "gameId": 434229,
+     "division": "Fém U16 A",
+     "date": "2027-01-08",
+     "time": "16:25",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "PEI EDGE - Morley",
+      "id": 102876,
+      "slot": "(73)"
+     },
+     "home": {
+      "name": "Avalanche",
+      "id": 102928,
+      "slot": "(73)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "159A",
+     "gameId": 434340,
+     "division": "Fém U14 A",
+     "date": "2027-01-08",
+     "time": "16:25",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "BKRA Flames",
+      "id": 102867,
+      "slot": "(72)"
+     },
+     "home": {
+      "name": "PEI WAVE - Bailey",
+      "id": 102875,
+      "slot": "(72)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "093A",
+     "gameId": 434257,
+     "division": "Fém U19 A",
+     "date": "2027-01-08",
+     "time": "16:40",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "NB U19A",
+      "id": 103975,
+      "slot": "(74)"
+     },
+     "home": {
+      "name": "4-Cites",
+      "id": 102866,
+      "slot": "(74)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "047AA",
+     "gameId": 434204,
+     "division": "Fém U16 AA",
+     "date": "2027-01-08",
+     "time": "16:45",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Eastman Flames",
+      "id": 102864,
+      "slot": "(75)"
+     },
+     "home": {
+      "name": "Les Cyclones de Québec",
+      "id": 102899,
+      "slot": "(75)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "176AA",
+     "gameId": 434357,
+     "division": "Fém U19 AA",
+     "date": "2027-01-08",
+     "time": "16:45",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "london lynx",
+      "id": 102941,
+      "slot": "(76)"
+     },
+     "home": {
+      "name": "LSL U19AA",
+      "id": 101501,
+      "slot": "(76)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "070A",
+     "gameId": 434230,
+     "division": "Fém U16 A",
+     "date": "2027-01-08",
+     "time": "17:25",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Les abeilles",
+      "id": 102919,
+      "slot": "(78)"
+     },
+     "home": {
+      "name": "Eclairs",
+      "id": 102950,
+      "slot": "(78)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "160A",
+     "gameId": 434341,
+     "division": "Fém U14 A",
+     "date": "2027-01-08",
+     "time": "17:25",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Firebirds Thetford",
+      "id": 105965,
+      "slot": "(77)"
+     },
+     "home": {
+      "name": "PEI WAVE - Fraser",
+      "id": 102874,
+      "slot": "(77)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "020A",
+     "gameId": 434174,
+     "division": "Fém U12 A",
+     "date": "2027-01-08",
+     "time": "17:40",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "Firebirds",
+      "id": 102900,
+      "slot": "(79)"
+     },
+     "home": {
+      "name": "L'Association de Ringuette de Pointe-Claire",
+      "id": 102905,
+      "slot": "(79)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "048AA",
+     "gameId": 434205,
+     "division": "Fém U16 AA",
+     "date": "2027-01-08",
+     "time": "18:10",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Richmond Hill Lightning",
+      "id": 102946,
+      "slot": "(80)"
+     },
+     "home": {
+      "name": "Rive-sud",
+      "id": 102884,
+      "slot": "(80)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "177AA",
+     "gameId": 434358,
+     "division": "Fém U19 AA",
+     "date": "2027-01-08",
+     "time": "18:10",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "PEI WAVE - MacKinnon",
+      "id": 102880,
+      "slot": "(81)"
+     },
+     "home": {
+      "name": "Rive-Sud",
+      "id": 102914,
+      "slot": "(81)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "082B",
+     "gameId": 434245,
+     "division": "Fém U16 B",
+     "date": "2027-01-08",
+     "time": "18:35",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "PCRA Power",
+      "id": 102909,
+      "slot": "(82)"
+     },
+     "home": {
+      "name": "Colibris B2",
+      "id": 102927,
+      "slot": "(82)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "108B",
+     "gameId": 434275,
+     "division": "Fém U19 B",
+     "date": "2027-01-08",
+     "time": "18:35",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "4 Cités",
+      "id": 102970,
+      "slot": "(83)"
+     },
+     "home": {
+      "name": "Valkyries Ste-Marie",
+      "id": 102921,
+      "slot": "(83)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "094A",
+     "gameId": 434258,
+     "division": "Fém U19 A",
+     "date": "2027-01-08",
+     "time": "18:50",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "Abeilles",
+      "id": 102957,
+      "slot": "(84)"
+     },
+     "home": {
+      "name": "Valkyries",
+      "id": 103766,
+      "slot": "(84)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "049AA",
+     "gameId": 434206,
+     "division": "Fém U16 AA",
+     "date": "2027-01-08",
+     "time": "19:25",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "PEI WAVE - Deagle",
+      "id": 102879,
+      "slot": "(85)"
+     },
+     "home": {
+      "name": "Waterloo U16AA Ward",
+      "id": 102888,
+      "slot": "(85)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "178AA",
+     "gameId": 434359,
+     "division": "Fém U19 AA",
+     "date": "2027-01-08",
+     "time": "19:25",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "Kitchener Wildcats U19AA",
+      "id": 102881,
+      "slot": "(86)"
+     },
+     "home": {
+      "name": "Laurentides",
+      "id": 102912,
+      "slot": "(86)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "083B",
+     "gameId": 434246,
+     "division": "Fém U16 B",
+     "date": "2027-01-08",
+     "time": "19:35",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "U16 B Winer- City of Ottawa Ringette Association",
+      "id": 102949,
+      "slot": "(87)"
+     },
+     "home": {
+      "name": "Firebirds Junior B",
+      "id": 102936
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "117A",
+     "gameId": 434285,
+     "division": "Fém 21+ A",
+     "date": "2027-01-08",
+     "time": "19:35",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Pierrefonds Lynx A1",
+      "id": 101566,
+      "slot": "(88)"
+     },
+     "home": {
+      "name": "Avalanches Sainte-Julie",
+      "id": 102907,
+      "slot": "(88)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "095A",
+     "gameId": 434259,
+     "division": "Fém U19 A",
+     "date": "2027-01-08",
+     "time": "19:50",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "Firebirds",
+      "id": 102887,
+      "slot": "(89)"
+     },
+     "home": {
+      "name": "Montréal-Nord",
+      "id": 102890,
+      "slot": "(89)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "130B",
+     "gameId": 434299,
+     "division": "Fém 21+ B",
+     "date": "2027-01-08",
+     "time": "20:45",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Pierrefonds Lynx B2",
+      "id": 101574,
+      "slot": "(90)"
+     },
+     "home": {
+      "name": "Lotbinière B1",
+      "id": 102947,
+      "slot": "(90)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "131B",
+     "gameId": 434300,
+     "division": "Fém 21+ B",
+     "date": "2027-01-08",
+     "time": "20:45",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Pierrefonds Lynx B3",
+      "id": 101578,
+      "slot": "(91)"
+     },
+     "home": {
+      "name": "Valkyries Inter B1 Ste-Marie",
+      "id": 105956,
+      "slot": "(91)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "109B",
+     "gameId": 434276,
+     "division": "Fém U19 B",
+     "date": "2027-01-08",
+     "time": "20:50",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Mustang",
+      "id": 102920,
+      "slot": "(92)"
+     },
+     "home": {
+      "name": "Pierrefonds Lynx",
+      "id": 101571,
+      "slot": "(92)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "179AA",
+     "gameId": 434360,
+     "division": "Fém U19 AA",
+     "date": "2027-01-08",
+     "time": "20:50",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "Richmond Hill",
+      "id": 102862,
+      "slot": "(93)"
+     },
+     "home": {
+      "name": "Z2 Blaze",
+      "id": 103255,
+      "slot": "(93)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "139A",
+     "gameId": 434309,
+     "division": "Fém Open A",
+     "date": "2027-01-08",
+     "time": "21:00",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "Pierrefonds/DDO Lynx",
+      "id": 102980,
+      "slot": "(94)"
+     },
+     "home": {
+      "name": "Ringuette VDR",
+      "id": 102940,
+      "slot": "(94)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "118A",
+     "gameId": 434286,
+     "division": "Fém 21+ A",
+     "date": "2027-01-08",
+     "time": "21:45",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "BKRA-2",
+      "id": 102956,
+      "slot": "(96)"
+     },
+     "home": {
+      "name": "Roussillon 1",
+      "id": 102953,
+      "slot": "(96)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "132B",
+     "gameId": 434301,
+     "division": "Fém 21+ B",
+     "date": "2027-01-08",
+     "time": "21:45",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Pierrefonds Lynx B1",
+      "id": 101565,
+      "slot": "(95)"
+     },
+     "home": {
+      "name": "Pierrefonds Lynx B4",
+      "id": 102853,
+      "slot": "(95)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "119A",
+     "gameId": 434287,
+     "division": "Fém 21+ A",
+     "date": "2027-01-08",
+     "time": "21:50",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Blainville 3",
+      "id": 102906,
+      "slot": "(97)"
+     },
+     "home": {
+      "name": "Pierrefonds Lynx A2",
+      "id": 101567,
+      "slot": "(97)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "140A",
+     "gameId": 434310,
+     "division": "Fém Open A",
+     "date": "2027-01-08",
+     "time": "22:05",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "Montréal-Nord",
+      "id": 102965,
+      "slot": "(98)"
+     },
+     "home": {
+      "name": "Colibris",
+      "id": 102893,
+      "slot": "(98)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "005B",
+     "gameId": 434157,
+     "division": "Fém U10 B",
+     "date": "2027-01-09",
+     "time": "07:45",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "AMRA Lotan",
+      "id": 103264,
+      "slot": "(100)"
+     },
+     "home": {
+      "name": "U10 Nepean Ouellette",
+      "id": 102916,
+      "slot": "(100)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "021A",
+     "gameId": 434175,
+     "division": "Fém U12 A",
+     "date": "2027-01-09",
+     "time": "07:45",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Pierrefonds Lynx",
+      "id": 101580,
+      "slot": "(99)"
+     },
+     "home": {
+      "name": "Firebirds",
+      "id": 102900,
+      "slot": "(99)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "180AA",
+     "gameId": 434361,
+     "division": "Fém U19 AA",
+     "date": "2027-01-09",
+     "time": "07:45",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "PEI WAVE - MacKinnon",
+      "id": 102880,
+      "slot": "(101)"
+     },
+     "home": {
+      "name": "Calgary RAID",
+      "id": 102863,
+      "slot": "(101)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "050AA",
+     "gameId": 434207,
+     "division": "Fém U16 AA",
+     "date": "2027-01-09",
+     "time": "08:00",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Lac St-Louis",
+      "id": 101559,
+      "slot": "(103)"
+     },
+     "home": {
+      "name": "Eastman Flames",
+      "id": 102864,
+      "slot": "(103)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "161A",
+     "gameId": 434342,
+     "division": "Fém U14 A",
+     "date": "2027-01-09",
+     "time": "08:00",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "Firebirds Thetford",
+      "id": 105965,
+      "slot": "(102)"
+     },
+     "home": {
+      "name": "Nepean U14AA- Price",
+      "id": 102886,
+      "slot": "(102)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "022A",
+     "gameId": 434176,
+     "division": "Fém U12 A",
+     "date": "2027-01-09",
+     "time": "08:45",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Storm Devils",
+      "id": 102963,
+      "slot": "(104)"
+     },
+     "home": {
+      "name": "Nepean Ravens U12A Lugg",
+      "id": 102883,
+      "slot": "(104)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "030B",
+     "gameId": 434185,
+     "division": "Fém U12 B",
+     "date": "2027-01-09",
+     "time": "08:45",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "U12B Cybulski",
+      "id": 102925,
+      "slot": "(105)"
+     },
+     "home": {
+      "name": "Lynx Pierrefonds",
+      "id": 103449,
+      "slot": "(105)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "162A",
+     "gameId": 434343,
+     "division": "Fém U14 A",
+     "date": "2027-01-09",
+     "time": "09:00",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "Nova Central U14AA",
+      "id": 103043,
+      "slot": "(106)"
+     },
+     "home": {
+      "name": "PEI WAVE - Fraser",
+      "id": 102874,
+      "slot": "(106)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "181AA",
+     "gameId": 434362,
+     "division": "Fém U19 AA",
+     "date": "2027-01-09",
+     "time": "09:00",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "Rive-Sud",
+      "id": 102914,
+      "slot": "(107)"
+     },
+     "home": {
+      "name": "london lynx",
+      "id": 102941,
+      "slot": "(107)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "051AA",
+     "gameId": 434208,
+     "division": "Fém U16 AA",
+     "date": "2027-01-09",
+     "time": "09:15",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Les Cyclones de Québec",
+      "id": 102899,
+      "slot": "(108)"
+     },
+     "home": {
+      "name": "PEI WAVE - Deagle",
+      "id": 102879,
+      "slot": "(108)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "071A",
+     "gameId": 434231,
+     "division": "Fém U16 A",
+     "date": "2027-01-09",
+     "time": "09:55",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Avalanche",
+      "id": 102928,
+      "slot": "(109)"
+     },
+     "home": {
+      "name": "HCL U16A Mullowney",
+      "id": 102937,
+      "slot": "(109)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "096A",
+     "gameId": 434260,
+     "division": "Fém U19 A",
+     "date": "2027-01-09",
+     "time": "09:55",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "PEI EDGE - Gallant",
+      "id": 102877,
+      "slot": "(110)"
+     },
+     "home": {
+      "name": "Valkyries",
+      "id": 103766,
+      "slot": "(110)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "163A",
+     "gameId": 434344,
+     "division": "Fém U14 A",
+     "date": "2027-01-09",
+     "time": "10:10",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "Central Alberta sting AA",
+      "id": 103168,
+      "slot": "(111)"
+     },
+     "home": {
+      "name": "Les Intrépides",
+      "id": 102891,
+      "slot": "(111)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "182AA",
+     "gameId": 434363,
+     "division": "Fém U19 AA",
+     "date": "2027-01-09",
+     "time": "10:25",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "Richmond Hill",
+      "id": 102862,
+      "slot": "(112)"
+     },
+     "home": {
+      "name": "Cyclones",
+      "id": 102882,
+      "slot": "(112)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "052AA",
+     "gameId": 434209,
+     "division": "Fém U16 AA",
+     "date": "2027-01-09",
+     "time": "10:40",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Richmond Hill Lightning",
+      "id": 102946,
+      "slot": "(113)"
+     },
+     "home": {
+      "name": "Calgary Apex",
+      "id": 102865,
+      "slot": "(113)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "072A",
+     "gameId": 434232,
+     "division": "Fém U16 A",
+     "date": "2027-01-09",
+     "time": "10:55",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "PEI EDGE - Morley",
+      "id": 102876,
+      "slot": "(114)"
+     },
+     "home": {
+      "name": "Pierrefonds Lynx",
+      "id": 101572,
+      "slot": "(114)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "097A",
+     "gameId": 434261,
+     "division": "Fém U19 A",
+     "date": "2027-01-09",
+     "time": "10:55",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Abeilles",
+      "id": 102957,
+      "slot": "(115)"
+     },
+     "home": {
+      "name": "NB U19A",
+      "id": 103975,
+      "slot": "(115)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "164A",
+     "gameId": 434345,
+     "division": "Fém U14 A",
+     "date": "2027-01-09",
+     "time": "11:10",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "London Lynx U14AA",
+      "id": 102903,
+      "slot": "(116)"
+     },
+     "home": {
+      "name": "PEI WAVE - Bailey",
+      "id": 102875,
+      "slot": "(116)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "183AA",
+     "gameId": 434364,
+     "division": "Fém U19 AA",
+     "date": "2027-01-09",
+     "time": "11:40",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "Laurentides",
+      "id": 102912,
+      "slot": "(117)"
+     },
+     "home": {
+      "name": "Z2 Blaze",
+      "id": 103255,
+      "slot": "(117)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "053AA",
+     "gameId": 434210,
+     "division": "Fém U16 AA",
+     "date": "2027-01-09",
+     "time": "11:55",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Rive-sud",
+      "id": 102884,
+      "slot": "(118)"
+     },
+     "home": {
+      "name": "Waterloo U16AA Ward",
+      "id": 102888,
+      "slot": "(118)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "073A",
+     "gameId": 434233,
+     "division": "Fém U16 A",
+     "date": "2027-01-09",
+     "time": "12:05",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Eclairs",
+      "id": 102950,
+      "slot": "(119)"
+     },
+     "home": {
+      "name": "Nova Central U16A",
+      "id": 103319,
+      "slot": "(119)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "098A",
+     "gameId": 434262,
+     "division": "Fém U19 A",
+     "date": "2027-01-09",
+     "time": "12:05",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Firebirds",
+      "id": 102887,
+      "slot": "(120)"
+     },
+     "home": {
+      "name": "Rafales Cadette A",
+      "id": 102926,
+      "slot": "(120)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "165A",
+     "gameId": 434346,
+     "division": "Fém U14 A",
+     "date": "2027-01-09",
+     "time": "12:20",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "Lévis",
+      "id": 102901,
+      "slot": "(121)"
+     },
+     "home": {
+      "name": "Firebirds Thetford",
+      "id": 105965,
+      "slot": "(121)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "184AA",
+     "gameId": 434365,
+     "division": "Fém U19 AA",
+     "date": "2027-01-09",
+     "time": "13:05",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "LSL U19AA",
+      "id": 101501,
+      "slot": "(124)"
+     },
+     "home": {
+      "name": "Rive-Sud",
+      "id": 102914,
+      "slot": "(124)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "012C",
+     "gameId": 434165,
+     "division": "Fém U10 C",
+     "date": "2027-01-09",
+     "time": "13:20",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Nepean Ravens Fun 3- Gauthier",
+      "id": 102986,
+      "slot": "(126)"
+     },
+     "home": {
+      "name": "Lynx",
+      "id": 103284,
+      "slot": "(126)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "031B",
+     "gameId": 434186,
+     "division": "Fém U12 B",
+     "date": "2027-01-09",
+     "time": "13:20",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "PCRA Power Atom B-2",
+      "id": 104536,
+      "slot": "(125)"
+     },
+     "home": {
+      "name": "Vortex Gatineau - Atome B1",
+      "id": 102932,
+      "slot": "(125)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "006B",
+     "gameId": 434158,
+     "division": "Fém U10 B",
+     "date": "2027-01-09",
+     "time": "14:15",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "PCRA",
+      "id": 102975,
+      "slot": "(127)"
+     },
+     "home": {
+      "name": "Pierrefonds Lynx",
+      "id": 101573,
+      "slot": "(127)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "023A",
+     "gameId": 434177,
+     "division": "Fém U12 A",
+     "date": "2027-01-09",
+     "time": "14:15",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "L'Association de Ringuette de Pointe-Claire",
+      "id": 102905,
+      "slot": "(128)"
+     },
+     "home": {
+      "name": "Storm Devils",
+      "id": 102963,
+      "slot": "(128)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "013C",
+     "gameId": 434166,
+     "division": "Fém U10 C",
+     "date": "2027-01-09",
+     "time": "14:20",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Coyotes de Deux-Montagnes",
+      "id": 103963,
+      "slot": "(129)"
+     },
+     "home": {
+      "name": "Orbite novice c",
+      "id": 104011,
+      "slot": "(129)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "038B",
+     "gameId": 434194,
+     "division": "Fém U14 B",
+     "date": "2027-01-09",
+     "time": "14:20",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "Waterloo Wildfire 14B",
+      "id": 102889,
+      "slot": "(130)"
+     },
+     "home": {
+      "name": "Pierrefonds Lynx",
+      "id": 101582,
+      "slot": "(130)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "141A",
+     "gameId": 434311,
+     "division": "Fém Open A",
+     "date": "2027-01-09",
+     "time": "14:30",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "Pierrefonds/DDO Lynx",
+      "id": 102980,
+      "slot": "(131)"
+     },
+     "home": {
+      "name": "Montréal-Nord",
+      "id": 102965,
+      "slot": "(131)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "024A",
+     "gameId": 434178,
+     "division": "Fém U12 A",
+     "date": "2027-01-09",
+     "time": "15:15",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Nepean Ravens U12A Lugg",
+      "id": 102883,
+      "slot": "(133)"
+     },
+     "home": {
+      "name": "Firebirds",
+      "id": 102900,
+      "slot": "(133)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "166A",
+     "gameId": 434347,
+     "division": "Fém U14 A",
+     "date": "2027-01-09",
+     "time": "15:15",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "PEI WAVE - Bailey",
+      "id": 102875,
+      "slot": "(132)"
+     },
+     "home": {
+      "name": "Central Alberta sting AA",
+      "id": 103168,
+      "slot": "(132)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "054AA",
+     "gameId": 434211,
+     "division": "Fém U16 AA",
+     "date": "2027-01-09",
+     "time": "15:30",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Calgary Apex",
+      "id": 102865,
+      "slot": "(135)"
+     },
+     "home": {
+      "name": "Les Cyclones de Québec",
+      "id": 102899,
+      "slot": "(135)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "120A",
+     "gameId": 434288,
+     "division": "Fém 21+ A",
+     "date": "2027-01-09",
+     "time": "15:30",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "Pierrefonds Lynx A2",
+      "id": 101567,
+      "slot": "(134)"
+     },
+     "home": {
+      "name": "Avalanches Sainte-Julie",
+      "id": 102907,
+      "slot": "(134)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "185AA",
+     "gameId": 434366,
+     "division": "Fém U19 AA",
+     "date": "2027-01-09",
+     "time": "15:30",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "Kitchener Wildcats U19AA",
+      "id": 102881,
+      "slot": "(136)"
+     },
+     "home": {
+      "name": "Richmond Hill",
+      "id": 102862,
+      "slot": "(136)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "099A",
+     "gameId": 434263,
+     "division": "Fém U19 A",
+     "date": "2027-01-09",
+     "time": "16:25",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "4-Cites",
+      "id": 102866,
+      "slot": "(138)"
+     },
+     "home": {
+      "name": "Abeilles",
+      "id": 102957,
+      "slot": "(138)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "167A",
+     "gameId": 434348,
+     "division": "Fém U14 A",
+     "date": "2027-01-09",
+     "time": "16:25",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "BKRA Flames",
+      "id": 102867,
+      "slot": "(137)"
+     },
+     "home": {
+      "name": "London Lynx U14AA",
+      "id": 102903,
+      "slot": "(137)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "074A",
+     "gameId": 434234,
+     "division": "Fém U16 A",
+     "date": "2027-01-09",
+     "time": "16:40",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "HCL U16A Mullowney",
+      "id": 102937,
+      "slot": "(139)"
+     },
+     "home": {
+      "name": "Eclairs",
+      "id": 102950,
+      "slot": "(139)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "055AA",
+     "gameId": 434212,
+     "division": "Fém U16 AA",
+     "date": "2027-01-09",
+     "time": "16:45",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "PEI WAVE - Deagle",
+      "id": 102879,
+      "slot": "(140)"
+     },
+     "home": {
+      "name": "Rive-sud",
+      "id": 102884,
+      "slot": "(140)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "186AA",
+     "gameId": 434367,
+     "division": "Fém U19 AA",
+     "date": "2027-01-09",
+     "time": "16:45",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "london lynx",
+      "id": 102941,
+      "slot": "(141)"
+     },
+     "home": {
+      "name": "PEI WAVE - MacKinnon",
+      "id": 102880,
+      "slot": "(141)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "100A",
+     "gameId": 434264,
+     "division": "Fém U19 A",
+     "date": "2027-01-09",
+     "time": "17:25",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "PEI EDGE - Gallant",
+      "id": 102877,
+      "slot": "(143)"
+     },
+     "home": {
+      "name": "Firebirds",
+      "id": 102887,
+      "slot": "(143)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "168A",
+     "gameId": 434349,
+     "division": "Fém U14 A",
+     "date": "2027-01-09",
+     "time": "17:25",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Nepean U14AA- Price",
+      "id": 102886,
+      "slot": "(142)"
+     },
+     "home": {
+      "name": "Nova Central U14AA",
+      "id": 103043,
+      "slot": "(142)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "075A",
+     "gameId": 434235,
+     "division": "Fém U16 A",
+     "date": "2027-01-09",
+     "time": "17:40",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "Les abeilles",
+      "id": 102919,
+      "slot": "(144)"
+     },
+     "home": {
+      "name": "PEI EDGE - Morley",
+      "id": 102876,
+      "slot": "(144)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "056AA",
+     "gameId": 434213,
+     "division": "Fém U16 AA",
+     "date": "2027-01-09",
+     "time": "18:10",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Waterloo U16AA Ward",
+      "id": 102888,
+      "slot": "(145)"
+     },
+     "home": {
+      "name": "Lac St-Louis",
+      "id": 101559,
+      "slot": "(145)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "187AA",
+     "gameId": 434368,
+     "division": "Fém U19 AA",
+     "date": "2027-01-09",
+     "time": "18:10",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "Calgary RAID",
+      "id": 102863,
+      "slot": "(146)"
+     },
+     "home": {
+      "name": "LSL U19AA",
+      "id": 101501,
+      "slot": "(146)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "101A",
+     "gameId": 434265,
+     "division": "Fém U19 A",
+     "date": "2027-01-09",
+     "time": "18:35",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Valkyries",
+      "id": 103766,
+      "slot": "(148)"
+     },
+     "home": {
+      "name": "NB U19A",
+      "id": 103975,
+      "slot": "(148)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "169A",
+     "gameId": 434350,
+     "division": "Fém U14 A",
+     "date": "2027-01-09",
+     "time": "18:35",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "PEI WAVE - Fraser",
+      "id": 102874,
+      "slot": "(147)"
+     },
+     "home": {
+      "name": "Lévis",
+      "id": 102901,
+      "slot": "(147)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "076A",
+     "gameId": 434236,
+     "division": "Fém U16 A",
+     "date": "2027-01-09",
+     "time": "18:50",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "Nova Central U16A",
+      "id": 103319,
+      "slot": "(149)"
+     },
+     "home": {
+      "name": "Power",
+      "id": 103844,
+      "slot": "(149)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "057AA",
+     "gameId": 434214,
+     "division": "Fém U16 AA",
+     "date": "2027-01-09",
+     "time": "19:25",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Eastman Flames",
+      "id": 102864,
+      "slot": "(150)"
+     },
+     "home": {
+      "name": "Richmond Hill Lightning",
+      "id": 102946,
+      "slot": "(150)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "188AA",
+     "gameId": 434369,
+     "division": "Fém U19 AA",
+     "date": "2027-01-09",
+     "time": "19:25",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "Cyclones",
+      "id": 102882,
+      "slot": "(151)"
+     },
+     "home": {
+      "name": "Laurentides",
+      "id": 102912,
+      "slot": "(151)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "039B",
+     "gameId": 434195,
+     "division": "Fém U14 B",
+     "date": "2027-01-09",
+     "time": "19:35",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Les Acadiennes",
+      "id": 102911,
+      "slot": "(152)"
+     },
+     "home": {
+      "name": "Faucons",
+      "id": 103578,
+      "slot": "(152)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "102A",
+     "gameId": 434266,
+     "division": "Fém U19 A",
+     "date": "2027-01-09",
+     "time": "19:35",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Montréal-Nord",
+      "id": 102890,
+      "slot": "(153)"
+     },
+     "home": {
+      "name": "Rafales Cadette A",
+      "id": 102926,
+      "slot": "(153)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "040B",
+     "gameId": 434196,
+     "division": "Fém U14 B",
+     "date": "2027-01-09",
+     "time": "19:50",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "Waterloo Wildfire 14B",
+      "id": 102889,
+      "slot": "(154)"
+     },
+     "home": {
+      "name": "Vortex de Gatineau B1",
+      "id": 103432,
+      "slot": "(154)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "084B",
+     "gameId": 434247,
+     "division": "Fém U16 B",
+     "date": "2027-01-09",
+     "time": "20:45",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "U16 B Winer- City of Ottawa Ringette Association",
+      "id": 102949,
+      "slot": "(155)"
+     },
+     "home": {
+      "name": "PCRA Power",
+      "id": 102909,
+      "slot": "(155)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "085B",
+     "gameId": 434248,
+     "division": "Fém U16 B",
+     "date": "2027-01-09",
+     "time": "20:45",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Colibris B2",
+      "id": 102927,
+      "slot": "(156)"
+     },
+     "home": {
+      "name": "Firebirds Junior B",
+      "id": 102936,
+      "slot": "(156)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "121A",
+     "gameId": 434289,
+     "division": "Fém 21+ A",
+     "date": "2027-01-09",
+     "time": "20:50",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Blainville 3",
+      "id": 102906,
+      "slot": "(157)"
+     },
+     "home": {
+      "name": "Roussillon 1",
+      "id": 102953,
+      "slot": "(157)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "189AA",
+     "gameId": 434370,
+     "division": "Fém U19 AA",
+     "date": "2027-01-09",
+     "time": "20:50",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "Z2 Blaze",
+      "id": 103255,
+      "slot": "(158)"
+     },
+     "home": {
+      "name": "Kitchener Wildcats U19AA",
+      "id": 102881,
+      "slot": "(158)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "110B",
+     "gameId": 434277,
+     "division": "Fém U19 B",
+     "date": "2027-01-09",
+     "time": "21:00",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "Mustang",
+      "id": 102920,
+      "slot": "(159)"
+     },
+     "home": {
+      "name": "Valkyries Ste-Marie",
+      "id": 102921,
+      "slot": "(159)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "111B",
+     "gameId": 434278,
+     "division": "Fém U19 B",
+     "date": "2027-01-09",
+     "time": "21:45",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Pierrefonds Lynx",
+      "id": 101571,
+      "slot": "(160)"
+     },
+     "home": {
+      "name": "4 Cités",
+      "id": 102970,
+      "slot": "(160)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "142A",
+     "gameId": 434312,
+     "division": "Fém Open A",
+     "date": "2027-01-09",
+     "time": "21:45",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Colibris",
+      "id": 102893,
+      "slot": "(161)"
+     },
+     "home": {
+      "name": "Pierrefonds/DDO Lynx",
+      "id": 102980,
+      "slot": "(161)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "122A",
+     "gameId": 434290,
+     "division": "Fém 21+ A",
+     "date": "2027-01-09",
+     "time": "21:50",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Avalanches Sainte-Julie",
+      "id": 102907,
+      "slot": "(162)"
+     },
+     "home": {
+      "name": "BKRA-2",
+      "id": 102956,
+      "slot": "(162)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "143A",
+     "gameId": 434313,
+     "division": "Fém Open A",
+     "date": "2027-01-09",
+     "time": "22:05",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "BKRA Open A",
+      "id": 103039,
+      "slot": "(163)"
+     },
+     "home": {
+      "name": "Ringuette VDR",
+      "id": 102940,
+      "slot": "(163)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "058AA",
+     "gameId": 434218,
+     "division": "Fém U16 AA",
+     "date": "2027-01-10",
+     "time": "08:00",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Demi-finale Groupe A Pos. 4",
+      "id": null
+     },
+     "home": {
+      "name": "Demi-finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "059AA",
+     "gameId": 434219,
+     "division": "Fém U16 AA",
+     "date": "2027-01-10",
+     "time": "08:00",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Demi-finale Groupe A Pos. 3",
+      "id": null
+     },
+     "home": {
+      "name": "Demi-finale Groupe A Pos. 2",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "190AA",
+     "gameId": 434374,
+     "division": "Fém U19 AA",
+     "date": "2027-01-10",
+     "time": "08:15",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Demi-finale Groupe B Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Demi-finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "191AA",
+     "gameId": 434375,
+     "division": "Fém U19 AA",
+     "date": "2027-01-10",
+     "time": "08:15",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "Demi-finale Groupe A Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Demi-finale Groupe B Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "147A",
+     "gameId": 434328,
+     "division": "Fém U14 A",
+     "date": "2027-01-10",
+     "time": "09:15",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Demi-finale Groupe B Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Demi-finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "148A",
+     "gameId": 434329,
+     "division": "Fém U14 A",
+     "date": "2027-01-10",
+     "time": "09:15",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Demi-finale Groupe A Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Demi-finale Groupe B Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "077A",
+     "gameId": 434240,
+     "division": "Fém U16 A",
+     "date": "2027-01-10",
+     "time": "09:30",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Demi-finale Groupe A Pos. 4",
+      "id": null
+     },
+     "home": {
+      "name": "Demi-finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "078A",
+     "gameId": 434241,
+     "division": "Fém U16 A",
+     "date": "2027-01-10",
+     "time": "09:30",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "Demi-finale Groupe A Pos. 3",
+      "id": null
+     },
+     "home": {
+      "name": "Demi-finale Groupe A Pos. 2",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "103A",
+     "gameId": 434270,
+     "division": "Fém U19 A",
+     "date": "2027-01-10",
+     "time": "10:25",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Demi-finale Groupe A Pos. 4",
+      "id": null
+     },
+     "home": {
+      "name": "Demi-finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "104A",
+     "gameId": 434271,
+     "division": "Fém U19 A",
+     "date": "2027-01-10",
+     "time": "10:25",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Demi-finale Groupe A Pos. 3",
+      "id": null
+     },
+     "home": {
+      "name": "Demi-finale Groupe A Pos. 2",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "144A",
+     "gameId": 434314,
+     "division": "Fém Open A",
+     "date": "2027-01-10",
+     "time": "10:40",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Montréal-Nord",
+      "id": 102965,
+      "slot": "(164)"
+     },
+     "home": {
+      "name": "BKRA Open A",
+      "id": 103039,
+      "slot": "(164)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "145A",
+     "gameId": 434315,
+     "division": "Fém Open A",
+     "date": "2027-01-10",
+     "time": "10:40",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "Ringuette VDR",
+      "id": 102940,
+      "slot": "(165)"
+     },
+     "home": {
+      "name": "Colibris",
+      "id": 102893,
+      "slot": "(165)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "133B",
+     "gameId": 434302,
+     "division": "Fém 21+ B",
+     "date": "2027-01-10",
+     "time": "11:35",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Lotbinière B1",
+      "id": 102947,
+      "slot": "(166)"
+     },
+     "home": {
+      "name": "Pierrefonds Lynx B3",
+      "id": 101578
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "134B",
+     "gameId": 434303,
+     "division": "Fém 21+ B",
+     "date": "2027-01-10",
+     "time": "11:35",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Pierrefonds Lynx B4",
+      "id": 102853,
+      "slot": "(167)"
+     },
+     "home": {
+      "name": "Valkyries Inter B1 Ste-Marie",
+      "id": 105956,
+      "slot": "(167)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "060AA",
+     "gameId": 434220,
+     "division": "Fém U16 AA",
+     "date": "2027-01-10",
+     "time": "11:50",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Finale Gagnant match 059AA",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Gagnant match 058AA",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "192AA",
+     "gameId": 434376,
+     "division": "Fém U19 AA",
+     "date": "2027-01-10",
+     "time": "11:50",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "Finale Gagnant match 191AA",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Gagnant match 190AA",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "123A",
+     "gameId": 434291,
+     "division": "Fém 21+ A",
+     "date": "2027-01-10",
+     "time": "12:45",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Pierrefonds Lynx A1",
+      "id": 101566,
+      "slot": "(168)"
+     },
+     "home": {
+      "name": "Blainville 3",
+      "id": 102906,
+      "slot": "(168)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "124A",
+     "gameId": 434292,
+     "division": "Fém 21+ A",
+     "date": "2027-01-10",
+     "time": "12:45",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Roussillon 1",
+      "id": 102953,
+      "slot": "(169)"
+     },
+     "home": {
+      "name": "Pierrefonds Lynx A2",
+      "id": 101567,
+      "slot": "(169)"
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "025A",
+     "gameId": 434180,
+     "division": "Fém U12 A",
+     "date": "2027-01-10",
+     "time": "13:15",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Finale Groupe A Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "149A",
+     "gameId": 434330,
+     "division": "Fém U14 A",
+     "date": "2027-01-10",
+     "time": "13:15",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "Finale Gagnant match 148A",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Gagnant match 147A",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "014C",
+     "gameId": 434168,
+     "division": "Fém U10 C",
+     "date": "2027-01-10",
+     "time": "13:55",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Finale Groupe A Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "079A",
+     "gameId": 434242,
+     "division": "Fém U16 A",
+     "date": "2027-01-10",
+     "time": "13:55",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Finale Gagnant match 078A",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Gagnant match 077A",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "032B",
+     "gameId": 434188,
+     "division": "Fém U12 B",
+     "date": "2027-01-10",
+     "time": "14:25",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Finale Groupe A Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "105A",
+     "gameId": 434272,
+     "division": "Fém U19 A",
+     "date": "2027-01-10",
+     "time": "14:25",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "Finale Gagnant match 104A",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Gagnant match 103A",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "007B",
+     "gameId": 434160,
+     "division": "Fém U10 B",
+     "date": "2027-01-10",
+     "time": "15:05",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Finale Groupe A Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "041B",
+     "gameId": 434198,
+     "division": "Fém U14 B",
+     "date": "2027-01-10",
+     "time": "15:05",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Finale Groupe A Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "112B",
+     "gameId": 434280,
+     "division": "Fém U19 B",
+     "date": "2027-01-10",
+     "time": "15:35",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Finale Groupe A Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "146A",
+     "gameId": 434317,
+     "division": "Fém Open A",
+     "date": "2027-01-10",
+     "time": "15:35",
+     "arena": "Pfds 4",
+     "away": {
+      "name": "Finale Groupe A Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "086B",
+     "gameId": 434250,
+     "division": "Fém U16 B",
+     "date": "2027-01-10",
+     "time": "16:15",
+     "arena": "Pfds 3",
+     "away": {
+      "name": "Finale Groupe A Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "135B",
+     "gameId": 434305,
+     "division": "Fém 21+ B",
+     "date": "2027-01-10",
+     "time": "16:15",
+     "arena": "Pfds 1",
+     "away": {
+      "name": "Finale Groupe A Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": null,
+     "code": "125A",
+     "gameId": 434294,
+     "division": "Fém 21+ A",
+     "date": "2027-01-10",
+     "time": "16:45",
+     "arena": "Pfds 2",
+     "away": {
+      "name": "Finale Groupe A Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Groupe A Pos. 1",
       "id": null
      },
      "score": null
