@@ -1,6 +1,6 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-06T18:10:50.776Z",
+ "updatedAt": "2026-12-06T19:14:26.458Z",
  "today": "2026-12-06",
  "tournaments": [
   {
@@ -2553,7 +2553,10 @@
       "round": "Finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 4
+     }
     },
     {
      "num": 127,
@@ -2574,7 +2577,10 @@
       "round": "Finale",
       "slot": "Gagnant match 0125"
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 1
+     }
     },
     {
      "num": 134,
@@ -2595,7 +2601,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 2"
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 8
+     }
     },
     {
      "num": 140,
@@ -2616,7 +2625,10 @@
       "round": "Finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 9
+     }
     },
     {
      "num": 130,
@@ -2815,16 +2827,16 @@
      "time": "14:30",
      "arena": "Glace Kruger",
      "away": {
-      "name": "Open A - Villeneuve",
-      "id": 102979,
-      "round": "Finale",
-      "slot": "Gagnant match 0148"
-     },
-     "home": {
       "name": "BKRA Open A",
       "id": 102095,
       "round": "Finale",
       "slot": "Gagnant match 0147"
+     },
+     "home": {
+      "name": "Open A - Villeneuve",
+      "id": 102979,
+      "round": "Finale",
+      "slot": "Gagnant match 0148"
      },
      "score": null
     },
@@ -2918,8 +2930,10 @@
      "time": "16:45",
      "arena": "Glace D - Dilawri Auto",
      "away": {
-      "name": "Finale consolation Perdant du match 0134",
-      "id": null
+      "name": "Vortex de Gatineau",
+      "id": 101629,
+      "round": "Finale consolation",
+      "slot": "Perdant du match 0134"
      },
      "home": {
       "name": "Finale consolation Perdant du match 0133",
@@ -2935,8 +2949,10 @@
      "time": "17:30",
      "arena": "Glace C - Gerik",
      "away": {
-      "name": "Finale Gagnant match 0134",
-      "id": null
+      "name": "Avalanches",
+      "id": 101631,
+      "round": "Finale",
+      "slot": "Gagnant match 0134"
      },
      "home": {
       "name": "Finale Gagnant match 0133",
