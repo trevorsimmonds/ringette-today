@@ -1,6 +1,6 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-06T07:24:23.630Z",
+ "updatedAt": "2026-12-06T18:10:50.776Z",
  "today": "2026-12-06",
  "tournaments": [
   {
@@ -2129,7 +2129,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 2"
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 3
+     }
     },
     {
      "num": 129,
@@ -2150,7 +2153,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 2"
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 0
+     }
     },
     {
      "num": 119,
@@ -2171,7 +2177,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 2"
      },
-     "score": null
+     "score": {
+      "away": 6,
+      "home": 7
+     }
     },
     {
      "num": 125,
@@ -2192,7 +2201,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 0,
+      "home": 7
+     }
     },
     {
      "num": 112,
@@ -2209,7 +2221,10 @@
       "name": "Faucons LSH",
       "id": 101623
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 8
+     }
     },
     {
      "num": 115,
@@ -2230,7 +2245,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 2"
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 3
+     }
     },
     {
      "num": 114,
@@ -2247,7 +2265,10 @@
       "name": "Valkyrie",
       "id": 101785
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 2
+     }
     },
     {
      "num": 139,
@@ -2268,7 +2289,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 2"
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 5
+     }
     },
     {
      "num": 131,
@@ -2289,7 +2313,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 2"
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 7
+     }
     },
     {
      "num": 137,
@@ -2310,7 +2337,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 2"
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 5
+     }
     },
     {
      "num": 141,
@@ -2331,7 +2361,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 2"
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 0
+     }
     },
     {
      "num": 145,
@@ -2352,7 +2385,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 2"
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 7
+     }
     },
     {
      "num": 147,
@@ -2373,7 +2409,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 2"
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 3
+     }
     },
     {
      "num": 148,
@@ -2394,7 +2433,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 5
+     }
     },
     {
      "num": 120,
@@ -2404,8 +2446,10 @@
      "time": "10:15",
      "arena": "Glace D - Dilawri Auto",
      "away": {
-      "name": "Finale Gagnant match 0119",
-      "id": null
+      "name": "Vortex de Gatineau",
+      "id": 101627,
+      "round": "Finale",
+      "slot": "Gagnant match 0119"
      },
      "home": {
       "name": "Valkyries de Ste-Marie",
@@ -2413,7 +2457,10 @@
       "round": "Finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 5
+     }
     },
     {
      "num": 123,
@@ -2434,7 +2481,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 2"
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 8
+     }
     },
     {
      "num": 121,
@@ -2455,7 +2505,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 2"
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 3
+     }
     },
     {
      "num": 143,
@@ -2465,14 +2518,21 @@
      "time": "11:15",
      "arena": "Glace Branchaud",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 3",
-      "id": null
+      "name": "Avalanches de Ste-Julie",
+      "id": 101620,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 3"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
+      "name": "Faucons LSH",
+      "id": 101623,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 4
+     }
     },
     {
      "num": 116,
@@ -2482,8 +2542,10 @@
      "time": "11:30",
      "arena": "Glace D - Dilawri Auto",
      "away": {
-      "name": "Finale Gagnant match 0115",
-      "id": null
+      "name": "BKRA Flames Blue",
+      "id": 102380,
+      "round": "Finale",
+      "slot": "Gagnant match 0115"
      },
      "home": {
       "name": "BKRA Flames Red",
@@ -2501,12 +2563,16 @@
      "time": "11:30",
      "arena": "Glace Kruger",
      "away": {
-      "name": "Finale Gagnant match 0126",
-      "id": null
+      "name": "Power",
+      "id": 101745,
+      "round": "Finale",
+      "slot": "Gagnant match 0126"
      },
      "home": {
-      "name": "Finale Gagnant match 0125",
-      "id": null
+      "name": "Vortex de Gatineau",
+      "id": 101628,
+      "round": "Finale",
+      "slot": "Gagnant match 0125"
      },
      "score": null
     },
@@ -2539,8 +2605,10 @@
      "time": "12:15",
      "arena": "Glace C - Gerik",
      "away": {
-      "name": "Finale Gagnant match 0139",
-      "id": null
+      "name": "Vortex de Gatineau",
+      "id": 102710,
+      "round": "Finale",
+      "slot": "Gagnant match 0139"
      },
      "home": {
       "name": "Sharks de Laval",
@@ -2558,8 +2626,10 @@
      "time": "12:30",
      "arena": "Glace Kruger",
      "away": {
-      "name": "Finale Gagnant match 0129",
-      "id": null
+      "name": "Vortex de Gatineau - Fortin",
+      "id": 101734,
+      "round": "Finale",
+      "slot": "Gagnant match 0129"
      },
      "home": {
       "name": "Coyotes",
@@ -2598,8 +2668,10 @@
      "time": "13:15",
      "arena": "Glace C - Gerik",
      "away": {
-      "name": "Finale Gagnant match 0131",
-      "id": null
+      "name": "BKRA Flames",
+      "id": 102378,
+      "round": "Finale",
+      "slot": "Gagnant match 0131"
      },
      "home": {
       "name": "Coyotes deux-montagnes",
@@ -2617,8 +2689,10 @@
      "time": "13:15",
      "arena": "Glace Branchaud",
      "away": {
-      "name": "Finale Gagnant match 0137",
-      "id": null
+      "name": "Xtreme St-Laurent",
+      "id": 103538,
+      "round": "Finale",
+      "slot": "Gagnant match 0137"
      },
      "home": {
       "name": "Sharks Laval",
@@ -2657,8 +2731,10 @@
      "time": "13:30",
      "arena": "Glace Kruger",
      "away": {
-      "name": "Finale Gagnant match 0141",
-      "id": null
+      "name": "Rockets",
+      "id": 101747,
+      "round": "Finale",
+      "slot": "Gagnant match 0141"
      },
      "home": {
       "name": "Vortex de Gatineau - Tremblay",
@@ -2676,8 +2752,10 @@
      "time": "14:15",
      "arena": "Glace C - Gerik",
      "away": {
-      "name": "Finale Gagnant match 0123",
-      "id": null
+      "name": "BKRA",
+      "id": 103492,
+      "round": "Finale",
+      "slot": "Gagnant match 0123"
      },
      "home": {
       "name": "Vortex de Gatineau",
@@ -2695,12 +2773,16 @@
      "time": "14:15",
      "arena": "Glace Branchaud",
      "away": {
-      "name": "Finale Gagnant match 0143",
-      "id": null
+      "name": "Faucons LSH",
+      "id": 101623,
+      "round": "Finale",
+      "slot": "Gagnant match 0143"
      },
      "home": {
-      "name": "Finale Groupe A Pos. 1",
-      "id": null
+      "name": "Vortex de Gatineau",
+      "id": 101625,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
@@ -2712,8 +2794,10 @@
      "time": "14:30",
      "arena": "Glace D - Dilawri Auto",
      "away": {
-      "name": "Finale Gagnant match 0121",
-      "id": null
+      "name": "Vortex de Gatineau - Dorval",
+      "id": 101731,
+      "round": "Finale",
+      "slot": "Gagnant match 0121"
      },
      "home": {
       "name": "Vortex de Gatineau - Brousseau",
@@ -2731,12 +2815,16 @@
      "time": "14:30",
      "arena": "Glace Kruger",
      "away": {
-      "name": "Finale Gagnant match 0148",
-      "id": null
+      "name": "Open A - Villeneuve",
+      "id": 102979,
+      "round": "Finale",
+      "slot": "Gagnant match 0148"
      },
      "home": {
-      "name": "Finale Gagnant match 0147",
-      "id": null
+      "name": "BKRA Open A",
+      "id": 102095,
+      "round": "Finale",
+      "slot": "Gagnant match 0147"
      },
      "score": null
     },
@@ -2748,8 +2836,10 @@
      "time": "15:30",
      "arena": "Glace C - Gerik",
      "away": {
-      "name": "Finale Gagnant match 0145",
-      "id": null
+      "name": "South Side Snipers",
+      "id": 101612,
+      "round": "Finale",
+      "slot": "Gagnant match 0145"
      },
      "home": {
       "name": "Des moulins 2",
@@ -2767,12 +2857,16 @@
      "time": "15:45",
      "arena": "Glace Kruger",
      "away": {
-      "name": "Finale consolation Perdant du match 0126",
-      "id": null
+      "name": "Avalanches de Sainte-Julie",
+      "id": 101685,
+      "round": "Finale consolation",
+      "slot": "Perdant du match 0126"
      },
      "home": {
-      "name": "Finale consolation Perdant du match 0125",
-      "id": null
+      "name": "Faucons LSH Benjamine A",
+      "id": 101633,
+      "round": "Finale consolation",
+      "slot": "Perdant du match 0125"
      },
      "score": null
     },
@@ -2796,19 +2890,23 @@
      "score": null
     },
     {
-     "num": 135,
-     "gameId": 430134,
-     "division": "Fém Junior A",
+     "num": 150,
+     "gameId": 430172,
+     "division": "Fém Open A",
      "date": "2026-12-06",
      "time": "16:30",
      "arena": "Glace C - Gerik",
      "away": {
-      "name": "Finale Gagnant match 0134",
-      "id": null
+      "name": "OPEN A BOUCHERVILLE",
+      "id": 102251,
+      "round": "Finale consolation",
+      "slot": "Perdant du match 0148"
      },
      "home": {
-      "name": "Finale Gagnant match 0133",
-      "id": null
+      "name": "uOttawa Gee-Gees",
+      "id": 103058,
+      "round": "Finale consolation",
+      "slot": "Perdant du match 0147"
      },
      "score": null
     },
@@ -2830,18 +2928,18 @@
      "score": null
     },
     {
-     "num": 150,
-     "gameId": 430172,
-     "division": "Fém Open A",
+     "num": 135,
+     "gameId": 430134,
+     "division": "Fém Junior A",
      "date": "2026-12-06",
      "time": "17:30",
      "arena": "Glace C - Gerik",
      "away": {
-      "name": "Finale consolation Perdant du match 0148",
+      "name": "Finale Gagnant match 0134",
       "id": null
      },
      "home": {
-      "name": "Finale consolation Perdant du match 0147",
+      "name": "Finale Gagnant match 0133",
       "id": null
      },
      "score": null
