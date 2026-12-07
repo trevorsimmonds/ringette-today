@@ -1,6 +1,6 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-06T19:14:26.458Z",
+ "updatedAt": "2026-12-07T00:35:30.982Z",
  "today": "2026-12-06",
  "tournaments": [
   {
@@ -2649,7 +2649,10 @@
       "round": "Finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 5
+     }
     },
     {
      "num": 151,
@@ -2670,7 +2673,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 2"
      },
-     "score": null
+     "score": {
+      "away": 8,
+      "home": 12
+     }
     },
     {
      "num": 132,
@@ -2691,7 +2697,10 @@
       "round": "Finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 6
+     }
     },
     {
      "num": 138,
@@ -2712,7 +2721,10 @@
       "round": "Finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 3
+     }
     },
     {
      "num": 133,
@@ -2733,7 +2745,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 5
+     }
     },
     {
      "num": 142,
@@ -2754,7 +2769,10 @@
       "round": "Finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 4
+     }
     },
     {
      "num": 124,
@@ -2775,7 +2793,10 @@
       "round": "Finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 7,
+      "home": 6
+     }
     },
     {
      "num": 144,
@@ -2796,7 +2817,10 @@
       "round": "Finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 5
+     }
     },
     {
      "num": 122,
@@ -2817,7 +2841,10 @@
       "round": "Finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 6
+     }
     },
     {
      "num": 149,
@@ -2838,7 +2865,10 @@
       "round": "Finale",
       "slot": "Gagnant match 0148"
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 2
+     }
     },
     {
      "num": 146,
@@ -2859,7 +2889,10 @@
       "round": "Finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 3
+     }
     },
     {
      "num": 128,
@@ -2880,7 +2913,10 @@
       "round": "Finale consolation",
       "slot": "Perdant du match 0125"
      },
-     "score": null
+     "score": {
+      "away": 7,
+      "home": 3
+     }
     },
     {
      "num": 152,
@@ -2890,8 +2926,10 @@
      "time": "15:45",
      "arena": "Glace D - Dilawri Auto",
      "away": {
-      "name": "Finale Gagnant match 0151",
-      "id": null
+      "name": "Vortex de Gatineau - Villeneuve",
+      "id": 101727,
+      "round": "Finale",
+      "slot": "Gagnant match 0151"
      },
      "home": {
       "name": "Nepean Ravens Fun 3-Gauthier",
@@ -2899,7 +2937,10 @@
       "round": "Finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 9,
+      "home": 5
+     }
     },
     {
      "num": 150,
@@ -2920,7 +2961,10 @@
       "round": "Finale consolation",
       "slot": "Perdant du match 0147"
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 3
+     }
     },
     {
      "num": 136,
@@ -2930,16 +2974,21 @@
      "time": "16:45",
      "arena": "Glace D - Dilawri Auto",
      "away": {
+      "name": "Pierrefonds Lynx",
+      "id": 102083,
+      "round": "Finale consolation",
+      "slot": "Perdant du match 0133"
+     },
+     "home": {
       "name": "Vortex de Gatineau",
       "id": 101629,
       "round": "Finale consolation",
       "slot": "Perdant du match 0134"
      },
-     "home": {
-      "name": "Finale consolation Perdant du match 0133",
-      "id": null
-     },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 3
+     }
     },
     {
      "num": 135,
@@ -2955,8 +3004,10 @@
       "slot": "Gagnant match 0134"
      },
      "home": {
-      "name": "Finale Gagnant match 0133",
-      "id": null
+      "name": "Nepean Ravens",
+      "id": 102249,
+      "round": "Finale",
+      "slot": "Gagnant match 0133"
      },
      "score": null
     }
@@ -4520,10 +4571,11 @@
    "slug": "tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament",
    "city": "Pierrefonds",
    "province": "quebec",
-   "start": "2027-01-07",
+   "start": "2027-01-06",
    "end": "2027-01-10",
    "url": "https://www.planitournoi.com/tournament_public.php?tournament_id=23692&filter_division=0&team_id=0&field_id=0&date=0&dropdown=1&lang=fr",
    "standings": {
+    "Fém 21+ B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-21-b-91030/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
     "Fém U12 A": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u12-a-91021/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
     "Fém U12 B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u12-b-91022/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
     "Fém U16 A": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u16-a-91028/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
@@ -4531,7 +4583,6 @@
     "Fém U19 A": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u19-a-91033/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
     "Fém U14 A": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u14-a-91024/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
     "Fém U19 B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u19-b-91034/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
-    "Fém 21+ B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-21-b-91030/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
     "Fém 21+ A": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-21-a-91029/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
     "Fém U10 C": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u10-c-92047/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
     "Fém U19 AA": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u19-aa-91032/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html",
@@ -4541,6 +4592,26 @@
     "Fém U16 B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u16-b-91909/tournoi-ringuette-de-pierrefonds-2027-pierrefonds-ringette-tournament-23692.html"
    },
    "games": [
+    {
+     "num": null,
+     "code": "127B",
+     "gameId": 434296,
+     "division": "Fém 21+ B",
+     "date": "2027-01-06",
+     "time": "20:00",
+     "arena": "Ile Bizard Rink 1",
+     "away": {
+      "name": "Pierrefonds Lynx B1",
+      "id": 101565,
+      "slot": "(10)"
+     },
+     "home": {
+      "name": "Pierrefonds Lynx B3",
+      "id": 101578,
+      "slot": "(10)"
+     },
+     "score": null
+    },
     {
      "num": null,
      "code": "015A",
@@ -4723,32 +4794,12 @@
     },
     {
      "num": null,
-     "code": "127B",
-     "gameId": 434296,
-     "division": "Fém 21+ B",
-     "date": "2027-01-07",
-     "time": "20:30",
-     "arena": "Pfds 1",
-     "away": {
-      "name": "Pierrefonds Lynx B1",
-      "id": 101565,
-      "slot": "(10)"
-     },
-     "home": {
-      "name": "Pierrefonds Lynx B3",
-      "id": 101578,
-      "slot": "(10)"
-     },
-     "score": null
-    },
-    {
-     "num": null,
      "code": "113A",
      "gameId": 434281,
      "division": "Fém 21+ A",
      "date": "2027-01-07",
-     "time": "20:50",
-     "arena": "Pfds 2",
+     "time": "20:30",
+     "arena": "Pfds 1",
      "away": {
       "name": "BKRA-2",
       "id": 102956,
@@ -6542,20 +6593,20 @@
     },
     {
      "num": null,
-     "code": "180AA",
-     "gameId": 434361,
+     "code": "182AA",
+     "gameId": 434363,
      "division": "Fém U19 AA",
      "date": "2027-01-09",
      "time": "07:45",
      "arena": "Pfds 4",
      "away": {
-      "name": "PEI WAVE - MacKinnon",
-      "id": 102880,
+      "name": "Richmond Hill",
+      "id": 102862,
       "slot": "(101)"
      },
      "home": {
-      "name": "Calgary RAID",
-      "id": 102863,
+      "name": "Cyclones",
+      "id": 102882,
       "slot": "(101)"
      },
      "score": null
@@ -6762,20 +6813,20 @@
     },
     {
      "num": null,
-     "code": "182AA",
-     "gameId": 434363,
+     "code": "180AA",
+     "gameId": 434361,
      "division": "Fém U19 AA",
      "date": "2027-01-09",
      "time": "10:25",
      "arena": "Pfds 4",
      "away": {
-      "name": "Richmond Hill",
-      "id": 102862,
+      "name": "PEI WAVE - MacKinnon",
+      "id": 102880,
       "slot": "(112)"
      },
      "home": {
-      "name": "Cyclones",
-      "id": 102882,
+      "name": "Calgary RAID",
+      "id": 102863,
       "slot": "(112)"
      },
      "score": null
@@ -7662,40 +7713,40 @@
     },
     {
      "num": null,
-     "code": "110B",
-     "gameId": 434277,
+     "code": "111B",
+     "gameId": 434278,
      "division": "Fém U19 B",
      "date": "2027-01-09",
      "time": "21:00",
      "arena": "Ile Bizard Rink 1",
      "away": {
-      "name": "Mustang",
-      "id": 102920,
+      "name": "Pierrefonds Lynx",
+      "id": 101571,
       "slot": "(159)"
      },
      "home": {
-      "name": "Valkyries Ste-Marie",
-      "id": 102921,
+      "name": "4 Cités",
+      "id": 102970,
       "slot": "(159)"
      },
      "score": null
     },
     {
      "num": null,
-     "code": "111B",
-     "gameId": 434278,
+     "code": "110B",
+     "gameId": 434277,
      "division": "Fém U19 B",
      "date": "2027-01-09",
      "time": "21:45",
      "arena": "Pfds 1",
      "away": {
-      "name": "Pierrefonds Lynx",
-      "id": 101571,
+      "name": "Mustang",
+      "id": 102920,
       "slot": "(160)"
      },
      "home": {
-      "name": "4 Cités",
-      "id": 102970,
+      "name": "Valkyries Ste-Marie",
+      "id": 102921,
       "slot": "(160)"
      },
      "score": null
@@ -7982,20 +8033,21 @@
     },
     {
      "num": null,
-     "code": "133B",
-     "gameId": 434302,
-     "division": "Fém 21+ B",
+     "code": "123A",
+     "gameId": 434291,
+     "division": "Fém 21+ A",
      "date": "2027-01-10",
      "time": "11:35",
      "arena": "Pfds 1",
      "away": {
-      "name": "Lotbinière B1",
-      "id": 102947,
+      "name": "Pierrefonds Lynx A1",
+      "id": 101566,
       "slot": "(166)"
      },
      "home": {
-      "name": "Pierrefonds Lynx B3",
-      "id": 101578
+      "name": "Blainville 3",
+      "id": 102906,
+      "slot": "(166)"
      },
      "score": null
     },
@@ -8057,40 +8109,40 @@
     },
     {
      "num": null,
-     "code": "123A",
-     "gameId": 434291,
+     "code": "124A",
+     "gameId": 434292,
      "division": "Fém 21+ A",
      "date": "2027-01-10",
      "time": "12:45",
      "arena": "Pfds 1",
      "away": {
-      "name": "Pierrefonds Lynx A1",
-      "id": 101566,
+      "name": "Roussillon 1",
+      "id": 102953,
       "slot": "(168)"
      },
      "home": {
-      "name": "Blainville 3",
-      "id": 102906,
+      "name": "Pierrefonds Lynx A2",
+      "id": 101567,
       "slot": "(168)"
      },
      "score": null
     },
     {
      "num": null,
-     "code": "124A",
-     "gameId": 434292,
-     "division": "Fém 21+ A",
+     "code": "133B",
+     "gameId": 434302,
+     "division": "Fém 21+ B",
      "date": "2027-01-10",
      "time": "12:45",
      "arena": "Pfds 3",
      "away": {
-      "name": "Roussillon 1",
-      "id": 102953,
+      "name": "Lotbinière B1",
+      "id": 102947,
       "slot": "(169)"
      },
      "home": {
-      "name": "Pierrefonds Lynx A2",
-      "id": 101567,
+      "name": "Pierrefonds Lynx B3",
+      "id": 101578,
       "slot": "(169)"
      },
      "score": null
