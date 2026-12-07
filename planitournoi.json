@@ -1,6 +1,6 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-07T00:35:30.982Z",
+ "updatedAt": "2026-12-07T01:51:35.821Z",
  "today": "2026-12-06",
  "tournaments": [
   {
@@ -3009,7 +3009,10 @@
       "round": "Finale",
       "slot": "Gagnant match 0133"
      },
-     "score": null
+     "score": {
+      "away": 8,
+      "home": 2
+     }
     }
    ]
   },
