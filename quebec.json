@@ -1,6 +1,6 @@
 {
  "source": "https://membres.ringuette-quebec.qc.ca/cedules_liste_web.asp",
- "updatedAt": "2026-12-04T14:58:25.767Z",
+ "updatedAt": "2026-12-07T13:42:28.344Z",
  "leagues": [
   {
    "id": 104,
@@ -1140,7 +1140,11 @@
    "arena": "Centre Mario-Gosselin Thetford Mines",
    "home": "Québec",
    "away": "Lac St-Louis",
-   "detailId": 23420
+   "detailId": 23420,
+   "score": {
+    "away": 1,
+    "home": 7
+   }
   },
   {
    "num": 2035,
@@ -1160,7 +1164,11 @@
    "arena": "Centre Mario-Gosselin Thetford Mines",
    "home": "Québec",
    "away": "Lac St-Louis",
-   "detailId": 23421
+   "detailId": 23421,
+   "score": {
+    "away": 2,
+    "home": 6
+   }
   },
   {
    "num": 2036,
