@@ -1,6 +1,6 @@
 {
  "source": "https://membres.ringuette-quebec.qc.ca/cedules_liste_web.asp",
- "updatedAt": "2026-12-07T13:42:28.344Z",
+ "updatedAt": "2026-12-08T04:27:27.820Z",
  "leagues": [
   {
    "id": 104,
@@ -1078,7 +1078,11 @@
    "arena": "Walter Baker B - Nepean",
    "home": "Nepean",
    "away": "West Ottawa",
-   "detailId": 23418
+   "detailId": 23418,
+   "score": {
+    "away": 7,
+    "home": 5
+   }
   },
   {
    "num": 2032,
