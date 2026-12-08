@@ -1,7 +1,7 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-07T07:58:31.889Z",
- "today": "2026-12-07",
+ "updatedAt": "2026-12-08T08:32:05.123Z",
+ "today": "2026-12-08",
  "tournaments": [
   {
    "id": 23677,
@@ -18,6 +18,9 @@
     "Fém O21+ (Inter) B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-o21-inter-b-90707/tournoi-marcial-fontaine-4-cites-2026-23677.html",
     "Fém U19 (Cadette) B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u19-cadette-b-90706/tournoi-marcial-fontaine-4-cites-2026-23677.html",
     "Fém U14 (Benjamine) B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u14-benjamine-b-90704/tournoi-marcial-fontaine-4-cites-2026-23677.html",
+    "Fém Sports-Études U17A": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-sports-etudes-u17a-94208/tournoi-marcial-fontaine-4-cites-2026-23677.html",
+    "Fém Sports-Études U14A": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-sports-etudes-u14a-94209/tournoi-marcial-fontaine-4-cites-2026-23677.html",
+    "Fém Sports-Études U17AA": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-sports-etudes-u17aa-94210/tournoi-marcial-fontaine-4-cites-2026-23677.html",
     "Fém U10 (Novice) C": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u10-novice-c-90714/tournoi-marcial-fontaine-4-cites-2026-23677.html",
     "Fém U12 (Atome) B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u12-atome-b-90703/tournoi-marcial-fontaine-4-cites-2026-23677.html",
     "Fém U14 (Benjamine) C": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u14-benjamine-c-90716/tournoi-marcial-fontaine-4-cites-2026-23677.html"
@@ -173,6 +176,448 @@
      "home": {
       "name": "Rocket B2",
       "id": 103572
+     },
+     "score": null
+    },
+    {
+     "num": 177,
+     "gameId": 435047,
+     "division": "Fém Sports-Études U17A",
+     "date": "2026-12-10",
+     "time": "08:45",
+     "arena": "Glace Vaudreuil",
+     "away": {
+      "name": "Ringuette Performance",
+      "id": 106808
+     },
+     "home": {
+      "name": "Noir & Or - 2",
+      "id": 106811
+     },
+     "score": null
+    },
+    {
+     "num": 184,
+     "gameId": 435054,
+     "division": "Fém Sports-Études U14A",
+     "date": "2026-12-10",
+     "time": "09:00",
+     "arena": "Glace Dorion",
+     "away": {
+      "name": "Académie de Ringuette - 1",
+      "id": 106815
+     },
+     "home": {
+      "name": "Noir & Or",
+      "id": 106809
+     },
+     "score": null
+    },
+    {
+     "num": 189,
+     "gameId": 435059,
+     "division": "Fém Sports-Études U14A",
+     "date": "2026-12-10",
+     "time": "09:10",
+     "arena": "Glace Vaudreuil",
+     "away": {
+      "name": "Vert & Noir",
+      "id": 106818
+     },
+     "home": {
+      "name": "Académie de Ringuette - 2",
+      "id": 106816
+     },
+     "score": null
+    },
+    {
+     "num": 169,
+     "gameId": 435009,
+     "division": "Fém Sports-Études U17AA",
+     "date": "2026-12-10",
+     "time": "09:25",
+     "arena": "Glace Dorion",
+     "away": {
+      "name": "Académie de Ringuette",
+      "id": 106817
+     },
+     "home": {
+      "name": "Noir & Or",
+      "id": 106820
+     },
+     "score": null
+    },
+    {
+     "num": 173,
+     "gameId": 435043,
+     "division": "Fém Sports-Études U17A",
+     "date": "2026-12-10",
+     "time": "09:35",
+     "arena": "Glace Vaudreuil",
+     "away": {
+      "name": "Ring Tech",
+      "id": 106813
+     },
+     "home": {
+      "name": "Noir & Or - 1",
+      "id": 106810
+     },
+     "score": null
+    },
+    {
+     "num": 178,
+     "gameId": 435048,
+     "division": "Fém Sports-Études U17A",
+     "date": "2026-12-10",
+     "time": "09:50",
+     "arena": "Glace Dorion",
+     "away": {
+      "name": "Vert & Noir",
+      "id": 106819
+     },
+     "home": {
+      "name": "Noir & Or - 2",
+      "id": 106811
+     },
+     "score": null
+    },
+    {
+     "num": 188,
+     "gameId": 435058,
+     "division": "Fém Sports-Études U14A",
+     "date": "2026-12-10",
+     "time": "10:10",
+     "arena": "Glace Vaudreuil",
+     "away": {
+      "name": "Académie de Ringuette - 2",
+      "id": 106816
+     },
+     "home": {
+      "name": "Ring Tech",
+      "id": 106814
+     },
+     "score": null
+    },
+    {
+     "num": 193,
+     "gameId": 435064,
+     "division": "Fém Sports-Études U14A",
+     "date": "2026-12-10",
+     "time": "10:25",
+     "arena": "Glace Dorion",
+     "away": {
+      "name": "Vert & Noir",
+      "id": 106818
+     },
+     "home": {
+      "name": "Académie de Ringuette - 1",
+      "id": 106815
+     },
+     "score": null
+    },
+    {
+     "num": 170,
+     "gameId": 435010,
+     "division": "Fém Sports-Études U17AA",
+     "date": "2026-12-10",
+     "time": "10:35",
+     "arena": "Glace Vaudreuil",
+     "away": {
+      "name": "Ring Tech",
+      "id": 106812
+     },
+     "home": {
+      "name": "Académie de Ringuette",
+      "id": 106817
+     },
+     "score": null
+    },
+    {
+     "num": 180,
+     "gameId": 435050,
+     "division": "Fém Sports-Études U17A",
+     "date": "2026-12-10",
+     "time": "10:50",
+     "arena": "Glace Dorion",
+     "away": {
+      "name": "Ring Tech",
+      "id": 106813
+     },
+     "home": {
+      "name": "Noir & Or - 1",
+      "id": 106810
+     },
+     "score": null
+    },
+    {
+     "num": 181,
+     "gameId": 435051,
+     "division": "Fém Sports-Études U17A",
+     "date": "2026-12-10",
+     "time": "11:00",
+     "arena": "Glace Vaudreuil",
+     "away": {
+      "name": "Ringuette Performance",
+      "id": 106808
+     },
+     "home": {
+      "name": "Vert & Noir",
+      "id": 106819
+     },
+     "score": null
+    },
+    {
+     "num": 190,
+     "gameId": 435060,
+     "division": "Fém Sports-Études U14A",
+     "date": "2026-12-10",
+     "time": "11:15",
+     "arena": "Glace Dorion",
+     "away": {
+      "name": "Noir & Or",
+      "id": 106809
+     },
+     "home": {
+      "name": "Ring Tech",
+      "id": 106814
+     },
+     "score": null
+    },
+    {
+     "num": 168,
+     "gameId": 435008,
+     "division": "Fém Sports-Études U17AA",
+     "date": "2026-12-10",
+     "time": "11:35",
+     "arena": "Glace Vaudreuil",
+     "away": {
+      "name": "Ring Tech",
+      "id": 106812
+     },
+     "home": {
+      "name": "Noir & Or",
+      "id": 106820
+     },
+     "score": null
+    },
+    {
+     "num": 186,
+     "gameId": 435056,
+     "division": "Fém Sports-Études U14A",
+     "date": "2026-12-10",
+     "time": "11:50",
+     "arena": "Glace Dorion",
+     "away": {
+      "name": "Académie de Ringuette - 1",
+      "id": 106815
+     },
+     "home": {
+      "name": "Vert & Noir",
+      "id": 106818
+     },
+     "score": null
+    },
+    {
+     "num": 176,
+     "gameId": 435046,
+     "division": "Fém Sports-Études U17A",
+     "date": "2026-12-10",
+     "time": "12:00",
+     "arena": "Glace Vaudreuil",
+     "away": {
+      "name": "Noir & Or - 2",
+      "id": 106811
+     },
+     "home": {
+      "name": "Ring Tech",
+      "id": 106813
+     },
+     "score": null
+    },
+    {
+     "num": 175,
+     "gameId": 435045,
+     "division": "Fém Sports-Études U17A",
+     "date": "2026-12-10",
+     "time": "12:15",
+     "arena": "Glace Dorion",
+     "away": {
+      "name": "Noir & Or - 1",
+      "id": 106810
+     },
+     "home": {
+      "name": "Vert & Noir",
+      "id": 106819
+     },
+     "score": null
+    },
+    {
+     "num": 187,
+     "gameId": 435057,
+     "division": "Fém Sports-Études U14A",
+     "date": "2026-12-10",
+     "time": "12:25",
+     "arena": "Glace Vaudreuil",
+     "away": {
+      "name": "Académie de Ringuette - 2",
+      "id": 106816
+     },
+     "home": {
+      "name": "Noir & Or",
+      "id": 106809
+     },
+     "score": null
+    },
+    {
+     "num": 167,
+     "gameId": 435007,
+     "division": "Fém Sports-Études U17AA",
+     "date": "2026-12-10",
+     "time": "12:40",
+     "arena": "Glace Dorion",
+     "away": {
+      "name": "Ring Tech",
+      "id": 106812
+     },
+     "home": {
+      "name": "Académie de Ringuette",
+      "id": 106817
+     },
+     "score": null
+    },
+    {
+     "num": 179,
+     "gameId": 435049,
+     "division": "Fém Sports-Études U17A",
+     "date": "2026-12-10",
+     "time": "13:00",
+     "arena": "Glace Vaudreuil",
+     "away": {
+      "name": "Noir & Or - 2",
+      "id": 106811
+     },
+     "home": {
+      "name": "Ringuette Performance",
+      "id": 106808
+     },
+     "score": null
+    },
+    {
+     "num": 182,
+     "gameId": 435052,
+     "division": "Fém Sports-Études U17A",
+     "date": "2026-12-10",
+     "time": "13:15",
+     "arena": "Glace Dorion",
+     "away": {
+      "name": "Vert & Noir",
+      "id": 106819
+     },
+     "home": {
+      "name": "Ring Tech",
+      "id": 106813
+     },
+     "score": null
+    },
+    {
+     "num": 185,
+     "gameId": 435055,
+     "division": "Fém Sports-Études U14A",
+     "date": "2026-12-10",
+     "time": "13:25",
+     "arena": "Glace Vaudreuil",
+     "away": {
+      "name": "Académie de Ringuette - 1",
+      "id": 106815
+     },
+     "home": {
+      "name": "Ring Tech",
+      "id": 106814
+     },
+     "score": null
+    },
+    {
+     "num": 171,
+     "gameId": 435011,
+     "division": "Fém Sports-Études U17AA",
+     "date": "2026-12-10",
+     "time": "13:40",
+     "arena": "Glace Dorion",
+     "away": {
+      "name": "Ring Tech",
+      "id": 106812
+     },
+     "home": {
+      "name": "Noir & Or",
+      "id": 106820
+     },
+     "score": null
+    },
+    {
+     "num": 191,
+     "gameId": 435061,
+     "division": "Fém Sports-Études U14A",
+     "date": "2026-12-10",
+     "time": "13:50",
+     "arena": "Glace Vaudreuil",
+     "away": {
+      "name": "Vert & Noir",
+      "id": 106818
+     },
+     "home": {
+      "name": "Noir & Or",
+      "id": 106809
+     },
+     "score": null
+    },
+    {
+     "num": 174,
+     "gameId": 435044,
+     "division": "Fém Sports-Études U17A",
+     "date": "2026-12-10",
+     "time": "14:05",
+     "arena": "Glace Dorion",
+     "away": {
+      "name": "Noir & Or - 1",
+      "id": 106810
+     },
+     "home": {
+      "name": "Ringuette Performance",
+      "id": 106808
+     },
+     "score": null
+    },
+    {
+     "num": 192,
+     "gameId": 435063,
+     "division": "Fém Sports-Études U14A",
+     "date": "2026-12-10",
+     "time": "14:25",
+     "arena": "Glace Vaudreuil",
+     "away": {
+      "name": "Ring Tech",
+      "id": 106814
+     },
+     "home": {
+      "name": "Académie de Ringuette - 2",
+      "id": 106816
+     },
+     "score": null
+    },
+    {
+     "num": 166,
+     "gameId": 435006,
+     "division": "Fém Sports-Études U17AA",
+     "date": "2026-12-10",
+     "time": "14:40",
+     "arena": "Glace Dorion",
+     "away": {
+      "name": "Académie de Ringuette",
+      "id": 106817
+     },
+     "home": {
+      "name": "Noir & Or",
+      "id": 106820
      },
      "score": null
     },
