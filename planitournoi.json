@@ -1,7 +1,7 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-08T08:32:05.123Z",
- "today": "2026-12-08",
+ "updatedAt": "2026-12-09T06:04:35.174Z",
+ "today": "2026-12-09",
  "tournaments": [
   {
    "id": 23677,
@@ -41,7 +41,10 @@
       "name": "PCRA Power",
       "id": 103395
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 2
+     }
     },
     {
      "num": 149,
@@ -58,7 +61,10 @@
       "name": "4-Cités",
       "id": 101475
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 3
+     }
     },
     {
      "num": 76,
@@ -75,7 +81,10 @@
       "name": "MER-1",
       "id": 101683
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 7
+     }
     },
     {
      "num": 71,
@@ -92,7 +101,10 @@
       "name": "Rocket B2",
       "id": 103572
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 1
+     }
     },
     {
      "num": 61,
