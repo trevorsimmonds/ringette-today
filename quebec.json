@@ -1,6 +1,6 @@
 {
  "source": "https://membres.ringuette-quebec.qc.ca/cedules_liste_web.asp",
- "updatedAt": "2026-12-08T04:27:27.820Z",
+ "updatedAt": "2026-12-09T21:15:13.632Z",
  "leagues": [
   {
    "id": 104,
@@ -1158,7 +1158,11 @@
    "arena": "Olympia - Deux Montagnes",
    "home": "Laurentides",
    "away": "Québec",
-   "detailId": 23336
+   "detailId": 23336,
+   "score": {
+    "away": 6,
+    "home": 3
+   }
   },
   {
    "num": 1049,
@@ -1182,7 +1186,11 @@
    "arena": "St-Eustache - Complexe Walter-Buswell",
    "home": "Laurentides",
    "away": "Québec",
-   "detailId": 23337
+   "detailId": 23337,
+   "score": {
+    "away": 11,
+    "home": 4
+   }
   },
   {
    "num": 1050,
