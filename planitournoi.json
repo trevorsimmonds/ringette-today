@@ -1,7 +1,7 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-09T06:04:35.174Z",
- "today": "2026-12-09",
+ "updatedAt": "2026-12-11T03:47:47.426Z",
+ "today": "2026-12-10",
  "tournaments": [
   {
    "id": 23677,
@@ -121,7 +121,10 @@
       "name": "Phénix",
       "id": 103965
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 2
+     }
     },
     {
      "num": 14,
@@ -138,7 +141,10 @@
       "name": "4-Cités",
       "id": 101476
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 4
+     }
     },
     {
      "num": 72,
@@ -155,7 +161,10 @@
       "name": "4 Cités-1",
       "id": 101490
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 6
+     }
     },
     {
      "num": 67,
@@ -172,7 +181,10 @@
       "name": "4 cités - 3",
       "id": 102066
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 0
+     }
     },
     {
      "num": 70,
@@ -189,7 +201,10 @@
       "name": "Rocket B2",
       "id": 103572
      },
-     "score": null
+     "score": {
+      "away": 7,
+      "home": 0
+     }
     },
     {
      "num": 177,
@@ -294,19 +309,19 @@
      "score": null
     },
     {
-     "num": 188,
-     "gameId": 435058,
-     "division": "Fém Sports-Études U14A",
+     "num": 170,
+     "gameId": 435010,
+     "division": "Fém Sports-Études U17AA",
      "date": "2026-12-10",
      "time": "10:10",
      "arena": "Glace Vaudreuil",
      "away": {
-      "name": "Académie de Ringuette - 2",
-      "id": 106816
+      "name": "Ring Tech",
+      "id": 106812
      },
      "home": {
-      "name": "Ring Tech",
-      "id": 106814
+      "name": "Académie de Ringuette",
+      "id": 106817
      },
      "score": null
     },
@@ -328,19 +343,19 @@
      "score": null
     },
     {
-     "num": 170,
-     "gameId": 435010,
-     "division": "Fém Sports-Études U17AA",
+     "num": 188,
+     "gameId": 435058,
+     "division": "Fém Sports-Études U14A",
      "date": "2026-12-10",
      "time": "10:35",
      "arena": "Glace Vaudreuil",
      "away": {
-      "name": "Ring Tech",
-      "id": 106812
+      "name": "Académie de Ringuette - 2",
+      "id": 106816
      },
      "home": {
-      "name": "Académie de Ringuette",
-      "id": 106817
+      "name": "Ring Tech",
+      "id": 106814
      },
      "score": null
     },
@@ -648,7 +663,10 @@
       "name": "Rockets de Roussillon",
       "id": 103984
      },
-     "score": null
+     "score": {
+      "away": 6,
+      "home": 2
+     }
     },
     {
      "num": 47,
@@ -665,7 +683,10 @@
       "name": "Montréal Nord",
       "id": 101751
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 2
+     }
     },
     {
      "num": 74,
@@ -682,7 +703,10 @@
       "name": "Phenix 3",
       "id": 101780
      },
-     "score": null
+     "score": {
+      "away": 7,
+      "home": 0
+     }
     },
     {
      "num": 62,
@@ -699,7 +723,10 @@
       "name": "MTL Nord",
       "id": 103385
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 4
+     }
     },
     {
      "num": 68,
@@ -716,7 +743,10 @@
       "name": "4 cités - 3",
       "id": 102066
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 2
+     }
     },
     {
      "num": 118,
