@@ -1,0 +1,71 @@
+# Copies NCRRL clubs' practice schedules from their RAMP sites into
+# practices.json (scripts/fetch-practices.mjs). Practices change slowly, but
+# GitHub skips many scheduled runs, so this asks for one every hour and a few
+# get through each day. Free for public repositories. Run it by hand from the
+# Actions tab ("Update practices" → Run workflow).
+name: Update practices
+
+on:
+  schedule:
+    - cron: '47 * * * *'   # every hour, at 47 minutes past
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: practices
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check the reader
+        # Reads trimmed copies of real club calendars (test/practices/); fails
+        # if a code change broke the reader. Nothing is downloaded.
+        run: node test/practices-check.mjs
+      - name: Download practices
+        id: download
+        # Exit code 2 = it worked, but a club's calendar couldn't be read (its
+        # last practices are kept). The last step then fails the run so GitHub emails you.
+        continue-on-error: true
+        run: node scripts/fetch-practices.mjs
+      - name: Commit if changed
+        id: commit
+        if: always()
+        run: |
+          if [ ! -f practices.json ] || { git diff --quiet -- practices.json && git ls-files --error-unmatch practices.json >/dev/null 2>&1; }; then
+            echo "No practice changes."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add practices.json
+            git commit -m "Update practices"
+            # Another job may push at the same moment, so get the latest and
+            # try again (a few times, a little apart) if the push is rejected.
+            for i in 1 2 3 4 5; do
+              git pull --rebase && git push && break
+              [ "$i" = 5 ] && exit 1
+              sleep $((i * 5))
+            done
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Republish the site
+        if: steps.commit.outputs.changed == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"
+      - name: Report problems
+        if: steps.download.outcome == 'failure'
+        run: |
+          echo "A club's practice calendar couldn't be read — see the 'Download practices' step above."
+          exit 1

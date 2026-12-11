@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+X-WR-CALNAME:Association de Ringuette Gatineau – Master Schedule
+X-WR-TIMEZONE:America/Toronto
+BEGIN:VEVENT
+DESCRIPTION:ATELIER AVEC LE CADETTE A
+DTEND;TZID=America/Toronto:20261207T185000
+DTSTART;TZID=America/Toronto:20261207T180000
+LOCATION:Slush Puppie Complex - C - Gerik Ice\, 500 Boul de la Cité\, Gati
+ neau\, QC\, J8T 0H3
+SUMMARY:U14 B1 - Proulx / U14 B2 - Fortin Practice
+UID:practice-1807011
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pratique
+DTEND;TZID=America/Toronto:20261214T202000
+DTSTART;TZID=America/Toronto:20261214T190000
+LOCATION:Slush Puppie Complex - C - Gerik Ice\, 500 Boul de la Cité\, Gati
+ neau\, QC\, J8T 0H3
+SUMMARY:U19 A - Fleury / U16 B - Prud'homme Practice
+UID:practice-1783534
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Pratique - demi-glace
+DTEND;TZID=America/Toronto:20261215T182000
+DTSTART;TZID=America/Toronto:20261215T173000
+LOCATION:Slush Puppie Complex - C - Gerik Ice\, 500 Boul de la Cité\, Gati
+ neau\, QC\, J8T 0H3
+SUMMARY:U10 B - A. Villeneuve / U12 B2- Dorval Practice
+UID:practice-1794621
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:
+DTEND;TZID=America/Toronto:20261216T182000
+DTSTART;TZID=America/Toronto:20261216T173000
+LOCATION:Slush Puppie Complex - D - Dilawri Ice\, 500 Boul de la Cité\, Ga
+ tineau\, QC\, J8T 0H3
+SUMMARY:U10 C1 - V. Villeneuve / U10 C2  - Laurier Practice
+UID:practice-1794622
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:
+DTEND;TZID=America/Toronto:20261211T220500
+DTSTART;TZID=America/Toronto:20261211T211500
+LOCATION:Slush Puppie Complex - B - Desjardins ice\, 500 Boul de la Cité\,
+  Gatineau\, QC\, J8T 0H3
+SUMMARY:Inter C: Vortex C - Prud'homme vs Rookies
+UID:leaguegame-2029932
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:École Primaire South Hull - 86 Promenade Crescent\, Gatineau (
+ secteur Aylmer)
+DTEND;TZID=America/Toronto:20261210T193000
+DTSTART;TZID=America/Toronto:20261210T183000
+LOCATION:HORS GLACE
+SUMMARY:U14 A - Leclair Practice
+UID:practice-1884320
+END:VEVENT
+END:VCALENDAR

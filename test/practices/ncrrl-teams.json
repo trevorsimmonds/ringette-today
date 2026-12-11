@@ -1,0 +1,641 @@
+{
+"note": "NCRRL teams of the clubs in test/practices/*.ics (from ramp.json, Dec 2026), for test/practices-check.mjs",
+"leagues": {
+"ncrrl": {
+"games": [
+{
+"HomeTeamName": "Arnprior Devils FUN2 - Baird",
+"homeTID": 416293
+},
+{
+"HomeTeamName": "Arnprior Devils FUN2 - Jackson",
+"homeTID": 416294
+},
+{
+"HomeTeamName": "Arnprior Devils FUN3 - Gauci",
+"homeTID": 409110
+},
+{
+"HomeTeamName": "Arnprior Devils FUN3 - Jessup",
+"homeTID": 409101
+},
+{
+"HomeTeamName": "Arnprior Devils FUN3 - Lotan",
+"homeTID": 409111
+},
+{
+"HomeTeamName": "Arnprior Devils FUN3 - Zoobkoff",
+"homeTID": 409102
+},
+{
+"HomeTeamName": "Arnprior Devils U12A - Schweertman",
+"homeTID": 409126
+},
+{
+"HomeTeamName": "Arnprior Devils U12B - Cybulski",
+"homeTID": 409135
+},
+{
+"HomeTeamName": "Arnprior Devils U12C - Edwards",
+"homeTID": 409147
+},
+{
+"HomeTeamName": "Arnprior Devils U14A - Costello",
+"homeTID": 398259
+},
+{
+"HomeTeamName": "Arnprior Devils U14B - Cavanagh",
+"homeTID": 409160
+},
+{
+"HomeTeamName": "Arnprior Devils U14B - Graham",
+"homeTID": 409161
+},
+{
+"HomeTeamName": "Arnprior Devils U16A - Melanson",
+"homeTID": 398269
+},
+{
+"HomeTeamName": "Arnprior Devils U19B - Smith",
+"homeTID": 409207
+},
+{
+"HomeTeamName": "Gatineau FUN3 - Annick Villeneuve",
+"homeTID": 414171
+},
+{
+"HomeTeamName": "Gatineau FUN3 - Laurier",
+"homeTID": 409112
+},
+{
+"HomeTeamName": "Gatineau FUN3 - Villeneuve",
+"homeTID": 409113
+},
+{
+"HomeTeamName": "Gatineau U12A - Duval",
+"homeTID": 409127
+},
+{
+"HomeTeamName": "Gatineau U12B - Brousseau",
+"homeTID": 409138
+},
+{
+"HomeTeamName": "Gatineau U12B - Dorval",
+"homeTID": 409137
+},
+{
+"HomeTeamName": "Gatineau U12C - Mongeon",
+"homeTID": 409148
+},
+{
+"HomeTeamName": "Gatineau U14A - Proulx",
+"homeTID": 409159
+},
+{
+"HomeTeamName": "Gatineau U14B - Fortin",
+"homeTID": 409163
+},
+{
+"HomeTeamName": "Gatineau U14C - Carbonneau",
+"homeTID": 409174
+},
+{
+"HomeTeamName": "Gatineau U16B - PrudHomme",
+"homeTID": 409184
+},
+{
+"HomeTeamName": "Gatineau U16C - Casey",
+"homeTID": 409193
+},
+{
+"HomeTeamName": "Gatineau U19B - Liddle",
+"homeTID": 409208
+},
+{
+"HomeTeamName": "Gatineau U19B - Tremblay",
+"homeTID": 409199
+},
+{
+"HomeTeamName": "Gloucester Cumberland Devils FUN2 - Hartley",
+"homeTID": 409082
+},
+{
+"HomeTeamName": "Gloucester Cumberland Devils FUN2 - Wakefield",
+"homeTID": 409083
+},
+{
+"HomeTeamName": "Gloucester Cumberland Devils FUN3 - Alexander",
+"homeTID": 409093
+},
+{
+"HomeTeamName": "Gloucester Cumberland Devils FUN3 - Dryden",
+"homeTID": 409094
+},
+{
+"HomeTeamName": "Gloucester Cumberland Devils FUN3 - Juteau",
+"homeTID": 409114
+},
+{
+"HomeTeamName": "Gloucester Cumberland Devils FUN3 - Lanteigne",
+"homeTID": 409115
+},
+{
+"HomeTeamName": "Gloucester Cumberland Devils U12A - Dallaire",
+"homeTID": 409128
+},
+{
+"HomeTeamName": "Gloucester Cumberland Devils U12B - Gauthier",
+"homeTID": 409139
+},
+{
+"HomeTeamName": "Gloucester Cumberland Devils U12C - Rodger",
+"homeTID": 409149
+},
+{
+"HomeTeamName": "Gloucester Cumberland Devils U14A - Marsh",
+"homeTID": 398260
+},
+{
+"HomeTeamName": "Gloucester Cumberland Devils U14AA - McDonald",
+"homeTID": 398265
+},
+{
+"HomeTeamName": "Gloucester Cumberland Devils U14B - Beauchamp",
+"homeTID": 409164
+},
+{
+"HomeTeamName": "Gloucester Cumberland Devils U14B - D'Aoust",
+"homeTID": 409165
+},
+{
+"HomeTeamName": "Gloucester Cumberland Devils U14C - Bradley",
+"homeTID": 409175
+},
+{
+"HomeTeamName": "Gloucester Cumberland Devils U16A - Cameron",
+"homeTID": 398270
+},
+{
+"HomeTeamName": "Gloucester Cumberland Devils U16B - Moore",
+"homeTID": 409185
+},
+{
+"HomeTeamName": "Gloucester Cumberland Devils U16C - Ruelland",
+"homeTID": 409194
+},
+{
+"HomeTeamName": "Gloucester Cumberland Devils U19A - Labelle",
+"homeTID": 398279
+},
+{
+"HomeTeamName": "Gloucester Cumberland Devils U19B - Daly",
+"homeTID": 409209
+},
+{
+"HomeTeamName": "Gloucester Cumberland Devils U19B - Grosset",
+"homeTID": 409201
+},
+{
+"HomeTeamName": "Gloucester Cumberland Devils U19B - Rodgers",
+"homeTID": 409200
+},
+{
+"HomeTeamName": "Kingston Panthers FUN3 - Williams",
+"homeTID": 409103
+},
+{
+"HomeTeamName": "Kingston Panthers U12C - Doucet",
+"homeTID": 409150
+},
+{
+"HomeTeamName": "Kingston Panthers U14C - Leclair",
+"homeTID": 409176
+},
+{
+"HomeTeamName": "Kingston Panthers U16B - Bracken",
+"homeTID": 409186
+},
+{
+"HomeTeamName": "Metcalfe Hornets FUN2 - Facette",
+"homeTID": 409085
+},
+{
+"HomeTeamName": "Metcalfe Hornets FUN2 - Hamilton",
+"homeTID": 409084
+},
+{
+"HomeTeamName": "Metcalfe Hornets FUN2 - Mechura",
+"homeTID": 409086
+},
+{
+"HomeTeamName": "Metcalfe Hornets FUN3 - Custic",
+"homeTID": 409095
+},
+{
+"HomeTeamName": "Metcalfe Hornets FUN3 - Kirkpatrick",
+"homeTID": 409116
+},
+{
+"HomeTeamName": "Metcalfe Hornets FUN3 - Thompson",
+"homeTID": 409096
+},
+{
+"HomeTeamName": "Metcalfe Hornets FUN3 - Villeneuve",
+"homeTID": 409117
+},
+{
+"HomeTeamName": "Metcalfe Hornets U12A - Tomlinson",
+"homeTID": 409129
+},
+{
+"HomeTeamName": "Metcalfe Hornets U12B - Cyrenne",
+"homeTID": 409140
+},
+{
+"HomeTeamName": "Metcalfe Hornets U12C",
+"homeTID": 409151
+},
+{
+"HomeTeamName": "Metcalfe Hornets U14A - Jones",
+"homeTID": 398261
+},
+{
+"HomeTeamName": "Metcalfe Hornets U14B",
+"homeTID": 409166
+},
+{
+"HomeTeamName": "Metcalfe Hornets U14C",
+"homeTID": 409177
+},
+{
+"HomeTeamName": "Metcalfe Hornets U16A - Biggs",
+"homeTID": 398271
+},
+{
+"HomeTeamName": "Metcalfe Hornets U16B - Leptick",
+"homeTID": 409187
+},
+{
+"HomeTeamName": "Metcalfe Hornets U19B - George",
+"homeTID": 409210
+},
+{
+"HomeTeamName": "Metcalfe Hornets U19B - Holmes",
+"homeTID": 409202
+},
+{
+"HomeTeamName": "Nepean Ravens FUN2 - McBrine",
+"homeTID": 416296
+},
+{
+"HomeTeamName": "Nepean Ravens FUN2 - Rossolatos",
+"homeTID": 416297
+},
+{
+"HomeTeamName": "Nepean Ravens FUN2 - Turner",
+"homeTID": 416298
+},
+{
+"HomeTeamName": "Nepean Ravens FUN2 - Waddell-Gray",
+"homeTID": 416299
+},
+{
+"HomeTeamName": "Nepean Ravens FUN3 - Gauthier",
+"homeTID": 409105
+},
+{
+"HomeTeamName": "Nepean Ravens FUN3 - Ghaziasgar",
+"homeTID": 409106
+},
+{
+"HomeTeamName": "Nepean Ravens FUN3 - Martin",
+"homeTID": 409118
+},
+{
+"HomeTeamName": "Nepean Ravens FUN3 - Ouellette",
+"homeTID": 409119
+},
+{
+"HomeTeamName": "Nepean Ravens FUN3 - Partridge",
+"homeTID": 409104
+},
+{
+"HomeTeamName": "Nepean Ravens FUN3 - Vankeeken",
+"homeTID": 409120
+},
+{
+"HomeTeamName": "Nepean Ravens U12A - Lugg",
+"homeTID": 409131
+},
+{
+"HomeTeamName": "Nepean Ravens U12A - Young",
+"homeTID": 409130
+},
+{
+"HomeTeamName": "Nepean Ravens U12B - Kennedy",
+"homeTID": 409141
+},
+{
+"HomeTeamName": "Nepean Ravens U12B - Martin",
+"homeTID": 409142
+},
+{
+"HomeTeamName": "Nepean Ravens U12C",
+"homeTID": 409152
+},
+{
+"HomeTeamName": "Nepean Ravens U14A - White",
+"homeTID": 398262
+},
+{
+"HomeTeamName": "Nepean Ravens U14AA - Price",
+"homeTID": 398266
+},
+{
+"HomeTeamName": "Nepean Ravens U14B - Jensen",
+"homeTID": 409167
+},
+{
+"HomeTeamName": "Nepean Ravens U14B - Ramsay",
+"homeTID": 409168
+},
+{
+"HomeTeamName": "Nepean Ravens U14C - Hall",
+"homeTID": 409179
+},
+{
+"HomeTeamName": "Nepean Ravens U14C - Willison",
+"homeTID": 409178
+},
+{
+"HomeTeamName": "Nepean Ravens U16A - Black",
+"homeTID": 398272
+},
+{
+"HomeTeamName": "Nepean Ravens U16B",
+"homeTID": 409188
+},
+{
+"HomeTeamName": "Nepean Ravens U16C",
+"homeTID": 409195
+},
+{
+"HomeTeamName": "Nepean Ravens U19A",
+"homeTID": 398280
+},
+{
+"HomeTeamName": "Nepean Ravens U19B - Bonden",
+"homeTID": 409203
+},
+{
+"HomeTeamName": "Nepean Ravens U19B - Dawley",
+"homeTID": 409211
+},
+{
+"HomeTeamName": "Ottawa Ice FUN2 - Battig",
+"homeTID": 416300
+},
+{
+"HomeTeamName": "Ottawa Ice FUN2 - Cronin/Dicembre",
+"homeTID": 416301
+},
+{
+"HomeTeamName": "Ottawa Ice FUN2 - Ferguson",
+"homeTID": 416302
+},
+{
+"HomeTeamName": "Ottawa Ice FUN2 - Winters",
+"homeTID": 416303
+},
+{
+"HomeTeamName": "Ottawa Ice FUN3 - Docking",
+"homeTID": 409097
+},
+{
+"HomeTeamName": "Ottawa Ice FUN3 - Grimwood",
+"homeTID": 409121
+},
+{
+"HomeTeamName": "Ottawa Ice FUN3 - James",
+"homeTID": 409098
+},
+{
+"HomeTeamName": "Ottawa Ice FUN3 - Lemire",
+"homeTID": 409122
+},
+{
+"HomeTeamName": "Ottawa Ice FUN3 - Prouse",
+"homeTID": 409099
+},
+{
+"HomeTeamName": "Ottawa Ice FUN3 - Thauvette",
+"homeTID": 409100
+},
+{
+"HomeTeamName": "Ottawa Ice U12A - Doherty",
+"homeTID": 409132
+},
+{
+"HomeTeamName": "Ottawa Ice U12B - Dyck",
+"homeTID": 409143
+},
+{
+"HomeTeamName": "Ottawa Ice U12B - Marum",
+"homeTID": 409144
+},
+{
+"HomeTeamName": "Ottawa Ice U12C - Carey",
+"homeTID": 409153
+},
+{
+"HomeTeamName": "Ottawa Ice U12C - Meloche",
+"homeTID": 409154
+},
+{
+"HomeTeamName": "Ottawa Ice U12C - Stachon",
+"homeTID": 409155
+},
+{
+"HomeTeamName": "Ottawa Ice U14A - Reilly",
+"homeTID": 398263
+},
+{
+"HomeTeamName": "Ottawa Ice U14AA - McWaters",
+"homeTID": 398267
+},
+{
+"HomeTeamName": "Ottawa Ice U14B - Killough",
+"homeTID": 409169
+},
+{
+"HomeTeamName": "Ottawa Ice U14B - Lugtigheid",
+"homeTID": 409170
+},
+{
+"HomeTeamName": "Ottawa Ice U14C - Charette",
+"homeTID": 409180
+},
+{
+"HomeTeamName": "Ottawa Ice U14C - Telewiak",
+"homeTID": 409181
+},
+{
+"HomeTeamName": "Ottawa Ice U16A - Gore",
+"homeTID": 398273
+},
+{
+"HomeTeamName": "Ottawa Ice U16B - Alderwick",
+"homeTID": 409189
+},
+{
+"HomeTeamName": "Ottawa Ice U16B - Winer",
+"homeTID": 409190
+},
+{
+"HomeTeamName": "Ottawa Ice U16C - Nelson",
+"homeTID": 409196
+},
+{
+"HomeTeamName": "Ottawa Ice U19A - Falconer",
+"homeTID": 398281
+},
+{
+"HomeTeamName": "Ottawa Ice U19B - Gordon",
+"homeTID": 409212
+},
+{
+"HomeTeamName": "Ottawa Ice U19B - Lannon",
+"homeTID": 409204
+},
+{
+"HomeTeamName": "Upper Ottawa Valley FUN2 - Mulvihill",
+"homeTID": 409087
+},
+{
+"HomeTeamName": "Upper Ottawa Valley FUN2 - Riopelle",
+"homeTID": 409088
+},
+{
+"HomeTeamName": "Upper Ottawa Valley FUN3 - St. Michael",
+"homeTID": 409123
+},
+{
+"HomeTeamName": "Upper Ottawa Valley FUN3 - Van Roon",
+"homeTID": 409107
+},
+{
+"HomeTeamName": "Upper Ottawa Valley U12B - Jacques",
+"homeTID": 409145
+},
+{
+"HomeTeamName": "Upper Ottawa Valley U12C - Deslaurier",
+"homeTID": 409157
+},
+{
+"HomeTeamName": "Upper Ottawa Valley U14C - Murphy",
+"homeTID": 409182
+},
+{
+"HomeTeamName": "Upper Ottawa Valley U16C - Armstrong",
+"homeTID": 409197
+},
+{
+"HomeTeamName": "Upper Ottawa Valley U19B - Lees",
+"homeTID": 409205
+},
+{
+"HomeTeamName": "West Ottawa Wild FUN2 - Buck",
+"homeTID": 409089
+},
+{
+"HomeTeamName": "West Ottawa Wild FUN2 - Cameron",
+"homeTID": 409091
+},
+{
+"HomeTeamName": "West Ottawa Wild FUN2 - Thomas",
+"homeTID": 409090
+},
+{
+"HomeTeamName": "West Ottawa Wild FUN3 - Lagrois",
+"homeTID": 409125
+},
+{
+"HomeTeamName": "West Ottawa Wild FUN3 - Myers",
+"homeTID": 409108
+},
+{
+"HomeTeamName": "West Ottawa Wild FUN3 - Sherban",
+"homeTID": 409109
+},
+{
+"HomeTeamName": "West Ottawa Wild FUN3 - Theriault",
+"homeTID": 409124
+},
+{
+"HomeTeamName": "West Ottawa Wild U12A - Mackey",
+"homeTID": 409133
+},
+{
+"HomeTeamName": "West Ottawa Wild U12A - Pattyson",
+"homeTID": 409134
+},
+{
+"HomeTeamName": "West Ottawa Wild U12B - Gorham Cole",
+"homeTID": 409146
+},
+{
+"HomeTeamName": "West Ottawa Wild U12C - Harrison",
+"homeTID": 409158
+},
+{
+"HomeTeamName": "West Ottawa Wild U14A - Randell",
+"homeTID": 398264
+},
+{
+"HomeTeamName": "West Ottawa Wild U14AA - Gorham",
+"homeTID": 401648
+},
+{
+"HomeTeamName": "West Ottawa Wild U14B - Hamilton",
+"homeTID": 409171
+},
+{
+"HomeTeamName": "West Ottawa Wild U14B - Miller",
+"homeTID": 409172
+},
+{
+"HomeTeamName": "West Ottawa Wild U14C - Jack",
+"homeTID": 409183
+},
+{
+"HomeTeamName": "West Ottawa Wild U16A - Sirenko",
+"homeTID": 398274
+},
+{
+"HomeTeamName": "West Ottawa Wild U16B - Irvine",
+"homeTID": 409191
+},
+{
+"HomeTeamName": "West Ottawa Wild U16B - Keith",
+"homeTID": 409192
+},
+{
+"HomeTeamName": "West Ottawa Wild U16C - Stevens",
+"homeTID": 409198
+},
+{
+"HomeTeamName": "West Ottawa Wild U19A - Frechette",
+"homeTID": 398282
+},
+{
+"HomeTeamName": "West Ottawa Wild U19B - Gill",
+"homeTID": 409213
+},
+{
+"HomeTeamName": "West Ottawa Wild U19B - Lachapelle",
+"homeTID": 409206
+}
+]
+}
+}
+}

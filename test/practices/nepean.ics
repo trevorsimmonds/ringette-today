@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+X-WR-CALNAME:Nepean Ringette Association – Master Schedule
+X-WR-TIMEZONE:America/Toronto
+BEGIN:VEVENT
+DESCRIPTION:Full ice
+DTEND;TZID=America/Toronto:20261207T210000
+DTSTART;TZID=America/Toronto:20261207T200000
+LOCATION:Minto Recreation Complex - Barrhaven - North\, 3500 Cambrian Road
+ \, Ottawa\, ON\, K2J 0V1
+SUMMARY:Nepean Ravens U14AA Practice
+UID:practice-1848517
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Full ice
+DTEND;TZID=America/Toronto:20261207T220000
+DTSTART;TZID=America/Toronto:20261207T210000
+LOCATION:Minto Recreation Complex - Barrhaven - North\, 3500 Cambrian Road
+ \, Ottawa\, ON\, K2J 0V1
+SUMMARY:Nepean Ravens U16AA Practice
+UID:practice-1848518
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:shared ice with Nepean Ravens U19B - Dawley
+DTEND;TZID=America/Toronto:20261208T181500
+DTSTART;TZID=America/Toronto:20261208T171500
+LOCATION:Nepean Sportsplex - Arena 2\, 1701 Woodroffe Ave.\, Nepean\, ON\,
+  K2G1W2
+SUMMARY:Nepean Ravens U19B - Bonden Practice
+UID:practice-1848523
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:shared ice with Nepean Ravens U19B - Bonden
+DTEND;TZID=America/Toronto:20261208T181500
+DTSTART;TZID=America/Toronto:20261208T171500
+LOCATION:Nepean Sportsplex - Arena 2\, 1701 Woodroffe Ave.\, Nepean\, ON\,
+  K2G1W2
+SUMMARY:Nepean Ravens U19B - Dawley Practice
+UID:practice-1848524
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Full ice
+DTEND;TZID=America/Toronto:20261208T191500
+DTSTART;TZID=America/Toronto:20261208T181500
+LOCATION:Nepean Sportsplex - Arena 2\, 1701 Woodroffe Ave.\, Nepean\, ON\,
+  K2G1W2
+SUMMARY:NextGen U12 Practice
+UID:practice-1750564
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Full Ice
+DTEND;TZID=America/Toronto:20261208T211500
+DTSTART;TZID=America/Toronto:20261208T201500
+LOCATION:Walter Baker Sports Centre - Pad B\, 100 Malvern Dr.\, Nepean\, O
+ N\, K2S2G5
+SUMMARY:Nepean Ravens U16A Practice
+UID:practice-1848522
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Glace Dorion
+DTEND;TZID=America/Toronto:20261211T110000
+DTSTART;TZID=America/Toronto:20261211T100000
+LOCATION:Aréna de Vaudreuil-Dorion9 rue Jeannotte\, Vaudreuil-Dorion\, QC
+ J7V 6B1
+SUMMARY:Nepean Ravens U12B - Martin vs Rockets Rousillon
+UID:nonleaguegame-560911
+END:VEVENT
+END:VCALENDAR

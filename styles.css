@@ -16,6 +16,9 @@
   --btn-ink: #ffffff;
   --radius: 14px;
   --shadow: 0 1px 2px rgba(0, 0, 0, .06), 0 4px 14px rgba(0, 0, 0, .06);
+  --practice: #0f6e56;
+  --practice-bg: #e1f5ee;
+  --practice-ink: #085041;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
@@ -35,6 +38,9 @@
     --btn-bg: #ffffff;
     --btn-ink: #000000;
     --shadow: none;
+    --practice: #5dcaa5;
+    --practice-bg: #08392f;
+    --practice-ink: #9fe1cb;
     color-scheme: dark;
   }
 }
@@ -293,3 +299,15 @@ dialog::backdrop { background: rgba(5, 10, 20, .55); }
 .live-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); animation: live-pulse 1.6s ease-in-out infinite; }
 @keyframes live-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .3; } }
 @media (prefers-reduced-motion: reduce) { .live-dot { animation: none; } }
+
+/* ---------- practices (Settings → Show practices for favourite teams) ---------- */
+.card.practice { border: 1.5px dashed var(--practice); background: color-mix(in srgb, var(--surface) 95%, var(--practice)); box-shadow: none; }
+.practice-tag { font-size: .75rem; font-weight: 700; white-space: nowrap; color: var(--practice-ink); background: var(--practice-bg); padding: 2px 9px; border-radius: 999px; }
+.card.practice .arena { color: var(--practice); }
+.practice-team { margin: 10px 0 2px; display: grid; gap: 4px; }
+.ice-share { margin-top: 6px; font-size: .85rem; font-weight: 600; color: var(--practice); }
+.practice-note { margin-top: 4px; font-size: .82rem; color: var(--muted); }
+.card.practice .ice { border-top-style: dashed; border-top-color: color-mix(in srgb, var(--practice) 45%, var(--line)); }
+.chip.practice { color: var(--practice-ink); background: var(--practice-bg); border-color: transparent; margin-left: 0; }
+.setting-switch { display: flex; align-items: center; gap: 10px; margin-top: 14px; font-weight: 600; cursor: pointer; }
+.settings .setting-switch input { width: 20px; height: 20px; padding: 0; accent-color: var(--practice); flex: none; }

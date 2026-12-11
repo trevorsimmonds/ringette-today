@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+X-WR-CALNAME:City of Ottawa Ringette Association – Master Schedule
+X-WR-TIMEZONE:America/Toronto
+BEGIN:VEVENT
+DESCRIPTION:Power Skating
+DTEND;TZID=America/Toronto:20261207T190000
+DTSTART;TZID=America/Toronto:20261207T180000
+LOCATION:Jim Durrell Complex - Peplinski\, 1264 Walkley Rd.\, Ottawa\, ON\
+ , K1V6P7
+SUMMARY:U12B/C Practice
+UID:practice-1784500
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Full Ice
+DTEND;TZID=America/Toronto:20261207T210000
+DTSTART;TZID=America/Toronto:20261207T200000
+LOCATION:Brian Kilrea Arena\, 2185 Arch St.\, Ottawa\, ON\, K1G2H5
+SUMMARY:Ottawa Ice - U19A Practice
+UID:practice-1876695
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Practice Shared: Ottawa Ice - U19B - Lannon\, Ottawa Ice - U16
+ C - Nelson
+DTEND;TZID=America/Toronto:20261207T210000
+DTSTART;TZID=America/Toronto:20261207T200000
+LOCATION:Jim Durrell Complex - Peplinski\, 1264 Walkley Rd.\, Ottawa\, ON\
+ , K1V6P7
+SUMMARY:Ottawa Ice - U19B - Lannon Practice
+UID:practice-1876696
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Practice Shared: Ottawa Ice - U19B - Lannon\, Ottawa Ice - U16
+ C - Nelson
+DTEND;TZID=America/Toronto:20261207T210000
+DTSTART;TZID=America/Toronto:20261207T200000
+LOCATION:Jim Durrell Complex - Peplinski\, 1264 Walkley Rd.\, Ottawa\, ON\
+ , K1V6P7
+SUMMARY:Ottawa Ice - U16C Practice
+UID:practice-1876697
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Power Skating Shared: PS-U14A\, PS-U14AA
+DTEND;TZID=America/Toronto:20261208T190000
+DTSTART;TZID=America/Toronto:20261208T180000
+LOCATION:St. Laurent Arena\, 525 Cote St.\, Ottawa\, ON\, K1K3G9
+SUMMARY:U14A Practice
+UID:practice-1784593
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Power Skating Shared: PS-U14A\, PS-U14AA
+DTEND;TZID=America/Toronto:20261208T190000
+DTSTART;TZID=America/Toronto:20261208T180000
+LOCATION:St. Laurent Arena\, 525 Cote St.\, Ottawa\, ON\, K1K3G9
+SUMMARY:U14AA Practice
+UID:practice-1784594
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Isatis Agiska Arena
+DTEND;TZID=America/Toronto:20261211T131500
+DTSTART;TZID=America/Toronto:20261211T111500
+LOCATION:TBD\, AB
+SUMMARY:Ottawa Ice - U16B - Alderwick @ Des Moulins
+UID:nonleaguegame-567294
+END:VEVENT
+END:VCALENDAR

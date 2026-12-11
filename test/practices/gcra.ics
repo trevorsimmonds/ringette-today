@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+X-WR-CALNAME:Gloucester Cumberland Ringette Association – Master Schedule
+X-WR-TIMEZONE:America/Toronto
+BEGIN:VEVENT
+DESCRIPTION:Shared FUN3 Alexander
+DTEND;TZID=America/Toronto:20261207T190000
+DTSTART;TZID=America/Toronto:20261207T180000
+LOCATION:Ray Friel Centre - Pad 1 (Ron Racette Arena)\, 1585 Tenth Line Ro
+ ad\, Ottawa\, ON\, K1E 3E8
+SUMMARY:Gloucester Cumberland Devils - FUN3 Stage 1- Dryden Practice
+UID:practice-1797021
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Shared FUN3 Dryden
+DTEND;TZID=America/Toronto:20261207T190000
+DTSTART;TZID=America/Toronto:20261207T180000
+LOCATION:Ray Friel Centre - Pad 1 (Ron Racette Arena)\, 1585 Tenth Line Ro
+ ad\, Ottawa\, ON\, K1E 3E8
+SUMMARY:Gloucester Cumberland Devils - FUN3 Stage 1- Alexander Practice
+UID:practice-1797034
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Dryland training
+DTEND;TZID=America/Toronto:20261207T193000
+DTSTART;TZID=America/Toronto:20261207T183000
+LOCATION:École Élémentaire Sainte-Marie 2599  Innes Rd.
+SUMMARY:Gloucester Cumberland Devils - U14A - Marsh Practice
+UID:practice-1904898
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Shared U14A
+DTEND;TZID=America/Toronto:20261208T180000
+DTSTART;TZID=America/Toronto:20261208T170000
+LOCATION:Lois Kemp Arena\, 200 Glen Park Dr.\, Gloucester\, ON\, K1B5A3
+SUMMARY:Gloucester Cumberland Devils - U12A - Dallaire Practice
+UID:practice-1795843
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:FULL ICE
+DTEND;TZID=America/Toronto:20261208T190000
+DTSTART;TZID=America/Toronto:20261208T180000
+LOCATION:Lois Kemp Arena\, 200 Glen Park Dr.\, Gloucester\, ON\, K1B5A3
+SUMMARY:Gloucester Cumberland Devils - U14AA - McDonald Practice
+UID:practice-1790944
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:
+DTEND;TZID=America/Toronto:20261209T190000
+DTSTART;TZID=America/Toronto:20261209T180000
+LOCATION:Lois Kemp Arena\, 200 Glen Park Dr.\, Gloucester\, ON\, K1B5A3
+SUMMARY:Gloucester Cumberland Devils - U14B- D&#39\;Aoust Practice
+UID:practice-1790950
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Full Ice
+DTEND;TZID=America/Toronto:20261208T200000
+DTSTART;TZID=America/Toronto:20261208T190000
+LOCATION:Lois Kemp Arena\, 200 Glen Park Dr.\, Gloucester\, ON\, K1B5A3
+SUMMARY:Gloucester Cumberland Devils - U16AA - Dearing Practice
+UID:practice-1790972
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:
+DTEND;TZID=America/Toronto:20261219T140000
+DTSTART;TZID=America/Toronto:20261219T130000
+LOCATION:Bob MacQuarrie Recreation Complex - Roger Senecal Arena\, 1490 Yo
+ uville Dr.\, Orleans\, ON\, K1C2X8
+SUMMARY:SANTA SKATE
+UID:associationevent-eventsv2-12288
+END:VEVENT
+END:VCALENDAR

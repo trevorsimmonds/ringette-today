@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+X-WR-CALNAME:Upper Ottawa Valley Ringette Association – Master Schedule
+X-WR-TIMEZONE:America/Toronto
+BEGIN:VEVENT
+DESCRIPTION:
+DTEND;TZID=America/Toronto:20261207T203000
+DTSTART;TZID=America/Toronto:20261207T193000
+LOCATION:Ma-Te-Way Activity Center\, 1 Ma-Te-Way Park Dr.\, Renfrew\, ON\,
+  K7V1P8
+SUMMARY:Upper Ottawa Valley - U16C - Armstrong  Practice
+UID:practice-1774187
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:full ice
+DTEND;TZID=America/Toronto:20261209T190000
+DTSTART;TZID=America/Toronto:20261209T180000
+LOCATION:Ma-Te-Way Activity Center\, 1 Ma-Te-Way Park Dr.\, Renfrew\, ON\,
+  K7V1P8
+SUMMARY:Upper Ottawa Valley - U12B - JACQUES Practice
+UID:practice-1774399
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:
+DTEND;TZID=America/Toronto:20261207T183000
+DTSTART;TZID=America/Toronto:20261207T173000
+LOCATION:Ma-Te-Way Activity Center\, 1 Ma-Te-Way Park Dr.\, Renfrew\, ON\,
+  K7V1P8
+SUMMARY:Upper Ottawa Valley  - FUN 3 (Stage 2) - ST. MICHAEL Practice
+UID:practice-1774321
+END:VEVENT
+END:VCALENDAR

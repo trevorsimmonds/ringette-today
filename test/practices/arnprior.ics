@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+X-WR-CALNAME:Arnprior-McNab Ringette Association – Master Schedule
+X-WR-TIMEZONE:America/Toronto
+BEGIN:VEVENT
+DESCRIPTION:
+DTEND;TZID=America/Toronto:20261207T193000
+DTSTART;TZID=America/Toronto:20261207T183000
+LOCATION:Nick Smith Centre - Pad B\, 77 James St.\, Arnprior\, ON
+SUMMARY:Arnprior Devils - FUN3 - Zoobkoff / Arnprior Devils - FUN3 - Lotan
+  Practice
+UID:practice-1862389
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:
+DTEND;TZID=America/Toronto:20261207T213000
+DTSTART;TZID=America/Toronto:20261207T203000
+LOCATION:Nick Smith Centre - Pad B\, 77 James St.\, Arnprior\, ON
+SUMMARY:Arnprior Devils - U16A / Arnprior Devils - U19B Practice
+UID:practice-1862391
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Extra 30 min\, first 60 shared with U14B Graham
+DTEND;TZID=America/Toronto:20261209T200000
+DTSTART;TZID=America/Toronto:20261209T190000
+LOCATION:Nick Smith Centre - Pad B\, 77 James St.\, Arnprior\, ON
+SUMMARY:Arnprior Devils - U14B - Graham / Arnprior Devils - U12B Practice
+UID:practice-1862396
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Game #260592
+DTEND;TZID=America/Toronto:20261212T133000
+DTSTART;TZID=America/Toronto:20261212T123000
+LOCATION:Ma-Te-Way Activity Center\, 1 Ma-Te-Way Park Dr.\, Renfrew\, ON\,
+  K7V1P8
+SUMMARY:FUN3 Stage 2: Upper Ottawa Valley FUN3 - St. Michael vs Arnprior D
+ evils FUN3 - Lotan
+UID:tieinleaguegame-2072920
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+X-WR-CALNAME:Metcalfe and District Ringette Association – Master Schedule
+X-WR-TIMEZONE:America/Toronto
+BEGIN:VEVENT
+DESCRIPTION:Half ice (Shared with other U19B team)
+DTEND;TZID=America/Toronto:20261209T205000
+DTSTART;TZID=America/Toronto:20261209T200000
+LOCATION:Stuart Holmes Arena\, 5660 Osgoode Main St\, Osgoode\, ON\, K0A 2
+ W0
+SUMMARY:Metcalfe Hornets U19B (George) / Metcalfe Hornets U19B (Holmes) Pr
+ actice
+UID:practice-1749564
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Half ice (U12B / U14C)
+DTEND;TZID=America/Toronto:20261213T160500
+DTSTART;TZID=America/Toronto:20261213T151500
+LOCATION:Fred Barrett Arena - West\, 3280 Leitrim Rd.\, Ottawa\, ON\, K1G3
+ N2
+SUMMARY:Metcalfe Hornets U12B (Cyrenne) / Metcalfe Hornets U14C (Langdon)
+ Practice
+UID:practice-1884860
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Shared with Fun3 - Stage 2 (Kirkpatrick)
+DTEND;TZID=America/Toronto:20261207T185000
+DTSTART;TZID=America/Toronto:20261207T180000
+LOCATION:Bernard Grandmaitre Arena\, 309 McArthur Ave.\, Vanier\, ON\, K1L
+ 6P1
+SUMMARY:Metcalfe Hornets FUN3 - Stage 1 (Thompson) Practice
+UID:practice-1884846
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Shared with U14B
+DTEND;TZID=America/Toronto:20261207T195000
+DTSTART;TZID=America/Toronto:20261207T190000
+LOCATION:Bernard Grandmaitre Arena\, 309 McArthur Ave.\, Vanier\, ON\, K1L
+ 6P1
+SUMMARY:Metcalfe Hornets U14A (Jones) Practice
+UID:practice-1884848
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Shared with U14A
+DTEND;TZID=America/Toronto:20261207T195000
+DTSTART;TZID=America/Toronto:20261207T190000
+LOCATION:Bernard Grandmaitre Arena\, 309 McArthur Ave.\, Vanier\, ON\, K1L
+ 6P1
+SUMMARY:Metcalfe Hornets U14B (Beuman) Practice
+UID:practice-1884849
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:
+DTEND;TZID=America/Toronto:20261208T180000
+DTSTART;TZID=America/Toronto:20261208T170000
+LOCATION:Fred Barrett - East Arena
+SUMMARY:U12 Skills/Power Skating with Allie Figley
+UID:associationevent-102119
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:1/3 ice (shared with three FUN2 teams)
+DTEND;TZID=America/Toronto:20261128T165000
+DTSTART;TZID=America/Toronto:20261128T160000
+LOCATION:Stuart Holmes Arena\, 5660 Osgoode Main St\, Osgoode\, ON\, K0A 2
+ W0
+STATUS:CANCELLED
+SUMMARY:[CANCELLED] Metcalfe Hornets FUN2 (Hamilton) / Metcalfe Hornets FU
+ N2 (Mechura) Practice
+UID:practice-1749538
+END:VEVENT
+END:VCALENDAR

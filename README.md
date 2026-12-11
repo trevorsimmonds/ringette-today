@@ -110,6 +110,18 @@ Safety nets:
 
 Testing on your Mac (your own Terminal can reach Planitournoi): `node test/pt-check.mjs`, then `node scripts/fetch-planitournoi.mjs` to download the real schedules into `planitournoi.json`, then `python3 -m http.server 8001` and open http://localhost:8001. Add `--out /tmp/pt.json` to download somewhere else instead.
 
+## Practices (optional, off by default)
+
+Settings → **Show practices for favourite teams** adds the practices of your starred teams, with the same rink, map link and before/after as games; practices also show up in before/after on game cards. Practices come from each club's own RAMP site, not from NCRRL:
+
+- `.github/workflows/practices.yml` asks for a run every hour (at :47) and runs `scripts/fetch-practices.mjs`.
+- The script downloads one calendar file per club (West Ottawa, Nepean, Ottawa Ice, GCRA, Metcalfe, Arnprior, Kingston, Upper Ottawa Valley, Gatineau; list in `CLUBS`), keeps **only practices** (club and team events can hold private details) and only notes about the ice ("Full ice", "Shared with…"), matches each club's team names to NCRRL teams by division and coach (U16AA to the club's LERQ team), and writes `practices.json`. Practices of groups that aren't NCRRL teams (FUN1, goalie groups) are kept without a team, for before/after.
+- Each club's season ID is read from its home page links; the one in `CLUBS` is the fallback. If a club's calendar can't be read, its last practices are kept and the run is marked failed.
+- The app downloads `practices.json` only while the setting is on. The Thursday check reads it either way and lists clubs it couldn't read and teams with no practices in the next two weeks.
+- Clarence Rockland lists practices only as a table on each team page: not read yet.
+
+Each run first does `node test/practices-check.mjs` (trimmed real club calendars in `test/practices/`). `test/practices-app.py` checks the cards in the app.
+
 ## Files
 
 | File | Purpose |
@@ -124,6 +136,8 @@ Testing on your Mac (your own Terminal can reach Planitournoi): `node test/pt-ch
 | `scripts/fetch-lerq.mjs`, `.github/workflows/lerq.yml` | The job that copies the LERQ schedule |
 | `planitournoi.json` | Quebec tournament schedules, written by the GitHub job (don't edit by hand) |
 | `scripts/fetch-planitournoi.mjs`, `.github/workflows/planitournoi.yml` | The job that copies Quebec tournaments from Planitournoi |
+| `practices.json` | Club practices, written by the GitHub job (don't edit by hand) |
+| `scripts/fetch-practices.mjs`, `.github/workflows/practices.yml` | The job that copies club practices |
 | `test/` | Sample data and scripts for checking the app locally (not needed to run it) |
 
 If you change `app.js` or `styles.css` later, bump `CACHE` in `sw.js` (e.g. `ringette-today-v2`) so installed copies pick up the update.

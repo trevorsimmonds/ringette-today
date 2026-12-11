@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+X-WR-CALNAME:Kingston Ringette – Master Schedule
+X-WR-TIMEZONE:America/Toronto
+BEGIN:VEVENT
+DESCRIPTION:
+DTEND;TZID=America/Toronto:20261208T180000
+DTSTART;TZID=America/Toronto:20261208T170000
+LOCATION:CUPE 109 - INVISTA Centre\, 1350 Gardiners Rd. (& Fortune Cr.)\,
+ Kingston\, ON\, K7P2Y2
+SUMMARY:Kingston Panthers - U12C - Doucet Practice
+UID:practice-1762203
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:
+DTEND;TZID=America/Toronto:20261209T190000
+DTSTART;TZID=America/Toronto:20261209T180000
+LOCATION:Cataraqui Community Centre & Kinsmen Arena\, 1030 Sunnyside Rd.\,
+  Kingston\, ON\, K7P2Y2
+SUMMARY:Kingston Panthers - U14C - LeClair Practice
+UID:practice-1762230
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Come out for a fun scrimmage\, Saturday\, December 5th at 1:00
+DTEND;TZID=America/Toronto:20261209T223000
+DTSTART;TZID=America/Toronto:20261209T213000
+LOCATION:Cataraqui Community Centre & Kinsmen Arena\, 1030 Sunnyside Rd.\,
+  Kingston\, ON\, K7P2Y2
+SUMMARY:Kingston Panthers - OPEN - Bracken Practice
+UID:practice-1803758
+END:VEVENT
+END:VCALENDAR

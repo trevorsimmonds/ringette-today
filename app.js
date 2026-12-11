@@ -91,6 +91,8 @@
     upFilter: 'rt.upFilter',     // 'all' | 'fav' — Upcoming filter, remembered
     ramp: 'rt.ramp',             // {fetchedAt, data} — ramp.json (NCRRL, GAARA, RAMP tournaments)
     pt: 'rt.pt',                 // {fetchedAt, data} — planitournoi.json
+    practices: 'rt.practices',   // {fetchedAt, data} — practices.json (only while the setting is on)
+    showPractices: 'rt.showPractices', // true | false — Settings: show practices for favourite teams
   };
   const params = new URLSearchParams(location.search);
   const FIXTURE = params.has('fixture');
@@ -117,6 +119,9 @@
     upFilter: readJSON(LS.upFilter, 'all') === 'fav' ? 'fav' : 'all',
     teamFilter: '',
     teamOnlyMine: false,
+    showPractices: readJSON(LS.showPractices, false) === true, // off by default
+    practices: [],      // normalized practices (practices.json), only while showPractices
+    practicesUpdatedAt: null,
   };
   for (const id of state.favs) state.tracked.add(id); // a favourite is always followed
 
@@ -264,6 +269,25 @@
         };
       })
       .filter((g) => g.start);
+  }
+
+  // Club practices from practices.json (see scripts/fetch-practices.mjs): each
+  // has its rink, times, the team(s) on the ice (NCRRL team IDs when known)
+  // and the club's note about the ice ("Full ice", "Shared with U12A - Mackey").
+  function normalizePractices(data) {
+    return (data && data.practices || []).map((p) => {
+      const start = parseLocal(p.start);
+      let end = parseLocal(p.end);
+      if (start && (!end || end <= start)) end = new Date(start.getTime() + 3600000);
+      return {
+        key: `PR-${p.id}`, practice: true, id: p.id,
+        start, end, endEstimated: !p.end,
+        arena: String(p.arena || 'TBD').trim(), rinkId: rinkKey(p.arena),
+        teams: (p.teams || []).map((t) => ({ id: t.id ? String(t.id) : null, name: t.name })),
+        note: p.note || '', offIce: !!p.offIce,
+        division: 'Practice', cancelled: false, completed: false, tournament: null, league: null,
+      };
+    }).filter((p) => p.start);
   }
 
   // LERQ games from quebec.json (see scripts/fetch-lerq.mjs). No end times are
@@ -511,8 +535,13 @@
     resolvePtTeams();
     computeBrackets(all);
     if (applyLive()) { resolvePtTeams(); computeBrackets(all); }
+    // Practices share the ice with games: they're in before/after, "Also here"
+    // and the rink card (only while the setting is on).
+    const onIce = state.showPractices && state.practices.length
+      ? [...all, ...state.practices].sort((a, b) => a.start - b.start || a.arena.localeCompare(b.arena))
+      : all;
     state.byIce = new Map();
-    for (const g of all) {
+    for (const g of onIce) {
       if (g.cancelled) continue;
       const k = `${g.rinkId}|${dayKey(g.start)}`;
       if (!state.byIce.has(k)) state.byIce.set(k, []);
@@ -523,7 +552,7 @@
     for (const list of state.byIce.values()) {
       list.forEach((g, i) => {
         if (g.end) return;
-        const next = list[i + 1];
+        const next = list.slice(i + 1).find((x) => !x.practice);  // practices (a setting) don't change game times
         const gap = next ? next.start - g.start : Infinity;
         g.end = new Date(g.start.getTime() + (gap > 0 && gap <= 2 * 3600000 ? gap : 3600000));
       });
@@ -536,12 +565,12 @@
     state.overlapEnds = new Map();  // tournament → games ending after the next one on that ice starts
     for (const list of state.byIce.values()) {
       list.forEach((g, i) => {
-        const next = list.slice(i + 1).find((x) => x.start > g.start);
+        const next = list.slice(i + 1).find((x) => x.start > g.start && !x.practice);
         if (g.tournament && next && next.start < g.end) state.overlapEnds.set(g.tournament.aid, (state.overlapEnds.get(g.tournament.aid) || 0) + 1);
       });
     }
     state.byBuilding = new Map();
-    for (const g of all) {
+    for (const g of onIce) {
       if (g.cancelled) continue;
       const b = buildingOf(g.arena);
       if (!b.key.startsWith('bldg:')) continue;
@@ -613,8 +642,10 @@
   function iceNeighbours(g) {
     const list = state.byIce.get(`${g.rinkId}|${dayKey(g.start)}`) || [];
     const i = list.indexOf(g);
-    let before = i > 0 ? list[i - 1] : null;
-    let after = i >= 0 && i < list.length - 1 ? list[i + 1] : null;
+    // Something starting at the same time on the same ice is sharing it (two
+    // practices on half ice each), not before or after.
+    let before = i > 0 ? list.slice(0, i).reverse().find((x) => x.start < g.start) || null : null;
+    let after = i >= 0 ? list.slice(i + 1).find((x) => x.start > g.start) || null : null;
     const b = buildingOf(g.arena);
     if (b.key.startsWith('bldg:') && (!before || !after || padUnknown(g))) {
       const bl = (state.byBuilding.get(`${b.key}|${dayKey(g.start)}`) || [])
@@ -734,8 +765,10 @@
     }
   }
   const bracketTeams = (g) => (g.bracket ? g.bracket.slots.flatMap((x) => x.options) : []);
-  const isTracked = (g) => state.tracked.has(g.home.id) || state.tracked.has(g.away.id) || bracketTeams(g).some((t) => state.tracked.has(t.id));
-  const isFav = (g) => state.favs.has(g.home.id) || state.favs.has(g.away.id) || bracketTeams(g).some((t) => state.favs.has(t.id));
+  const isTracked = (g) => g.practice ? g.teams.some((t) => state.tracked.has(t.id))
+    : state.tracked.has(g.home.id) || state.tracked.has(g.away.id) || bracketTeams(g).some((t) => state.tracked.has(t.id));
+  const isFav = (g) => g.practice ? g.teams.some((t) => state.favs.has(t.id))
+    : state.favs.has(g.home.id) || state.favs.has(g.away.id) || bracketTeams(g).some((t) => state.favs.has(t.id));
 
   // ---------- live scores (Cloudflare helper, worker/) ----------
   // The GitHub job only runs every so often, and GitHub often runs it late. So
@@ -979,6 +1012,22 @@
     } catch { /* offline and not cached by the service worker yet */ }
   }
 
+  // practices.json is downloaded only while the setting is on.
+  function applyPractices(data) {
+    state.practices = normalizePractices(data);
+    state.practicesUpdatedAt = data && data.updatedAt ? new Date(data.updatedAt) : null;
+  }
+  async function loadPractices(force = false) {
+    if (!state.showPractices) return;
+    const cached = readJSON(LS.practices, null);
+    if (!force && cached && Date.now() - cached.fetchedAt < 30 * 60000) return;
+    try {
+      const data = await getJSON(FIXTURE ? 'fixture-practices.json' : 'practices.json');
+      writeJSON(LS.practices, { fetchedAt: Date.now(), data });
+      applyPractices(data);
+    } catch { /* offline, or no practices.json yet: keep what we have */ }
+  }
+
   let firstLoad = true;
   async function load({ force = false } = {}) {
     if (firstLoad) {
@@ -996,6 +1045,8 @@
       if (ramp && ramp.data) { applyRamp(ramp.data); state.fetchedAt = new Date(ramp.fetchedAt); }
       const pt = readJSON(LS.pt, null);
       if (pt && pt.data) applyPt(pt.data);
+      const pr = state.showPractices ? readJSON(LS.practices, null) : null;
+      if (pr && pr.data) applyPractices(pr.data);
       rebuild();
       render();
     }
@@ -1043,6 +1094,8 @@
           if (!/HTTP 404/.test(err.message)) problems.push(err);
         }
       }
+
+      await loadPractices(force);
 
       rebuild();
       if (problems.length) {
@@ -1108,16 +1161,26 @@
     </div>`;
   }
 
+  // Who's on the ice, for before/after, "Also here" and the rink card: a game's
+  // teams, or a practice's team(s) with a Practice label.
+  function whoOnIce(x) {
+    if (x.practice) {
+      return `<span class="chip practice">Practice</span> <span class="ice-teams">${x.teams.map((t) => esc(t.name)).join(' + ')}</span>`;
+    }
+    return `<span class="ice-teams">${esc(x.away.name)} @ ${esc(x.home.name)}</span>
+        <span class="muted small"> · ${esc(x.division)}${x.tournament ? ` · ${esc(x.tournament.short)}` : ''}</span>`;
+  }
+
   function iceRow(label, other, g, which) {
     if (!other) {
       return `<div class="ice-row"><span class="ice-label">${label}</span>
-        <span class="ice-none">No game listed ${which === 'before' ? 'before' : 'after'} ${padUnknown(g) ? 'in this building' : 'on this ice'}</span></div>`;
+        <span class="ice-none">No ${state.showPractices ? 'game or practice' : 'game'} listed ${which === 'before' ? 'before' : 'after'} ${padUnknown(g) ? 'in this building' : 'on this ice'}</span></div>`;
     }
     const sameBuilding = other.rinkId !== g.rinkId;
     const otherPad = buildingOf(other.arena).pad;
     const where = sameBuilding
       ? `<br><span class="ice-where">${padUnknown(g)
-          ? `Same building${otherPad ? `, ${esc(otherPad)}` : ''} · this game’s pad isn’t listed`
+          ? `Same building${otherPad ? `, ${esc(otherPad)}` : ''} · this ${g.practice ? 'practice' : 'game'}’s pad isn’t listed`
           : 'Same building · its pad isn’t listed'}</span>`
       : '';
     const gap = which === 'before' ? g.start - other.end : other.start - g.end;
@@ -1129,8 +1192,7 @@
       <span>
         <span class="ice-when">${fmtRange(other)}</span>
         <span class="ice-gap"> · ${fmtGap(gap)}</span>${tag}<br>
-        <span class="ice-teams">${esc(other.away.name)} @ ${esc(other.home.name)}</span>
-        <span class="muted small"> · ${esc(other.division)}${other.tournament ? ` · ${esc(other.tournament.short)}` : ''}</span>${where}
+        ${whoOnIce(other)}${where}
       </span>
     </div>`;
   }
@@ -1146,8 +1208,7 @@
       const pad = buildingOf(x.arena).pad || 'Other pad';
       return `<div class="also${tracked ? ' tracked' : ''}">
         <span class="ice-when">${esc(pad)}</span><span class="ice-gap"> · ${fmtRange(x)}</span>${tag}<br>
-        <span class="ice-teams">${esc(x.away.name)} @ ${esc(x.home.name)}</span>
-        <span class="muted small"> · ${esc(x.division)}${x.tournament ? ` · ${esc(x.tournament.short)}` : ''}</span>
+        ${whoOnIce(x)}
       </div>`;
     };
     const more = list.length - MAX;
@@ -1303,6 +1364,56 @@
     </article>`;
   }
 
+  // Practices on the same ice at the same time: other teams sharing it.
+  function iceSharers(p) {
+    const mine = (t) => t.id && state.favs.has(t.id);
+    const names = p.teams.filter((t) => !mine(t)).map((t) => t.name);
+    for (const x of state.byIce.get(`${p.rinkId}|${dayKey(p.start)}`) || []) {
+      if (x === p || !x.practice || !(x.start < p.end && x.end > p.start)) continue;
+      for (const t of x.teams) if (!mine(t) && !names.includes(t.name)) names.push(t.name);
+    }
+    return names;
+  }
+
+  function practiceCard(p) {
+    const { before, after } = iceNeighbours(p);
+    const mine = p.teams.filter((t) => t.id && state.favs.has(t.id));
+    const shown = mine.length ? mine : p.teams;
+    const sharers = p.offIce ? [] : iceSharers(p);
+    // The club's note names who it shares with ("Shared with U12A - Mackey",
+    // "shared ice with Nepean Ravens U19B - Dawley", "Shared FUN3 Dryden").
+    const noteWith = /^(?:practice\s+)?shared\b\s*(?:practice|ice)?\s*(?:with\b|:)?\s*(\S.*)$/i.exec(p.note);
+    if (!sharers.length && noteWith && !/^(other|another)\b/i.test(noteWith[1])) {
+      // Not the team itself ("Practice Shared: Ottawa Ice - U19B - Lannon, Ottawa Ice - U16C - Nelson").
+      const own = new Set(mine.map((t) => t.name.toLowerCase().replace(/[^a-z0-9]/g, '')));
+      sharers.push(...noteWith[1].split(/\s*,\s*/).filter((n) => n && !own.has(n.toLowerCase().replace(/[^a-z0-9]/g, ''))));
+    }
+    const full = /\bfull\b|pleine/i.test(p.note);
+    const iceLine = sharers.length
+      ? `<div class="ice-share"><span aria-hidden="true">⇄</span> Shared ice · ${esc(sharers.join(', '))}</div>`
+      : full ? '<div class="ice-share"><span aria-hidden="true">▢</span> Full ice</div>' : '';
+    // The club's own note, unless the line above already says it.
+    const justFull = /^\s*full[- ]ice( practice)?\.?\s*$/i.test(p.note);
+    const note = p.note && !justFull && !noteWith ? `<div class="practice-note">${esc(p.note)}</div>` : '';
+    return `<article class="card practice">
+      <div class="card-top">
+        <span class="time">${fmtRange(p, ' – ', true)}</span>
+        <span class="practice-tag">${p.offIce ? 'Practice · off ice' : 'Practice'}</span>
+      </div>
+      <div class="place">
+        <button class="arena" data-game="${esc(p.key)}">${esc(p.arena)}</button>
+        <a class="maplink" href="${mapsLink(p.arena)}" target="_blank" rel="noopener">Map</a>
+      </div>
+      <div class="practice-team">${shown.map((t) => `<div class="team mine"><span class="name">${state.favs.has(t.id) ? '<span class="fav-star" aria-label="Favourite">★</span>' : ''}${logoImg(logoFor(t.name, null))}${esc(t.name)}</span></div>`).join('')}</div>
+      ${iceLine}${note}
+      ${p.offIce ? '' : `<div class="ice">
+        ${iceRow('Before', before, p, 'before')}
+        ${iceRow('After', after, p, 'after')}
+        ${alsoRow(p)}
+      </div>`}
+    </article>`;
+  }
+
   function groupByDay(games) {
     const out = [];
     let cur = null;
@@ -1332,6 +1443,11 @@
     const done = (g) => g.start.getTime() + RESULTS_AFTER_MIN * 60000 <= t0;
     let games = state.games.filter(isTracked);
     games = mode === 'upcoming' ? games.filter((g) => !done(g)) : games.filter(done).reverse();
+    // Practices of favourite teams (Settings), in Upcoming only, until they end.
+    if (mode === 'upcoming' && state.showPractices) {
+      const pr = state.practices.filter((p) => isFav(p) && p.end.getTime() > t0);
+      if (pr.length) games = [...games, ...pr].sort((a, b) => a.start - b.start || a.arena.localeCompare(b.arena));
+    }
 
     // Upcoming can be filtered to favourites with the ★ Favourites button in the
     // status line (remembered); Results always shows everything.
@@ -1363,7 +1479,7 @@
     main.innerHTML = bar + groupByDay(games).map((d) => {
       const rel = relDay(d.date);
       return `<h2 class="day">${esc(fmtDay(d.date))}${rel ? `<span class="rel">${rel}</span>` : ''}</h2>
-        ${d.games.map((g) => (mode === 'results' ? finalBanners(g) : '') + gameCard(g, { showIce: mode === 'upcoming', result: mode === 'results' })).join('')}`;
+        ${d.games.map((g) => g.practice ? practiceCard(g) : (mode === 'results' ? finalBanners(g) : '') + gameCard(g, { showIce: mode === 'upcoming', result: mode === 'results' })).join('')}`;
     }).join('');
   }
 
@@ -1475,6 +1591,8 @@
         <h3>Settings</h3>
         ${share ? `<div class="row"><button class="btn secondary" id="shareBtn">Share my teams</button>
           <span class="muted small">Sends a link that sets up the same teams and favourites on another phone.</span></div>` : ''}
+        <label class="setting-switch"><input type="checkbox" id="practiceToggle"${state.showPractices ? ' checked' : ''}> <span>Show practices for favourite teams</span></label>
+        <p class="muted small">From each club's own schedule (West Ottawa, Nepean, Ottawa Ice, GCRA, Metcalfe, Arnprior, Kingston, Upper Ottawa Valley and Gatineau; not every team posts them). Practices also show up in before and after on game cards.${state.showPractices && !state.favs.size ? ' Tap ☆ next to a team to make it a favourite and see its practices.' : ''}${state.showPractices && state.practicesUpdatedAt ? ` Last changed ${esc(fmtAgo(state.practicesUpdatedAt))}.` : ''}</p>
         <p class="muted small">NCRRL, GAARA and RAMP tournament schedules copied from RAMP's calendars ${state.rampUpdatedAt ? `— last changed ${esc(fmtAgo(state.rampUpdatedAt))}` : '— not available yet'}. Checked every 15 minutes on weekends and weekday evenings, hourly otherwise.</p>
         <p class="muted small">While a game you follow is on, its score is checked about once a minute with the app's own live-score helper, which reads the game's RAMP page. Those scores show as “Live · as of …” until the official final is posted. For Quebec tournaments the helper picks up results and playoff teams from Planitournoi as soon as they're posted.</p>
         <p class="muted small">LERQ schedule copied from Ringuette Québec ${state.lerqUpdatedAt ? `— last changed ${esc(fmtAgo(state.lerqUpdatedAt))}` : '— not available yet'}. Scores appear once they're entered on Ringuette Québec's site.</p>
@@ -1536,21 +1654,22 @@
     const p = panes[i];
     const many = panes.length > 1;
     $('#rinkTitle').textContent = many ? buildingOf(g.arena).name : p.title;
-    $('#rinkSub').textContent = `${many ? `${p.label} · ` : ''}${fmtDay(g.start)} · ${p.games.length} game${p.games.length === 1 ? '' : 's'} listed`;
+    const nPr = p.games.filter((x) => x.practice).length, nG = p.games.length - nPr;
+    $('#rinkSub').textContent = `${many ? `${p.label} · ` : ''}${fmtDay(g.start)} · ${nG} game${nG === 1 ? '' : 's'}${nPr ? ` · ${nPr} practice${nPr === 1 ? '' : 's'}` : ''} listed`;
     document.querySelectorAll('#rinkPads button').forEach((btn, j) => btn.setAttribute('aria-selected', String(j === i)));
     const pill = document.querySelectorAll('#rinkPads button')[i];
     if (pill) pill.scrollIntoView({ block: 'nearest', inline: 'nearest' });
     if (scroll) { const box = $('#rinkPanes'); box.scrollTo({ left: i * box.clientWidth, behavior: 'instant' }); }
   }
   function openRink(gameId) {
-    const g = state.games.find((x) => x.key === gameId);
+    const g = state.games.find((x) => x.key === gameId) || state.practices.find((x) => x.key === gameId);
     if (!g) return;
     const panes = rinkPanesFor(g);
     rinkView.panes = panes; rinkView.g = g;
     const start = Math.max(0, panes.findIndex((p) => p.games.includes(g)));
     const item = (x) => `<li class="${isTracked(x) ? 'tracked' : ''}${x === g ? ' this' : ''}">
-      <span class="t">${isFav(x) ? '<span class="fav-star">★</span>' : ''}${fmtRange(x)} <span class="d">${esc(x.division)}${x.tournament ? ` · ${esc(x.tournament.short)}` : ''}</span></span>
-      ${esc(x.away.name)} @ ${esc(x.home.name)}</li>`;
+      <span class="t">${isFav(x) ? '<span class="fav-star">★</span>' : ''}${fmtRange(x)} <span class="d">${x.practice ? '<span class="chip practice">Practice</span>' : `${esc(x.division)}${x.tournament ? ` · ${esc(x.tournament.short)}` : ''}`}</span></span>
+      ${x.practice ? x.teams.map((t) => esc(t.name)).join(' + ') : `${esc(x.away.name)} @ ${esc(x.home.name)}`}</li>`;
     $('#rinkPanes').innerHTML = panes.map((p, i) => `<section class="rink-pane" aria-label="${esc(p.label || p.title)}" data-i="${i}">
       <ol class="rink-list">${p.games.map(item).join('')}</ol></section>`).join('');
     const pads = $('#rinkPads');
@@ -1559,6 +1678,9 @@
       const mine = p.games.some(isTracked);
       return `<button type="button" role="tab" data-pane="${i}" class="${mine ? 'has-tracked' : ''}">${esc(p.label)}<span class="n" aria-label="${p.games.length} game${p.games.length === 1 ? '' : 's'}">${p.games.length}</span></button>`;
     }).join('') + '<span class="swipe-hint" aria-hidden="true">Swipe ›</span>';
+    $('#rinkFoot').textContent = state.showPractices
+      ? 'Only league and tournament games, and practices from the clubs listed in Settings, are shown — other groups may also be using this ice.'
+      : 'Only NCRRL, GAARA and LERQ league games and Ringette Ontario and Quebec tournament games are listed — other groups may also be using this ice.';
     $('#rinkDialog').showModal();
     showRinkPane(start, { scroll: true });
   }
@@ -1620,7 +1742,16 @@
     }
   });
 
-  main.addEventListener('change', (e) => {
+  main.addEventListener('change', async (e) => {
+    if (e.target.id === 'practiceToggle') {
+      state.showPractices = e.target.checked;
+      writeJSON(LS.showPractices, state.showPractices);
+      if (state.showPractices) await loadPractices(true);
+      else { state.practices = []; try { localStorage.removeItem(LS.practices); } catch {} }
+      rebuild();
+      rerenderTeamsKeepingScroll();
+      return;
+    }
     const cb = e.target.closest('input[data-team]');
     if (!cb) return;
     const id = cb.dataset.team;
@@ -1789,6 +1920,24 @@
       }
       tournaments.push({ name, start: meta.start, end: meta.end, source: pt ? 'Planitournoi' : 'RAMP', teams: matched.map(({ t }) => t.ptName || t.name), unmatched: unmatched.map(({ t }) => t.ptName || t.name), games: games.length, playoffLabels: [...labels].slice(0, 12), helper });
     }
+    // Practices (practices.json), checked whatever the setting says.
+    let practices = null;
+    try {
+      const pr = await getJSON(FIXTURE ? 'fixture-practices.json' : 'practices.json');
+      const upd = pr.updatedAt ? new Date(pr.updatedAt) : null;
+      if (hours(upd) > 72) add(headsUp, null, 'Practice data is old', `practices.json last changed ${upd ? fmtAgo(upd) : 'never'}: is the "Update practices" job running?`);
+      for (const c of pr.clubs || []) {
+        const club = `Practices · ${c.name}`;
+        if (!c.ok) add(problems, club, 'Practice calendar not read', `${c.name}: ${c.error || 'no answer'}${c.practices ? ` (the app keeps showing the ${c.practices} practices it had)` : ''}.`);
+        else if (!c.practices) add(headsUp, club, 'No practices posted', `${c.name}: its calendar has no practices in the next six weeks.`);
+        else if ((c.teamsWithout || []).length) {
+          const t = c.teamsWithout;
+          add(headsUp, club, 'Teams with no practices in the next 2 weeks', `${c.name}: ${t.slice(0, 6).join(', ')}${t.length > 6 ? ` and ${t.length - 6} more` : ''} (the team doesn't post them, or its name didn't match).`);
+        }
+      }
+      practices = { updatedAt: pr.updatedAt || null, clubs: (pr.clubs || []).map((c) => `${c.name}: ${c.ok ? `${c.practices} practices` : 'not read'}`) };
+    } catch (err) { add(headsUp, null, 'Practices not available', `practices.json couldn't be read (${err.message}).`); }
+
     // One line per tournament and kind of finding: "U14A: …" ×5 becomes one line naming the divisions.
     const merge = (list) => {
       const out = [], by = new Map();
@@ -1804,7 +1953,7 @@
     };
     const P = merge(problems), H = merge(headsUp);
     const summary = `${tournaments.length} tournament(s) with Ottawa-area teams in the next ${days} days: ${P.length} problem(s), ${H.length} heads-up.`;
-    return { summary, checkedAt: new Date().toISOString(), problems: P, headsUp: H, tournaments };
+    return { summary, checkedAt: new Date().toISOString(), problems: P, headsUp: H, tournaments, practices };
   };
 
   render();

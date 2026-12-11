@@ -1,0 +1,128 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+X-WR-CALNAME:West Ottawa Ringette Association – Master Schedule
+X-WR-TIMEZONE:America/Toronto
+BEGIN:VEVENT
+DESCRIPTION:Full Ice Practice
+DTEND;TZID=America/Toronto:20261207T171500
+DTSTART;TZID=America/Toronto:20261207T161500
+LOCATION:Cardel Recreation Complex - Matt Bradley\, 1500 Shea Rd.\, Stitts
+ ville\, ON\, K2S1B8
+SUMMARY:West Ottawa - FUN3 - Myers Practice
+UID:practice-1900762
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Shared Practice with FUN3 - Lagrois
+DTEND;TZID=America/Toronto:20261207T181500
+DTSTART;TZID=America/Toronto:20261207T171500
+LOCATION:Cardel Recreation Complex - Matt Bradley\, 1500 Shea Rd.\, Stitts
+ ville\, ON\, K2S1B8
+SUMMARY:West Ottawa - FUN3 - Sherban Practice
+UID:practice-1900763
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Shared Practice with FUN3 - Sherban
+DTEND;TZID=America/Toronto:20261207T181500
+DTSTART;TZID=America/Toronto:20261207T171500
+LOCATION:Cardel Recreation Complex - Matt Bradley\, 1500 Shea Rd.\, Stitts
+ ville\, ON\, K2S1B8
+SUMMARY:West Ottawa - FUN3 - Lagrois Practice
+UID:practice-1900764
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Full Ice Practice
+DTEND;TZID=America/Toronto:20261207T191500
+DTSTART;TZID=America/Toronto:20261207T181500
+LOCATION:Cardel Recreation Complex - Matt Bradley\, 1500 Shea Rd.\, Stitts
+ ville\, ON\, K2S1B8
+SUMMARY:West Ottawa - U16A - Sirenko Practice
+UID:practice-1900765
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Full Ice Practice
+DTEND;TZID=America/Toronto:20261207T220000
+DTSTART;TZID=America/Toronto:20261207T210000
+LOCATION:Cardel Recreation Complex - Katie Xu\, 1500 Shea Rd.\, Stittsvill
+ e\, ON\, K2S1B8
+SUMMARY:West Ottawa - U19A - Frechette Practice
+UID:practice-1750886
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Shared Practice with U12C - Harrison
+DTEND;TZID=America/Toronto:20261208T181500
+DTSTART;TZID=America/Toronto:20261208T171500
+LOCATION:Tony Graham Recreation Complex - Rink A\, 100 Charlie Rogers Pl.\
+ , Kanata\, ON\, K2V1A7
+SUMMARY:West Ottawa - U12B - Gorham Cole Practice
+UID:practice-1900766
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Shared Practice with U12B - Gorham Cole
+DTEND;TZID=America/Toronto:20261208T181500
+DTSTART;TZID=America/Toronto:20261208T171500
+LOCATION:Tony Graham Recreation Complex - Rink A\, 100 Charlie Rogers Pl.\
+ , Kanata\, ON\, K2V1A7
+SUMMARY:West Ottawa - U12C - Harrison Practice
+UID:practice-1900767
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Shared with U12A - Mackey
+DTEND;TZID=America/Toronto:20261210T201500
+DTSTART;TZID=America/Toronto:20261210T191500
+LOCATION:Cardel Recreation Complex - Matt Bradley\, 1500 Shea Rd.\, Stitts
+ ville\, ON\, K2S1B8
+SUMMARY:West Ottawa - U14AA - Gorham Practice
+UID:practice-1900801
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Shared Practice with U19B - Gill
+DTEND;TZID=America/Toronto:20261210T213000
+DTSTART;TZID=America/Toronto:20261210T203000
+LOCATION:W. E. Johnston Arena\, 3832 Carp Rd.\, Carp\, ON\, K0A1L0
+SUMMARY:West Ottawa - U19B - Lachapelle Practice
+UID:practice-1900802
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Dryland at Between the Bumpers\, 6511 Fernbank Rd\, Stittsville
+DTEND;TZID=America/Toronto:20261209T193000
+DTSTART;TZID=America/Toronto:20261209T183000
+LOCATION:Between the Bumpers
+SUMMARY:West Ottawa - U16AA - Fioravanti Practice
+UID:practice-1900803
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:
+DTEND;TZID=America/Toronto:20261211T170000
+DTSTART;TZID=America/Toronto:20261211T154500
+LOCATION:Arena Vaudreuil Dorion\, 9 Jeannotte Rue\, Vaudreuil-Dorion\, QC\
+ , 9 Jeannotte Rue\, Vaudreuil-Dorion\, QC J7V 6E6
+SUMMARY:West Ottawa - U12B - Gorham Cole vs MER
+UID:nonleaguegame-560517
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Shared Practice with FUN2 - Buck
+DTEND;TZID=America/Toronto:20261122T090000
+DTSTART;TZID=America/Toronto:20261122T080000
+LOCATION:Cardel Recreation Complex - Katie Xu\, 1500 Shea Rd.\, Stittsvill
+ e\, ON\, K2S1B8
+STATUS:CANCELLED
+SUMMARY:[CANCELLED] West Ottawa - FUN2 - Cameron Practice
+UID:practice-1875340
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Shared with U16AA-Fioravanti
+DTEND;TZID=America/Toronto:20261209T203000
+DTSTART;TZID=America/Toronto:20261209T193000
+LOCATION:W. E. Johnston Arena\, 3832 Carp Rd.\, Carp\, ON\, K0A1L0
+SUMMARY:Perfect Skating
+UID:teamevent-270695
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Click For Details
+DTEND;TZID=America/Toronto:20261213T150000
+DTSTART;TZID=America/Toronto:20261213T130000
+LOCATION:123 Example Street
+SUMMARY:Holiday Party
+UID:teamevent-280001
+END:VEVENT
+END:VCALENDAR
