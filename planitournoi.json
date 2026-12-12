@@ -1,6 +1,6 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-11T21:20:13.555Z",
+ "updatedAt": "2026-12-12T04:07:24.542Z",
  "today": "2026-12-11",
  "tournaments": [
   {
@@ -1083,7 +1083,10 @@
       "name": "U12B Gorham Cole",
       "id": 103437
      },
-     "score": null
+     "score": {
+      "away": 6,
+      "home": 1
+     }
     },
     {
      "num": 52,
@@ -1100,7 +1103,10 @@
       "name": "U16C Stevens' Red Riots",
       "id": 102756
      },
-     "score": null
+     "score": {
+      "away": 9,
+      "home": 2
+     }
     },
     {
      "num": 150,
@@ -1117,7 +1123,10 @@
       "name": "4-Cités",
       "id": 101475
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 4
+     }
     },
     {
      "num": 58,
@@ -1134,7 +1143,10 @@
       "name": "Colibris de Lévis",
       "id": 103188
      },
-     "score": null
+     "score": {
+      "away": 9,
+      "home": 2
+     }
     },
     {
      "num": 19,
@@ -1151,7 +1163,10 @@
       "name": "4-Cités",
       "id": 101477
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 1
+     }
     },
     {
      "num": 161,
@@ -1168,7 +1183,10 @@
       "name": "Rockets",
       "id": 102019
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 2
+     }
     },
     {
      "num": 15,
@@ -1185,7 +1203,10 @@
       "name": "Colibris 2",
       "id": 102336
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 4
+     }
     },
     {
      "num": 160,
@@ -1202,7 +1223,10 @@
       "name": "Orbite Boucherville",
       "id": 103462
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 5
+     }
     },
     {
      "num": 60,
@@ -1219,7 +1243,10 @@
       "name": "4-Cités",
       "id": 101474
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 4
+     }
     },
     {
      "num": 146,
@@ -1236,7 +1263,10 @@
       "name": "GCRA U16",
       "id": 102495
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 2
+     }
     },
     {
      "num": 75,
@@ -1253,7 +1283,10 @@
       "name": "MER-1",
       "id": 101683
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 4
+     }
     },
     {
      "num": 59,
@@ -1270,7 +1303,10 @@
       "name": "Nepean Ravens U19B - Bonden",
       "id": 103202
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 0
+     }
     },
     {
      "num": 66,
@@ -1287,7 +1323,10 @@
       "name": "4-Cités-2",
       "id": 101484
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 7
+     }
     },
     {
      "num": 122,
