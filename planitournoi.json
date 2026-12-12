@@ -1,7 +1,7 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-12T04:07:24.542Z",
- "today": "2026-12-11",
+ "updatedAt": "2026-12-12T14:44:19.628Z",
+ "today": "2026-12-12",
  "tournaments": [
   {
    "id": 23677,
@@ -1343,7 +1343,10 @@
       "name": "BKRA Flames Blue",
       "id": 103061
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 6
+     }
     },
     {
      "num": 162,
@@ -1360,7 +1363,10 @@
       "name": "Rafales de la Capitale",
       "id": 102857
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 6
+     }
     },
     {
      "num": 165,
@@ -1377,7 +1383,10 @@
       "name": "Rockets",
       "id": 102019
      },
-     "score": null
+     "score": {
+      "away": 6,
+      "home": 3
+     }
     },
     {
      "num": 152,
@@ -1394,7 +1403,10 @@
       "name": "Orbite Boucherville",
       "id": 103462
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 5
+     }
     },
     {
      "num": 137,
