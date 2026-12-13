@@ -1,6 +1,6 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-13T02:48:56.055Z",
+ "updatedAt": "2026-12-13T03:14:41.837Z",
  "today": "2026-12-12",
  "tournaments": [
   {
@@ -1895,7 +1895,10 @@
       "name": "Hyènes Du Nord",
       "id": 103776
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 0
+     }
     },
     {
      "num": 73,
