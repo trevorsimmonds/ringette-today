@@ -1,6 +1,6 @@
 {
  "source": "https://membres.ringuette-quebec.qc.ca/cedules_liste_web.asp",
- "updatedAt": "2026-12-11T23:40:29.838Z",
+ "updatedAt": "2026-12-13T05:59:07.144Z",
  "leagues": [
   {
    "id": 104,
@@ -1214,7 +1214,11 @@
    "arena": "Carleton University - Ottawa",
    "home": "Ottawa",
    "away": "West Ottawa",
-   "detailId": 23423
+   "detailId": 23423,
+   "score": {
+    "away": 4,
+    "home": 5
+   }
   },
   {
    "num": 2037,
@@ -1224,7 +1228,11 @@
    "arena": "Saint-Anselme",
    "home": "Québec",
    "away": "Rive-Sud",
-   "detailId": 23338
+   "detailId": 23338,
+   "score": {
+    "away": 4,
+    "home": 3
+   }
   },
   {
    "num": 2038,
@@ -1264,7 +1272,11 @@
    "arena": "BSR - Lévis",
    "home": "Québec",
    "away": "Rive-Sud",
-   "detailId": 23340
+   "detailId": 23340,
+   "score": {
+    "away": 6,
+    "home": 5
+   }
   },
   {
    "num": 1054,
