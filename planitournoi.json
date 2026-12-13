@@ -1,6 +1,6 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-13T13:18:52.686Z",
+ "updatedAt": "2026-12-13T18:21:51.229Z",
  "today": "2026-12-13",
  "tournaments": [
   {
@@ -1963,7 +1963,10 @@
       "round": "Demi-finale",
       "slot": "Groupe B Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 3
+     }
     },
     {
      "num": 140,
@@ -1984,7 +1987,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 5
+     }
     },
     {
      "num": 143,
@@ -2005,7 +2011,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 2
+     }
     },
     {
      "num": 126,
@@ -2026,7 +2035,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 2"
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 4
+     }
     },
     {
      "num": 144,
@@ -2047,7 +2059,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 2"
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 6
+     }
     },
     {
      "num": 89,
@@ -2068,7 +2083,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 7,
+      "home": 2
+     }
     },
     {
      "num": 90,
@@ -2089,7 +2107,10 @@
       "round": "Demi-finale",
       "slot": "Groupe B Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 6
+     }
     },
     {
      "num": 125,
@@ -2110,7 +2131,10 @@
       "round": "Finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 4
+     }
     },
     {
      "num": 79,
@@ -2131,7 +2155,10 @@
       "round": "Demi-finale",
       "slot": "Groupe B Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 7
+     }
     },
     {
      "num": 78,
@@ -2152,7 +2179,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 5
+     }
     },
     {
      "num": 142,
@@ -2162,12 +2192,16 @@
      "time": "12:15",
      "arena": "Glace Vaudreuil",
      "away": {
-      "name": "Finale Gagnant match 0141",
-      "id": null
+      "name": "Rockets Roussillon",
+      "id": 103956,
+      "round": "Finale",
+      "slot": "Gagnant match 0141"
      },
      "home": {
-      "name": "Finale Gagnant match 0140",
-      "id": null
+      "name": "Valkyries de Ste-Marie",
+      "id": 103018,
+      "round": "Finale",
+      "slot": "Gagnant match 0140"
      },
      "score": null
     },
@@ -2185,8 +2219,10 @@
       "slot": "Gagnant match 0022"
      },
      "home": {
-      "name": "Finale Groupe A Pos. 1",
-      "id": null
+      "name": "Montréal Nord",
+      "id": 101752,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
@@ -2198,12 +2234,16 @@
      "time": "14:00",
      "arena": "Glace Dorion",
      "away": {
-      "name": "Finale Groupe A Pos. 2",
-      "id": null
+      "name": "Colibris 2",
+      "id": 102336,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 2"
      },
      "home": {
-      "name": "Finale Groupe A Pos. 1",
-      "id": null
+      "name": "4-Cités",
+      "id": 101476,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
@@ -2215,12 +2255,16 @@
      "time": "14:15",
      "arena": "Glace Vaudreuil",
      "away": {
-      "name": "Finale Gagnant match 0144",
-      "id": null
+      "name": "Rafales de la Capitale",
+      "id": 102857,
+      "round": "Finale",
+      "slot": "Gagnant match 0144"
      },
      "home": {
-      "name": "Finale Gagnant match 0143",
-      "id": null
+      "name": "Valkyries",
+      "id": 103469,
+      "round": "Finale",
+      "slot": "Gagnant match 0143"
      },
      "score": null
     },
@@ -2232,12 +2276,16 @@
      "time": "15:15",
      "arena": "Glace Vaudreuil",
      "away": {
-      "name": "Finale Gagnant match 0090",
-      "id": null
+      "name": "4-Cités",
+      "id": 101474,
+      "round": "Finale",
+      "slot": "Gagnant match 0090"
      },
      "home": {
-      "name": "Finale Gagnant match 0089",
-      "id": null
+      "name": "MTL Nord",
+      "id": 103385,
+      "round": "Finale",
+      "slot": "Gagnant match 0089"
      },
      "score": null
     },
@@ -2249,8 +2297,10 @@
      "time": "16:15",
      "arena": "Glace Vaudreuil",
      "away": {
-      "name": "Finale Gagnant match 0126",
-      "id": null
+      "name": "4-Cités",
+      "id": 101483,
+      "round": "Finale",
+      "slot": "Gagnant match 0126"
      },
      "home": {
       "name": "Faucons",
@@ -2268,12 +2318,16 @@
      "time": "16:30",
      "arena": "Glace Dorion",
      "away": {
-      "name": "Finale Gagnant match 0079",
-      "id": null
+      "name": "4 Cités-1",
+      "id": 101490,
+      "round": "Finale",
+      "slot": "Gagnant match 0079"
      },
      "home": {
-      "name": "Finale Gagnant match 0078",
-      "id": null
+      "name": "Hyènes Du Nord",
+      "id": 103776,
+      "round": "Finale",
+      "slot": "Gagnant match 0078"
      },
      "score": null
     }
