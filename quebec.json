@@ -1,6 +1,6 @@
 {
  "source": "https://membres.ringuette-quebec.qc.ca/cedules_liste_web.asp",
- "updatedAt": "2026-12-13T05:59:07.144Z",
+ "updatedAt": "2026-12-13T21:50:59.404Z",
  "leagues": [
   {
    "id": 104,
@@ -1252,7 +1252,11 @@
    "arena": "Blainville",
    "home": "Laurentides",
    "away": "Québec",
-   "detailId": 23424
+   "detailId": 23424,
+   "score": {
+    "away": 8,
+    "home": 1
+   }
   },
   {
    "num": 1053,
