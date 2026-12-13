@@ -1,6 +1,6 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-12T14:44:19.628Z",
+ "updatedAt": "2026-12-13T02:48:56.055Z",
  "today": "2026-12-12",
  "tournaments": [
   {
@@ -1423,7 +1423,10 @@
       "name": "Rebelles bellechasse",
       "id": 102698
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 5
+     }
     },
     {
      "num": 115,
@@ -1440,7 +1443,10 @@
       "name": "Avalanches de Ste Julie",
       "id": 103473
      },
-     "score": null
+     "score": {
+      "away": 7,
+      "home": 4
+     }
     },
     {
      "num": 133,
@@ -1457,7 +1463,10 @@
       "name": "Valkyries de Ste-Marie",
       "id": 103018
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 6
+     }
     },
     {
      "num": 49,
@@ -1474,7 +1483,10 @@
       "name": "4-Cités",
       "id": 101483
      },
-     "score": null
+     "score": {
+      "away": 7,
+      "home": 6
+     }
     },
     {
      "num": 136,
@@ -1491,7 +1503,10 @@
       "name": "4-Cités",
       "id": 101480
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 4
+     }
     },
     {
      "num": 51,
@@ -1508,7 +1523,10 @@
       "name": "Faucons",
       "id": 102327
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 4
+     }
     },
     {
      "num": 20,
@@ -1525,7 +1543,10 @@
       "name": "Montréal Nord",
       "id": 101752
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 5
+     }
     },
     {
      "num": 153,
@@ -1542,7 +1563,10 @@
       "name": "GCRA U16",
       "id": 102495
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 3
+     }
     },
     {
      "num": 121,
@@ -1559,7 +1583,10 @@
       "name": "Avalanches de Ste Julie",
       "id": 103473
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 7
+     }
     },
     {
      "num": 117,
@@ -1576,7 +1603,10 @@
       "name": "4-Cités",
       "id": 101479
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 4
+     }
     },
     {
      "num": 129,
@@ -1593,7 +1623,10 @@
       "name": "U12B Marum",
       "id": 103044
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 8
+     }
     },
     {
      "num": 139,
@@ -1610,7 +1643,10 @@
       "name": "U12B Gorham Cole",
       "id": 103437
      },
-     "score": null
+     "score": {
+      "away": 6,
+      "home": 1
+     }
     },
     {
      "num": 57,
@@ -1627,7 +1663,10 @@
       "name": "GCRA U19B Rodgers",
       "id": 103378
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 6
+     }
     },
     {
      "num": 54,
@@ -1644,7 +1683,10 @@
       "name": "U16C Stevens' Red Riots",
       "id": 102756
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 2
+     }
     },
     {
      "num": 77,
@@ -1661,7 +1703,10 @@
       "name": "Phenix 3",
       "id": 101780
      },
-     "score": null
+     "score": {
+      "away": 3,
+      "home": 3
+     }
     },
     {
      "num": 132,
@@ -1678,7 +1723,10 @@
       "name": "Rockets Roussillon",
       "id": 103956
      },
-     "score": null
+     "score": {
+      "away": 7,
+      "home": 1
+     }
     },
     {
      "num": 159,
@@ -1695,7 +1743,10 @@
       "name": "U16A Sirenko WORA",
       "id": 101473
      },
-     "score": null
+     "score": {
+      "away": 6,
+      "home": 2
+     }
     },
     {
      "num": 151,
@@ -1712,7 +1763,10 @@
       "name": "Valkyries",
       "id": 103469
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 6
+     }
     },
     {
      "num": 13,
@@ -1729,7 +1783,10 @@
       "name": "4-Cités",
       "id": 101476
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 5
+     }
     },
     {
      "num": 16,
@@ -1746,7 +1803,10 @@
       "name": "Faucons",
       "id": 103398
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 4
+     }
     },
     {
      "num": 22,
@@ -1756,14 +1816,21 @@
      "time": "19:15",
      "arena": "Glace Dorion",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 3",
-      "id": null
+      "name": "4-Cités",
+      "id": 101477,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 3"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
+      "name": "Faucons",
+      "id": 103733,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 9
+     }
     },
     {
      "num": 87,
@@ -1773,14 +1840,21 @@
      "time": "20:00",
      "arena": "Glace Vaudreuil",
      "away": {
-      "name": "Quart de finale Groupe A Pos. 3",
-      "id": null
+      "name": "Colibris de Lévis",
+      "id": 103188,
+      "round": "Quart de finale",
+      "slot": "Groupe A Pos. 3"
      },
      "home": {
-      "name": "Quart de finale Groupe B Pos. 2",
-      "id": null
+      "name": "MTL Nord",
+      "id": 103385,
+      "round": "Quart de finale",
+      "slot": "Groupe B Pos. 2"
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 4
+     }
     },
     {
      "num": 88,
@@ -1790,14 +1864,21 @@
      "time": "20:15",
      "arena": "Glace Dorion",
      "away": {
-      "name": "Quart de finale Groupe B Pos. 3",
-      "id": null
+      "name": "Phénix",
+      "id": 103965,
+      "round": "Quart de finale",
+      "slot": "Groupe B Pos. 3"
      },
      "home": {
-      "name": "Quart de finale Groupe A Pos. 2",
-      "id": null
+      "name": "Nepean Ravens U19B - Bonden",
+      "id": 103202,
+      "round": "Quart de finale",
+      "slot": "Groupe A Pos. 2"
      },
-     "score": null
+     "score": {
+      "away": 0,
+      "home": 2
+     }
     },
     {
      "num": 69,
@@ -1841,12 +1922,16 @@
      "time": "07:00",
      "arena": "Glace Dorion",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 3",
-      "id": null
+      "name": "Avalanches de Ste Julie",
+      "id": 103473,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 3"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
+      "name": "4-Cités",
+      "id": 101479,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
      "score": null
     },
@@ -1858,12 +1943,16 @@
      "time": "07:15",
      "arena": "Glace Vaudreuil",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
+      "name": "Rockets Roussillon",
+      "id": 103956,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
      "home": {
-      "name": "Demi-finale Groupe B Pos. 1",
-      "id": null
+      "name": "4-Cités",
+      "id": 101480,
+      "round": "Demi-finale",
+      "slot": "Groupe B Pos. 1"
      },
      "score": null
     },
@@ -1875,12 +1964,16 @@
      "time": "08:00",
      "arena": "Glace Dorion",
      "away": {
-      "name": "Demi-finale Groupe B Pos. 2",
-      "id": null
+      "name": "Rebelles bellechasse",
+      "id": 102698,
+      "round": "Demi-finale",
+      "slot": "Groupe B Pos. 2"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 1",
-      "id": null
+      "name": "Valkyries de Ste-Marie",
+      "id": 103018,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
@@ -1892,12 +1985,16 @@
      "time": "08:15",
      "arena": "Glace Vaudreuil",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 4",
-      "id": null
+      "name": "Valkyries",
+      "id": 103469,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 4"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 1",
-      "id": null
+      "name": "Orbite Boucherville",
+      "id": 103462,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
@@ -1909,12 +2006,16 @@
      "time": "09:00",
      "arena": "Glace Dorion",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 3",
-      "id": null
+      "name": "PCRA Power",
+      "id": 103395,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 3"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
+      "name": "4-Cités",
+      "id": 101483,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
      "score": null
     },
@@ -1926,12 +2027,16 @@
      "time": "09:15",
      "arena": "Glace Vaudreuil",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 3",
-      "id": null
+      "name": "4-Cités",
+      "id": 101475,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 3"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
+      "name": "Rafales de la Capitale",
+      "id": 102857,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
      "score": null
     },
@@ -1943,12 +2048,16 @@
      "time": "10:00",
      "arena": "Glace Dorion",
      "away": {
-      "name": "Demi-finale Gagnant match 0087",
-      "id": null
+      "name": "MTL Nord",
+      "id": 103385,
+      "round": "Demi-finale",
+      "slot": "Gagnant match 0087"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 1",
-      "id": null
+      "name": "GCRA U19B Rodgers",
+      "id": 103378,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
@@ -1960,12 +2069,16 @@
      "time": "10:15",
      "arena": "Glace Vaudreuil",
      "away": {
-      "name": "Demi-finale Gagnant match 0088",
-      "id": null
+      "name": "Nepean Ravens U19B - Bonden",
+      "id": 103202,
+      "round": "Demi-finale",
+      "slot": "Gagnant match 0088"
      },
      "home": {
-      "name": "Demi-finale Groupe B Pos. 1",
-      "id": null
+      "name": "4-Cités",
+      "id": 101474,
+      "round": "Demi-finale",
+      "slot": "Groupe B Pos. 1"
      },
      "score": null
     },
@@ -1981,8 +2094,10 @@
       "id": null
      },
      "home": {
-      "name": "Finale Groupe A Pos. 1",
-      "id": null
+      "name": "BKRA Flames Blue",
+      "id": 103061,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
@@ -2045,8 +2160,10 @@
      "time": "13:00",
      "arena": "Glace Dorion",
      "away": {
-      "name": "Finale Gagnant match 0022",
-      "id": null
+      "name": "Faucons",
+      "id": 103733,
+      "round": "Finale",
+      "slot": "Gagnant match 0022"
      },
      "home": {
       "name": "Finale Groupe A Pos. 1",
@@ -2117,8 +2234,10 @@
       "id": null
      },
      "home": {
-      "name": "Finale Groupe A Pos. 1",
-      "id": null
+      "name": "Faucons",
+      "id": 102327,
+      "round": "Finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
