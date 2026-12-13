@@ -1,7 +1,7 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-13T03:14:41.837Z",
- "today": "2026-12-12",
+ "updatedAt": "2026-12-13T13:18:52.686Z",
+ "today": "2026-12-13",
  "tournaments": [
   {
    "id": 23677,
@@ -1896,8 +1896,8 @@
       "id": 103776
      },
      "score": {
-      "away": 2,
-      "home": 0
+      "away": 1,
+      "home": 4
      }
     },
     {
@@ -1915,7 +1915,10 @@
       "name": "Montréal-Nord B2",
       "id": 101488
      },
-     "score": null
+     "score": {
+      "away": 2,
+      "home": 0
+     }
     },
     {
      "num": 124,
@@ -1936,7 +1939,10 @@
       "round": "Demi-finale",
       "slot": "Groupe A Pos. 2"
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 5
+     }
     },
     {
      "num": 141,
@@ -2093,8 +2099,10 @@
      "time": "11:00",
      "arena": "Glace Dorion",
      "away": {
-      "name": "Finale Gagnant match 0124",
-      "id": null
+      "name": "4-Cités",
+      "id": 101479,
+      "round": "Finale",
+      "slot": "Gagnant match 0124"
      },
      "home": {
       "name": "BKRA Flames Blue",
@@ -2112,12 +2120,16 @@
      "time": "11:15",
      "arena": "Glace Vaudreuil",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
+      "name": "4-Cités-2",
+      "id": 101484,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 2"
      },
      "home": {
-      "name": "Demi-finale Groupe B Pos. 1",
-      "id": null
+      "name": "4 Cités-1",
+      "id": 101490,
+      "round": "Demi-finale",
+      "slot": "Groupe B Pos. 1"
      },
      "score": null
     },
@@ -2129,12 +2141,16 @@
      "time": "12:00",
      "arena": "Glace Dorion",
      "away": {
-      "name": "Demi-finale Groupe B Pos. 2",
-      "id": null
+      "name": "MER-1",
+      "id": 101683,
+      "round": "Demi-finale",
+      "slot": "Groupe B Pos. 2"
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 1",
-      "id": null
+      "name": "Hyènes Du Nord",
+      "id": 103776,
+      "round": "Demi-finale",
+      "slot": "Groupe A Pos. 1"
      },
      "score": null
     },
