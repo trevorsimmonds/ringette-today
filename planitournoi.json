@@ -1,6 +1,6 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-13T18:21:51.229Z",
+ "updatedAt": "2026-12-14T02:27:09.501Z",
  "today": "2026-12-13",
  "tournaments": [
   {
@@ -2203,7 +2203,10 @@
       "round": "Finale",
       "slot": "Gagnant match 0140"
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 4
+     }
     },
     {
      "num": 23,
@@ -2224,7 +2227,10 @@
       "round": "Finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 5,
+      "home": 4
+     }
     },
     {
      "num": 18,
@@ -2245,7 +2251,10 @@
       "round": "Finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 6
+     }
     },
     {
      "num": 145,
@@ -2266,7 +2275,10 @@
       "round": "Finale",
       "slot": "Gagnant match 0143"
      },
-     "score": null
+     "score": {
+      "away": 1,
+      "home": 5
+     }
     },
     {
      "num": 91,
@@ -2287,7 +2299,10 @@
       "round": "Finale",
       "slot": "Gagnant match 0089"
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 7
+     }
     },
     {
      "num": 127,
@@ -2308,7 +2323,10 @@
       "round": "Finale",
       "slot": "Groupe A Pos. 1"
      },
-     "score": null
+     "score": {
+      "away": 0,
+      "home": 6
+     }
     },
     {
      "num": 80,
@@ -2329,7 +2347,10 @@
       "round": "Finale",
       "slot": "Gagnant match 0078"
      },
-     "score": null
+     "score": {
+      "away": 4,
+      "home": 0
+     }
     }
    ]
   },
