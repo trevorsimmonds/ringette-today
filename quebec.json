@@ -1,6 +1,6 @@
 {
  "source": "https://membres.ringuette-quebec.qc.ca/cedules_liste_web.asp",
- "updatedAt": "2026-12-13T21:50:59.404Z",
+ "updatedAt": "2026-12-14T14:23:31.719Z",
  "leagues": [
   {
    "id": 104,
@@ -1340,7 +1340,11 @@
    "arena": "Vaudreuil - Dorion",
    "home": "Lac St-Louis",
    "away": "GCRA",
-   "detailId": 23429
+   "detailId": 23429,
+   "score": {
+    "away": 4,
+    "home": 6
+   }
   },
   {
    "num": 2042,
