@@ -1,6 +1,6 @@
 {
  "source": "https://membres.ringuette-quebec.qc.ca/cedules_liste_web.asp",
- "updatedAt": "2026-12-14T14:23:31.719Z",
+ "updatedAt": "2026-12-16T05:59:22.302Z",
  "leagues": [
   {
    "id": 104,
@@ -1242,7 +1242,11 @@
    "arena": "Blainville",
    "home": "Laurentides",
    "away": "Eastern surge",
-   "detailId": 23339
+   "detailId": 23339,
+   "score": {
+    "away": 5,
+    "home": 6
+   }
   },
   {
    "num": 1052,
@@ -1290,7 +1294,11 @@
    "arena": "Repentigny - BLL",
    "home": "BLL",
    "away": "Québec",
-   "detailId": 23426
+   "detailId": 23426,
+   "score": {
+    "away": 8,
+    "home": 0
+   }
   },
   {
    "num": 2040,
@@ -1354,7 +1362,11 @@
    "arena": "St-Eustache - Complexe Walter-Buswell",
    "home": "Laurentides",
    "away": "Eastern rush",
-   "detailId": 23343
+   "detailId": 23343,
+   "score": {
+    "away": 4,
+    "home": 5
+   }
   },
   {
    "num": 1058,
