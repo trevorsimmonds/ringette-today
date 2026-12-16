@@ -1,6 +1,6 @@
 {
  "source": "https://membres.ringuette-quebec.qc.ca/cedules_liste_web.asp",
- "updatedAt": "2026-12-16T05:59:22.302Z",
+ "updatedAt": "2026-12-16T17:21:42.887Z",
  "leagues": [
   {
    "id": 104,
@@ -1204,7 +1204,11 @@
    "arena": "St-Laurent - Ottawa",
    "home": "GCRA",
    "away": "Rive-Sud",
-   "detailId": 23422
+   "detailId": 23422,
+   "score": {
+    "away": 14,
+    "home": 5
+   }
   },
   {
    "num": 1051,
@@ -1308,7 +1312,11 @@
    "arena": "Repentigny - BLL",
    "home": "BLL",
    "away": "Eastern surge",
-   "detailId": 23341
+   "detailId": 23341,
+   "score": {
+    "away": 7,
+    "home": 2
+   }
   },
   {
    "num": 1055,
@@ -1328,7 +1336,11 @@
    "arena": "Val D'Espoir - St-Janvier",
    "home": "BLL",
    "away": "GCRA",
-   "detailId": 23428
+   "detailId": 23428,
+   "score": {
+    "away": 7,
+    "home": 3
+   }
   },
   {
    "num": 2041,
@@ -1338,7 +1350,11 @@
    "arena": "Val D'Espoir - St-Janvier",
    "home": "BLL",
    "away": "Eastern rush",
-   "detailId": 23342
+   "detailId": 23342,
+   "score": {
+    "away": 9,
+    "home": 3
+   }
   },
   {
    "num": 1057,
