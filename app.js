@@ -54,6 +54,9 @@
     { name: 'Richcraft Sensplex', match: /^richcraft sensplex/i, pad: /\((.+)\)/, label: '$1' },
     { name: 'Tony Graham Recreation Complex', match: /^tony graham/i, pad: /rink ([a-d])\b/i, label: 'Rink $1' },
     { name: 'INVISTA Centre', match: /invista centre$/i, pad: /^(.+?) - invista/i, label: '$1' },
+    // Pierrefonds tournament (Planitournoi): "Pfds 1"–"Pfds 4", "DDO 1"–"DDO 3"
+    { name: 'Pierrefonds', match: /^pfds \d$/i, pad: /(\d)$/, label: 'Rink $1' },
+    { name: 'DDO', match: /^ddo \d$/i, pad: /(\d)$/, label: 'Rink $1' },
     { name: 'Canlan Ice Sports Scarborough', match: /^canlan ice sports - scarborough/i, pad: /scarborough (\d)/i, label: 'Pad $1' },
     // Fredericton (Ed Benoit Early Bird)
     { name: "Willie O'Ree Place", match: /^willie o'?ree place/i, pad: /sheet (\d)/i, label: 'Sheet $1' },
@@ -674,21 +677,26 @@
   // Also "Winner of Game 207" (Fredericton): the final names the semis by game
   // number. The job doesn't keep RAMP's game numbers, so those finals are
   // matched by count: as many earlier playoff games as numbers named.
-  // And "Winner 4th vs 1st" (Ajax): the winner of the 1st-vs-4th semi.
-  const SEMI_REF = /\b(winner|loser)\b.*\bsemi|\bsemi\b.*\b(winner|loser)\b|\b(winner|loser) of game\s*#?\s*\d+|\b(winner|loser)\s+(\d+)(?:st|nd|rd|th)\s+vs\.?\s+(\d+)(?:st|nd|rd|th)\b/i;
+  // And "Winner 4th vs 1st" (Ajax) or "WINNER of 2v3" (Burlington): the winner
+  // of the semi between those two places.
+  const SEMI_REF = /\b(winner|loser)\b.*\bsemi|\bsemi\b.*\b(winner|loser)\b|\b(winner|loser) of game\s*#?\s*\d+|\b(winner|loser)\s+(?:of\s+)?\d+(?:st|nd|rd|th)?\s*vs?\.?\s*\d+(?:st|nd|rd|th)?\b/i;
   const semiKind = (label) => { const m = SEMI_REF.exec(label || ''); return m ? (m[1] || m[2] || m[3] || m[4]).toLowerCase() : null; };
   // Which semi a label points at: "Semi 2" → "2", "Game 207" → "207", "4th vs 1st" → "1-4".
+  // "Highest Ranked Winner of Semi-Final" and "2nd Highest Ranked Winner…"
+  // (Burlington) are two different semis, though not which one is which.
   const semiRef = (l) => {
     const m = /semi\s*-?\s*(\d+)/i.exec(l) || /of game\s*#?\s*(\d+)/i.exec(l);
     if (m) return m[1];
-    const v = /(\d+)(?:st|nd|rd|th)\s+vs\.?\s+(\d+)(?:st|nd|rd|th)/i.exec(l);
+    const r = /(?:(\d+)(?:st|nd|rd|th)\s+)?highest ranked (?:winner|loser)/i.exec(l);
+    if (r) return `rank ${r[1] || 1}`;
+    const v = /\b(\d+)(?:st|nd|rd|th)?\s*vs?\.?\s*(\d+)(?:st|nd|rd|th)?\b/i.exec(l);
     return v ? [+v[1], +v[2]].sort((a, b) => a - b).join('-') : undefined;
   };
   const isSlotName = (n) => {
     const x = String(n ?? '').trim();
     return !x || x === 'TBD' || /^(home|away)$/i.test(x)
       || /^(\d+\s*(st|nd|rd|th)\b|winner|loser|tbd|tba|to be determined|semi|final|pool|group|quarter)/i.test(x)
-      || /\b(semi|winner|loser|quarter final|\d+(st|nd|rd|th) place)\b|\bfinal$/i.test(x);
+      || /\b(semi|winner|loser|quarter final|\d+(st|nd|rd|th) (place|ranked))\b|\bfinal$/i.test(x);
   };
   const PLAIN_FINAL = /\bfinale?\b/i;
   const NOT_FINAL = /semi|demi|quart|quarter|consol|bronze|petite|3rd|third|winner|loser|gagnant|perdant/i;
@@ -701,6 +709,14 @@
     const found = new Set();
     for (const l of [g.homeSlot, g.awaySlot]) for (const m of String(l || '').matchAll(POOL_WORD)) found.add((m[1] ? `pool ${m[1]}` : m[2]).toLowerCase());
     return found.size === 1 ? [...found][0] : '';
+  };
+  // "2nd" vs "1st" (Cambridge), "U19B: 2nd Ranked Team" vs "U19B: 1st Ranked
+  // Team" (Burlington). Not "1st Pool A vs 2nd Pool B": that's a semi.
+  const isTopTwo = (g) => {
+    const ls = [g.homeSlot, g.awaySlot].map((l) => String(l || ''));
+    const places = ls.map((l) => [...l.matchAll(/\b(\d+)(?:st|nd|rd|th)\b/gi)].map((m) => m[1]).join());
+    const pools = ls.map((l) => [...l.matchAll(POOL_WORD)].map((m) => m[0].toLowerCase()).join());
+    return places.sort().join('|') === '1|2' && pools[0] === pools[1];
   };
   const bracketKey = (g) => `${g.tournament ? `t${g.tournament.aid}` : `l${g.league ? g.league.key : ''}`}|${g.baseDivision}|${poolOf(g)}`;
   function computeBrackets(all) {
@@ -721,7 +737,13 @@
         if (ls.length && ls.every((l) => PLAIN_FINAL.test(l) && !NOT_FINAL.test(l))) g.round = 'Final';
       }
       const fed = list.filter((g) => semiKind(g.homeSlot) || semiKind(g.awaySlot));
-      if (!fed.length) continue;
+      if (!fed.length) {
+        // No game feeds another: the top two teams meeting in the division's
+        // last playoff game is the final. (FUN divisions have no finals.)
+        const top = list.filter(isTopTwo);
+        if (top.length === 1 && !/\bfun\s*\d/i.test(top[0].baseDivision || '') && list.every((g) => g.start <= top[0].start)) top[0].round = 'Final';
+        continue;
+      }
       for (const g of fed) {
         // Both sides from earlier games: final (winners) or bronze (losers).
         // One side only: "1st Place vs Winner 3rd vs 2nd" (Ajax) is a final, but

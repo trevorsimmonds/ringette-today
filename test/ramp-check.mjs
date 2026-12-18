@@ -80,6 +80,7 @@ const semiPage = await read('ringetteontario.com_division_0_0_game_view_2120590'
 const semi = parseGameTeams(semiPage);
 check(semi && semi.home === 'Eastern Ontario U19AA Surge' && semi.away === 'Eastern Ontario U19AA Rush', 'game page: playoff teams read (Surge home, Rush away)');
 check(parseGameTeams('<html><body>nothing</body></html>') === null, 'game page: no teams on a page without them');
+check(isSlot('U16AA: 2nd Ranked Team') && isSlot('U16AA: WINNER of 2v3') && isSlot('U16A: 2nd Highest Ranked Winner of Semi-Final'), 'Burlington placeholders recognised ("1st Ranked Team")');
 check(isSlot('Away') && isSlot('Home') && isSlot('') && isSlot('Quarter Final U10 - Div. C 1st') && isSlot('U12B Final') && isSlot('FUN 3 Stage 1- Final') && !isSlot('Eastern Ontario U19AA Surge') && !isSlot('Queens U Ringette'), 'placeholders: Home/Away, blank, quarter finals, "… Final"');
 const ON = 'https://www.ringetteontario.com';
 const ig = (gid, date, time, home, away, extra = {}) => ({ gid, date, time, home, away, division: 'U19AA', score: null, ...extra });

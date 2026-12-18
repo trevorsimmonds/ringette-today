@@ -7,12 +7,12 @@ export const decodeEntities = (s) => String(s).replace(/&(#x[0-9a-f]+|#\d+|\w+);
   e[0] === '#' ? String.fromCodePoint(e[1].toLowerCase() === 'x' ? parseInt(e.slice(2), 16) : +e.slice(1)) : (ENTITIES[e] ?? m));
 
 // Playoff placeholders: "1st Place U14AA", "Winner Semi 1 U19B", "BLUE SEMI WINNER",
-// "Quarter Final U10 - Div. C 1st", "U12B Final", plain "Home"/"Away" (Sudbury), or no name at all.
+// "Quarter Final U10 - Div. C 1st", "U12B Final", "U19B: 1st Ranked Team" (Burlington), plain "Home"/"Away" (Sudbury), or no name at all.
 export const isSlot = (name) => {
   const n = String(name ?? '').trim();
   return !n || /^(home|away)$/i.test(n)
     || /^(\d+\s*(st|nd|rd|th)\b|winner|loser|tbd|tba|to be determined|semi|final|pool|group|quarter)/i.test(n)
-    || /\b(semi|winner|loser|quarter final|\d+(st|nd|rd|th) place)\b|\bfinal$/i.test(n);
+    || /\b(semi|winner|loser|quarter final|\d+(st|nd|rd|th) (place|ranked))\b|\bfinal$/i.test(n);
 };
 
 // ---------- live scores (each game's own page) ----------
