@@ -1,6 +1,6 @@
 {
  "source": "https://membres.ringuette-quebec.qc.ca/cedules_liste_web.asp",
- "updatedAt": "2026-12-19T23:54:32.369Z",
+ "updatedAt": "2026-12-20T19:22:35.220Z",
  "leagues": [
   {
    "id": 104,
@@ -1396,7 +1396,11 @@
    "arena": "Beaconsfield - LSL",
    "home": "Lac St-Louis",
    "away": "Québec",
-   "detailId": 23430
+   "detailId": 23430,
+   "score": {
+    "away": 9,
+    "home": 3
+   }
   },
   {
    "num": 1059,
