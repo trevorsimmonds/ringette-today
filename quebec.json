@@ -1,6 +1,6 @@
 {
  "source": "https://membres.ringuette-quebec.qc.ca/cedules_liste_web.asp",
- "updatedAt": "2026-12-21T00:27:18.247Z",
+ "updatedAt": "2026-12-21T21:07:42.187Z",
  "leagues": [
   {
    "id": 104,
@@ -1458,7 +1458,11 @@
    "arena": "St-Bruno - Michael-Bilodeau",
    "home": "Rive-Sud",
    "away": "Québec",
-   "detailId": 23434
+   "detailId": 23434,
+   "score": {
+    "away": 2,
+    "home": 2
+   }
   },
   {
    "num": 2044,
