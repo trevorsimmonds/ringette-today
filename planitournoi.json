@@ -1,7 +1,7 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-16T01:29:23.452Z",
- "today": "2026-12-15",
+ "updatedAt": "2026-12-21T02:35:11.154Z",
+ "today": "2026-12-20",
  "tournaments": [
   {
    "id": 23692,
@@ -5620,6 +5620,2007 @@
      "arena": "Kirkland",
      "away": {
       "name": "Finale Gagnant match 128",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    }
+   ]
+  },
+  {
+   "id": 23696,
+   "name": "40e Tournoi de l'Organisation de Ringuette de Boucherville",
+   "slug": "40e-tournoi-de-l-organisation-de-ringuette-de-boucherville",
+   "city": "Boucherville",
+   "province": "quebec",
+   "start": "2027-01-19",
+   "end": "2027-01-24",
+   "url": "https://www.planitournoi.com/tournament_public.php?tournament_id=23696&filter_division=0&team_id=0&field_id=0&date=0&dropdown=1&lang=fr",
+   "standings": {
+    "Fém Benjamine B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-benjamine-b-91124/40e-tournoi-de-l-organisation-de-ringuette-de-boucherville-23696.html",
+    "Fém Junior A": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-junior-a-91129/40e-tournoi-de-l-organisation-de-ringuette-de-boucherville-23696.html",
+    "Fém Cadette B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-cadette-b-91136/40e-tournoi-de-l-organisation-de-ringuette-de-boucherville-23696.html",
+    "Fém Inter A": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-inter-a-91147/40e-tournoi-de-l-organisation-de-ringuette-de-boucherville-23696.html",
+    "Mix Novice C": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/mixte-novice-c-91116/40e-tournoi-de-l-organisation-de-ringuette-de-boucherville-23696.html",
+    "Mix Novice B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/mixte-novice-b-91114/40e-tournoi-de-l-organisation-de-ringuette-de-boucherville-23696.html",
+    "Fém Atome C": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-atome-c-91119/40e-tournoi-de-l-organisation-de-ringuette-de-boucherville-23696.html",
+    "Fém Benjamine C": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-benjamine-c-91125/40e-tournoi-de-l-organisation-de-ringuette-de-boucherville-23696.html",
+    "Fém Junior B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-junior-b-91130/40e-tournoi-de-l-organisation-de-ringuette-de-boucherville-23696.html",
+    "Fém Open A": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-open-a-91153/40e-tournoi-de-l-organisation-de-ringuette-de-boucherville-23696.html",
+    "Fém Inter B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-inter-b-91148/40e-tournoi-de-l-organisation-de-ringuette-de-boucherville-23696.html",
+    "Mix Novice A": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/mixte-novice-a-91112/40e-tournoi-de-l-organisation-de-ringuette-de-boucherville-23696.html",
+    "Fém Atome B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-atome-b-91118/40e-tournoi-de-l-organisation-de-ringuette-de-boucherville-23696.html",
+    "Fém Cadette A": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-cadette-a-91135/40e-tournoi-de-l-organisation-de-ringuette-de-boucherville-23696.html",
+    "Mix Moustique C": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/mixte-moustique-c-91146/40e-tournoi-de-l-organisation-de-ringuette-de-boucherville-23696.html"
+   },
+   "games": [
+    {
+     "num": 135,
+     "gameId": 437520,
+     "division": "Fém Benjamine B",
+     "date": "2027-01-19",
+     "time": "18:00",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101768
+     },
+     "home": {
+      "name": "LONGUEUIL-ST-HUBERT Faucons",
+      "id": 101923
+     },
+     "score": null
+    },
+    {
+     "num": 32,
+     "gameId": 435423,
+     "division": "Fém Junior A",
+     "date": "2027-01-19",
+     "time": "19:00",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101770
+     },
+     "home": {
+      "name": "LONGUEUIL-ST-HUBERT Faucons",
+      "id": 101990
+     },
+     "score": null
+    },
+    {
+     "num": 58,
+     "gameId": 435475,
+     "division": "Fém Cadette B",
+     "date": "2027-01-19",
+     "time": "20:00",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101773
+     },
+     "home": {
+      "name": "LONGUEUIL-ST-HUBERT Faucons",
+      "id": 103193
+     },
+     "score": null
+    },
+    {
+     "num": 62,
+     "gameId": 435480,
+     "division": "Fém Inter A",
+     "date": "2027-01-19",
+     "time": "21:00",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "BOUCHERVILLE Orbite A2",
+      "id": 101775
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite A1",
+      "id": 101774
+     },
+     "score": null
+    },
+    {
+     "num": 100,
+     "gameId": 435526,
+     "division": "Mix Novice C",
+     "date": "2027-01-20",
+     "time": "18:00",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101764
+     },
+     "home": {
+      "name": "ROUSSILLON Rockets C1",
+      "id": 104587
+     },
+     "score": null
+    },
+    {
+     "num": 92,
+     "gameId": 435517,
+     "division": "Mix Novice B",
+     "date": "2027-01-20",
+     "time": "18:30",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "BOUCHERVILLE Orbite B1",
+      "id": 101762
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite B2",
+      "id": 101763
+     },
+     "score": null
+    },
+    {
+     "num": 5,
+     "gameId": 435391,
+     "division": "Fém Atome C",
+     "date": "2027-01-20",
+     "time": "19:00",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "ROUSSILLON Rockets",
+      "id": 104581
+     },
+     "home": {
+      "name": "VDR",
+      "id": 104022
+     },
+     "score": null
+    },
+    {
+     "num": 25,
+     "gameId": 435415,
+     "division": "Fém Benjamine C",
+     "date": "2027-01-20",
+     "time": "19:30",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "LONGUEUIL-ST-HUBERT Faucons",
+      "id": 102054
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101769
+     },
+     "score": null
+    },
+    {
+     "num": 42,
+     "gameId": 435434,
+     "division": "Fém Junior B",
+     "date": "2027-01-20",
+     "time": "20:00",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "VDR",
+      "id": 102118
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101771
+     },
+     "score": null
+    },
+    {
+     "num": 80,
+     "gameId": 435503,
+     "division": "Fém Open A",
+     "date": "2027-01-20",
+     "time": "20:30",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "SAINTE-JULIE Avalanches",
+      "id": 101788
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101778
+     },
+     "score": null
+    },
+    {
+     "num": 81,
+     "gameId": 435504,
+     "division": "Fém Open A",
+     "date": "2027-01-20",
+     "time": "21:00",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "LONGUEUIL-ST-HUBERT Faucons 2",
+      "id": 101794
+     },
+     "home": {
+      "name": "LONGUEUIL-ST-HUBERT Faucons 1",
+      "id": 101786
+     },
+     "score": null
+    },
+    {
+     "num": 152,
+     "gameId": 437590,
+     "division": "Fém Inter B",
+     "date": "2027-01-20",
+     "time": "21:30",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "LONGUEUIL-ST-HUBERT Faucons B2",
+      "id": 101790
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite B2",
+      "id": 101777
+     },
+     "score": null
+    },
+    {
+     "num": 87,
+     "gameId": 435511,
+     "division": "Mix Novice A",
+     "date": "2027-01-21",
+     "time": "18:00",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "VDR",
+      "id": 102304
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101761
+     },
+     "score": null
+    },
+    {
+     "num": 17,
+     "gameId": 435407,
+     "division": "Fém Atome B",
+     "date": "2027-01-21",
+     "time": "18:30",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101765
+     },
+     "home": {
+      "name": "SAINTE-JULIE Avalanches",
+      "id": 102038
+     },
+     "score": null
+    },
+    {
+     "num": 2,
+     "gameId": 435388,
+     "division": "Fém Atome C",
+     "date": "2027-01-21",
+     "time": "19:00",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "STE-JULIE Avalanches",
+      "id": 102675
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 102300
+     },
+     "score": null
+    },
+    {
+     "num": 29,
+     "gameId": 435419,
+     "division": "Fém Benjamine C",
+     "date": "2027-01-21",
+     "time": "19:30",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "LONGUEUIL-ST-HUBERT Faucons",
+      "id": 102054
+     },
+     "home": {
+      "name": "ST-BRUNO Intrépides",
+      "id": 103322
+     },
+     "score": null
+    },
+    {
+     "num": 164,
+     "gameId": 437748,
+     "division": "Fém Inter B",
+     "date": "2027-01-21",
+     "time": "20:00",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "VDR",
+      "id": 101799
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite B1",
+      "id": 101776
+     },
+     "score": null
+    },
+    {
+     "num": 59,
+     "gameId": 435476,
+     "division": "Fém Cadette B",
+     "date": "2027-01-21",
+     "time": "20:30",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "ST-HYACINTHE Abeilles",
+      "id": 101809
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101773
+     },
+     "score": null
+    },
+    {
+     "num": 153,
+     "gameId": 437591,
+     "division": "Fém Inter B",
+     "date": "2027-01-21",
+     "time": "21:00",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "BOUCHERVILLE Orbite B2",
+      "id": 101777
+     },
+     "home": {
+      "name": "MONTRÉAL-NORD B1",
+      "id": 101760
+     },
+     "score": null
+    },
+    {
+     "num": 94,
+     "gameId": 435519,
+     "division": "Mix Novice B",
+     "date": "2027-01-22",
+     "time": "09:30",
+     "arena": "Centre des glaces Gilles-Chabot 2",
+     "away": {
+      "name": "SAINTE-JULIE Avalanche",
+      "id": 101792
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite B1",
+      "id": 101762
+     },
+     "score": null
+    },
+    {
+     "num": 19,
+     "gameId": 435409,
+     "division": "Fém Atome B",
+     "date": "2027-01-22",
+     "time": "10:30",
+     "arena": "Centre des glaces Gilles-Chabot 2",
+     "away": {
+      "name": "SAINTE-JULIE Avalanches",
+      "id": 102038
+     },
+     "home": {
+      "name": "VDR",
+      "id": 103056
+     },
+     "score": null
+    },
+    {
+     "num": 85,
+     "gameId": 435509,
+     "division": "Mix Novice A",
+     "date": "2027-01-22",
+     "time": "11:00",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101761
+     },
+     "home": {
+      "name": "ROUSSILLON Rockets",
+      "id": 101782
+     },
+     "score": null
+    },
+    {
+     "num": 95,
+     "gameId": 435520,
+     "division": "Mix Novice B",
+     "date": "2027-01-22",
+     "time": "11:30",
+     "arena": "Centre des glaces Gilles-Chabot 2",
+     "away": {
+      "name": "BOUCHERVILLE Orbite B2",
+      "id": 101763
+     },
+     "home": {
+      "name": "REPENTIGNY Huskies",
+      "id": 102385
+     },
+     "score": null
+    },
+    {
+     "num": 101,
+     "gameId": 435527,
+     "division": "Mix Novice C",
+     "date": "2027-01-22",
+     "time": "11:30",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101764
+     },
+     "home": {
+      "name": "ROUSSILLON Rockets C2",
+      "id": 104817
+     },
+     "score": null
+    },
+    {
+     "num": 1,
+     "gameId": 435387,
+     "division": "Fém Atome C",
+     "date": "2027-01-22",
+     "time": "12:00",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 102300
+     },
+     "home": {
+      "name": "ROUSSILLON Rockets",
+      "id": 104581
+     },
+     "score": null
+    },
+    {
+     "num": 139,
+     "gameId": 437524,
+     "division": "Fém Benjamine B",
+     "date": "2027-01-22",
+     "time": "12:30",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "THETFORD MINES Firebirds",
+      "id": 102302
+     },
+     "home": {
+      "name": "DEUX-MONTAGNES Coyotes",
+      "id": 101943
+     },
+     "score": null
+    },
+    {
+     "num": 102,
+     "gameId": 435528,
+     "division": "Mix Novice C",
+     "date": "2027-01-22",
+     "time": "12:45",
+     "arena": "Centre des glaces Gilles-Chabot 2",
+     "away": {
+      "name": "ROUSSILLON Rockets C1",
+      "id": 104587
+     },
+     "home": {
+      "name": "HAVRE-ST-PIERRE Acadiennes",
+      "id": 105744
+     },
+     "score": null
+    },
+    {
+     "num": 6,
+     "gameId": 435392,
+     "division": "Fém Atome C",
+     "date": "2027-01-22",
+     "time": "13:00",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "STE-JULIE Avalanches",
+      "id": 102675
+     },
+     "home": {
+      "name": "VDR",
+      "id": 104022
+     },
+     "score": null
+    },
+    {
+     "num": 140,
+     "gameId": 437578,
+     "division": "Fém Benjamine B",
+     "date": "2027-01-22",
+     "time": "13:30",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "LONGUEUIL-ST-HUBERT Faucons",
+      "id": 101923
+     },
+     "home": {
+      "name": "GATINEAU Vortex B2 Fortin",
+      "id": 102501
+     },
+     "score": null
+    },
+    {
+     "num": 24,
+     "gameId": 435414,
+     "division": "Fém Benjamine C",
+     "date": "2027-01-22",
+     "time": "13:45",
+     "arena": "Centre des glaces Gilles-Chabot 2",
+     "away": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101769
+     },
+     "home": {
+      "name": "LÉVIS Colibris",
+      "id": 102319
+     },
+     "score": null
+    },
+    {
+     "num": 90,
+     "gameId": 435514,
+     "division": "Mix Novice A",
+     "date": "2027-01-22",
+     "time": "14:00",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "VDR",
+      "id": 102304
+     },
+     "home": {
+      "name": "THETFORD MINES Firebirds",
+      "id": 102312
+     },
+     "score": null
+    },
+    {
+     "num": 38,
+     "gameId": 435430,
+     "division": "Fém Junior B",
+     "date": "2027-01-22",
+     "time": "14:30",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "BELLECHASSE Rebelles",
+      "id": 102377
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101771
+     },
+     "score": null
+    },
+    {
+     "num": 18,
+     "gameId": 435408,
+     "division": "Fém Atome B",
+     "date": "2027-01-22",
+     "time": "14:45",
+     "arena": "Centre des glaces Gilles-Chabot 2",
+     "away": {
+      "name": "VDR",
+      "id": 103056
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101765
+     },
+     "score": null
+    },
+    {
+     "num": 36,
+     "gameId": 435427,
+     "division": "Fém Junior A",
+     "date": "2027-01-22",
+     "time": "15:15",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "SAINTE-JULIE Avalanches",
+      "id": 102855
+     },
+     "home": {
+      "name": "LONGUEUIL-ST-HUBERT Faucons",
+      "id": 101990
+     },
+     "score": null
+    },
+    {
+     "num": 43,
+     "gameId": 435435,
+     "division": "Fém Junior B",
+     "date": "2027-01-22",
+     "time": "15:45",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "LÉVIS Colibris B1",
+      "id": 101991
+     },
+     "home": {
+      "name": "VDR",
+      "id": 102118
+     },
+     "score": null
+    },
+    {
+     "num": 97,
+     "gameId": 435522,
+     "division": "Mix Novice B",
+     "date": "2027-01-22",
+     "time": "16:00",
+     "arena": "Centre des glaces Gilles-Chabot 2",
+     "away": {
+      "name": "SAINTE-JULIE Avalanche",
+      "id": 101792
+     },
+     "home": {
+      "name": "REPENTIGNY Huskies",
+      "id": 102385
+     },
+     "score": null
+    },
+    {
+     "num": 31,
+     "gameId": 435422,
+     "division": "Fém Junior A",
+     "date": "2027-01-22",
+     "time": "16:15",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "GATINEAU Vortex Legault",
+      "id": 102272
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101770
+     },
+     "score": null
+    },
+    {
+     "num": 56,
+     "gameId": 435473,
+     "division": "Fém Cadette B",
+     "date": "2027-01-22",
+     "time": "16:45",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "LONGUEUIL-ST-HUBERT Faucons",
+      "id": 103193
+     },
+     "home": {
+      "name": "BELLECHASSE Rebelles",
+      "id": 102551
+     },
+     "score": null
+    },
+    {
+     "num": 136,
+     "gameId": 437521,
+     "division": "Fém Benjamine B",
+     "date": "2027-01-22",
+     "time": "17:00",
+     "arena": "Centre des glaces Gilles-Chabot 2",
+     "away": {
+      "name": "THETFORD MINES Firebirds",
+      "id": 102302
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101768
+     },
+     "score": null
+    },
+    {
+     "num": 28,
+     "gameId": 435418,
+     "division": "Fém Benjamine C",
+     "date": "2027-01-22",
+     "time": "17:15",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "ST-BRUNO Intrépides",
+      "id": 103322
+     },
+     "home": {
+      "name": "LÉVIS Colibris",
+      "id": 102319
+     },
+     "score": null
+    },
+    {
+     "num": 66,
+     "gameId": 435484,
+     "division": "Fém Inter A",
+     "date": "2027-01-22",
+     "time": "17:45",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "LA CAPITALE Rafales A4",
+      "id": 102051
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite A2",
+      "id": 101775
+     },
+     "score": null
+    },
+    {
+     "num": 20,
+     "gameId": 435410,
+     "division": "Fém Atome B",
+     "date": "2027-01-22",
+     "time": "18:15",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "SAINTE-JULIE Avalanches",
+      "id": 102038
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101765
+     },
+     "score": null
+    },
+    {
+     "num": 130,
+     "gameId": 437515,
+     "division": "Fém Benjamine B",
+     "date": "2027-01-22",
+     "time": "18:45",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "AMRA - Cavanagh",
+      "id": 102831
+     },
+     "home": {
+      "name": "GATINEAU Vortex B2 Fortin",
+      "id": 102501
+     },
+     "score": null
+    },
+    {
+     "num": 45,
+     "gameId": 435438,
+     "division": "Fém Cadette A",
+     "date": "2027-01-22",
+     "time": "19:30",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "LA CAPITALE Rafales",
+      "id": 102234
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101772
+     },
+     "score": null
+    },
+    {
+     "num": 39,
+     "gameId": 435431,
+     "division": "Fém Junior B",
+     "date": "2027-01-22",
+     "time": "20:00",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "LÉVIS Colibris B1",
+      "id": 101991
+     },
+     "home": {
+      "name": "BELLECHASSE Rebelles",
+      "id": 102377
+     },
+     "score": null
+    },
+    {
+     "num": 50,
+     "gameId": 435443,
+     "division": "Fém Cadette A",
+     "date": "2027-01-22",
+     "time": "20:30",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "LÉVIS Colibris A2",
+      "id": 102194
+     },
+     "home": {
+      "name": "REPENTIGNY Huskies",
+      "id": 101793
+     },
+     "score": null
+    },
+    {
+     "num": 155,
+     "gameId": 437593,
+     "division": "Fém Inter B",
+     "date": "2027-01-22",
+     "time": "21:00",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "LÉVIS Colibris B3",
+      "id": 101801
+     },
+     "home": {
+      "name": "LONGUEUIL-ST-HUBERT Faucons B2",
+      "id": 101790
+     },
+     "score": null
+    },
+    {
+     "num": 63,
+     "gameId": 435481,
+     "division": "Fém Inter A",
+     "date": "2027-01-22",
+     "time": "21:30",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "BOUCHERVILLE Orbite A1",
+      "id": 101774
+     },
+     "home": {
+      "name": "LA CAPITALE Rafales A1",
+      "id": 102046
+     },
+     "score": null
+    },
+    {
+     "num": 149,
+     "gameId": 437587,
+     "division": "Fém Inter B",
+     "date": "2027-01-22",
+     "time": "22:00",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "MONTRÉAL-NORD B1",
+      "id": 101760
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite B1",
+      "id": 101776
+     },
+     "score": null
+    },
+    {
+     "num": 88,
+     "gameId": 435512,
+     "division": "Mix Novice A",
+     "date": "2027-01-23",
+     "time": "07:00",
+     "arena": "Centre des glaces Gilles-Chabot 1",
+     "away": {
+      "name": "ROUSSILLON Rockets",
+      "id": 101782
+     },
+     "home": {
+      "name": "THETFORD MINES Firebirds",
+      "id": 102312
+     },
+     "score": null
+    },
+    {
+     "num": 104,
+     "gameId": 435530,
+     "division": "Mix Novice C",
+     "date": "2027-01-23",
+     "time": "07:00",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "ROUSSILLON Rockets C2",
+      "id": 104817
+     },
+     "home": {
+      "name": "ROUSSILLON Rockets C1",
+      "id": 104587
+     },
+     "score": null
+    },
+    {
+     "num": 96,
+     "gameId": 435521,
+     "division": "Mix Novice B",
+     "date": "2027-01-23",
+     "time": "07:30",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "BOUCHERVILLE Orbite B2",
+      "id": 101763
+     },
+     "home": {
+      "name": "SAINTE-JULIE Avalanche",
+      "id": 101792
+     },
+     "score": null
+    },
+    {
+     "num": 22,
+     "gameId": 435412,
+     "division": "Fém Atome B",
+     "date": "2027-01-23",
+     "time": "08:00",
+     "arena": "Centre des glaces Gilles-Chabot 1",
+     "away": {
+      "name": "VDR",
+      "id": 103056
+     },
+     "home": {
+      "name": "SAINTE-JULIE Avalanches",
+      "id": 102038
+     },
+     "score": null
+    },
+    {
+     "num": 116,
+     "gameId": 437171,
+     "division": "Mix Moustique C",
+     "date": "2027-01-23",
+     "time": "08:00",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "4-CITÉS Stars C2",
+      "id": 103843
+     },
+     "home": {
+      "name": "BKRA Flames C2",
+      "id": 103242
+     },
+     "score": null
+    },
+    {
+     "num": 121,
+     "gameId": 437176,
+     "division": "Mix Moustique C",
+     "date": "2027-01-23",
+     "time": "08:15",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "BOUCHERVILLE Orbite C2",
+      "id": 104540
+     },
+     "home": {
+      "name": "LONGUEUIL-ST-HUBERT Faucons C2",
+      "id": 104586
+     },
+     "score": null
+    },
+    {
+     "num": 93,
+     "gameId": 435518,
+     "division": "Mix Novice B",
+     "date": "2027-01-23",
+     "time": "08:30",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "REPENTIGNY Huskies",
+      "id": 102385
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite B1",
+      "id": 101762
+     },
+     "score": null
+    },
+    {
+     "num": 99,
+     "gameId": 435525,
+     "division": "Mix Novice C",
+     "date": "2027-01-23",
+     "time": "09:00",
+     "arena": "Centre des glaces Gilles-Chabot 1",
+     "away": {
+      "name": "HAVRE-ST-PIERRE Acadiennes",
+      "id": 105744
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101764
+     },
+     "score": null
+    },
+    {
+     "num": 126,
+     "gameId": 437181,
+     "division": "Mix Moustique C",
+     "date": "2027-01-23",
+     "time": "09:00",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "BOUCHERVILLE Orbite C3-1",
+      "id": 104538
+     },
+     "home": {
+      "name": "ST-HYACINTHE Abeilles C3",
+      "id": 102983
+     },
+     "score": null
+    },
+    {
+     "num": 123,
+     "gameId": 437178,
+     "division": "Mix Moustique C",
+     "date": "2027-01-23",
+     "time": "09:15",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "BOUCHERVILLE Orbite C3-2",
+      "id": 104539
+     },
+     "home": {
+      "name": "4-CITÉS Stars C3",
+      "id": 102605
+     },
+     "score": null
+    },
+    {
+     "num": 27,
+     "gameId": 435417,
+     "division": "Fém Benjamine C",
+     "date": "2027-01-23",
+     "time": "09:30",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "LÉVIS Colibris",
+      "id": 102319
+     },
+     "home": {
+      "name": "LONGUEUIL-ST-HUBERT Faucons",
+      "id": 102054
+     },
+     "score": null
+    },
+    {
+     "num": 4,
+     "gameId": 435390,
+     "division": "Fém Atome C",
+     "date": "2027-01-23",
+     "time": "10:00",
+     "arena": "Centre des glaces Gilles-Chabot 1",
+     "away": {
+      "name": "ROUSSILLON Rockets",
+      "id": 104581
+     },
+     "home": {
+      "name": "STE-JULIE Avalanches",
+      "id": 102675
+     },
+     "score": null
+    },
+    {
+     "num": 3,
+     "gameId": 435389,
+     "division": "Fém Atome C",
+     "date": "2027-01-23",
+     "time": "10:15",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "VDR",
+      "id": 104022
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 102300
+     },
+     "score": null
+    },
+    {
+     "num": 35,
+     "gameId": 435426,
+     "division": "Fém Junior A",
+     "date": "2027-01-23",
+     "time": "10:30",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "SAINTE-JULIE Avalanches",
+      "id": 102855
+     },
+     "home": {
+      "name": "GATINEAU Vortex Legault",
+      "id": 102272
+     },
+     "score": null
+    },
+    {
+     "num": 117,
+     "gameId": 437172,
+     "division": "Mix Moustique C",
+     "date": "2027-01-23",
+     "time": "11:15",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "BOUCHERVILLE Orbite C2",
+      "id": 104540
+     },
+     "home": {
+      "name": "4-CITÉS Stars C2",
+      "id": 103843
+     },
+     "score": null
+    },
+    {
+     "num": 142,
+     "gameId": 437580,
+     "division": "Fém Benjamine B",
+     "date": "2027-01-23",
+     "time": "11:15",
+     "arena": "Centre des glaces Gilles-Chabot 1",
+     "away": {
+      "name": "DEUX-MONTAGNES Coyotes",
+      "id": 101943
+     },
+     "home": {
+      "name": "AMRA - Cavanagh",
+      "id": 102831
+     },
+     "score": null
+    },
+    {
+     "num": 120,
+     "gameId": 437175,
+     "division": "Mix Moustique C",
+     "date": "2027-01-23",
+     "time": "11:30",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "BKRA Flames C2",
+      "id": 103242
+     },
+     "home": {
+      "name": "LONGUEUIL-ST-HUBERT Faucons C2",
+      "id": 104586
+     },
+     "score": null
+    },
+    {
+     "num": 48,
+     "gameId": 435441,
+     "division": "Fém Cadette A",
+     "date": "2027-01-23",
+     "time": "11:45",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "LÉVIS Colibris A2",
+      "id": 102194
+     },
+     "home": {
+      "name": "LA CAPITALE Rafales",
+      "id": 102234
+     },
+     "score": null
+    },
+    {
+     "num": 21,
+     "gameId": 435411,
+     "division": "Fém Atome B",
+     "date": "2027-01-23",
+     "time": "12:15",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101765
+     },
+     "home": {
+      "name": "VDR",
+      "id": 103056
+     },
+     "score": null
+    },
+    {
+     "num": 89,
+     "gameId": 435513,
+     "division": "Mix Novice A",
+     "date": "2027-01-23",
+     "time": "12:15",
+     "arena": "Centre des glaces Gilles-Chabot 1",
+     "away": {
+      "name": "ROUSSILLON Rockets",
+      "id": 101782
+     },
+     "home": {
+      "name": "VDR",
+      "id": 102304
+     },
+     "score": null
+    },
+    {
+     "num": 47,
+     "gameId": 435440,
+     "division": "Fém Cadette A",
+     "date": "2027-01-23",
+     "time": "12:45",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "REPENTIGNY Huskies",
+      "id": 101793
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101772
+     },
+     "score": null
+    },
+    {
+     "num": 26,
+     "gameId": 435416,
+     "division": "Fém Benjamine C",
+     "date": "2027-01-23",
+     "time": "13:15",
+     "arena": "Centre des glaces Gilles-Chabot 1",
+     "away": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101769
+     },
+     "home": {
+      "name": "ST-BRUNO Intrépides",
+      "id": 103322
+     },
+     "score": null
+    },
+    {
+     "num": 57,
+     "gameId": 435474,
+     "division": "Fém Cadette B",
+     "date": "2027-01-23",
+     "time": "13:15",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "BELLECHASSE Rebelles",
+      "id": 102551
+     },
+     "home": {
+      "name": "ST-HYACINTHE Abeilles",
+      "id": 101809
+     },
+     "score": null
+    },
+    {
+     "num": 83,
+     "gameId": 435506,
+     "division": "Fém Open A",
+     "date": "2027-01-23",
+     "time": "13:45",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "LONGUEUIL-ST-HUBERT Faucons 2",
+      "id": 101794
+     },
+     "home": {
+      "name": "SAINTE-JULIE Avalanches",
+      "id": 101788
+     },
+     "score": null
+    },
+    {
+     "num": 103,
+     "gameId": 435529,
+     "division": "Mix Novice C",
+     "date": "2027-01-23",
+     "time": "14:15",
+     "arena": "Centre des glaces Gilles-Chabot 1",
+     "away": {
+      "name": "ROUSSILLON Rockets C2",
+      "id": 104817
+     },
+     "home": {
+      "name": "HAVRE-ST-PIERRE Acadiennes",
+      "id": 105744
+     },
+     "score": null
+    },
+    {
+     "num": 141,
+     "gameId": 437579,
+     "division": "Fém Benjamine B",
+     "date": "2027-01-23",
+     "time": "14:15",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "GATINEAU Vortex B2 Fortin",
+      "id": 102501
+     },
+     "home": {
+      "name": "THETFORD MINES Firebirds",
+      "id": 102302
+     },
+     "score": null
+    },
+    {
+     "num": 78,
+     "gameId": 435501,
+     "division": "Fém Open A",
+     "date": "2027-01-23",
+     "time": "15:00",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "LONGUEUIL-ST-HUBERT Faucons 1",
+      "id": 101786
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101778
+     },
+     "score": null
+    },
+    {
+     "num": 160,
+     "gameId": 437598,
+     "division": "Fém Inter B",
+     "date": "2027-01-23",
+     "time": "15:30",
+     "arena": "Centre des glaces Gilles-Chabot 1",
+     "away": {
+      "name": "VDR",
+      "id": 101799
+     },
+     "home": {
+      "name": "MONTRÉAL-NORD B1",
+      "id": 101760
+     },
+     "score": null
+    },
+    {
+     "num": 166,
+     "gameId": 437757,
+     "division": "Fém Inter B",
+     "date": "2027-01-23",
+     "time": "15:30",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "LÉVIS Colibris B3",
+      "id": 101801
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite B2",
+      "id": 101777
+     },
+     "score": null
+    },
+    {
+     "num": 33,
+     "gameId": 435424,
+     "division": "Fém Junior A",
+     "date": "2027-01-23",
+     "time": "16:00",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101770
+     },
+     "home": {
+      "name": "SAINTE-JULIE Avalanches",
+      "id": 102855
+     },
+     "score": null
+    },
+    {
+     "num": 67,
+     "gameId": 435485,
+     "division": "Fém Inter A",
+     "date": "2027-01-23",
+     "time": "16:30",
+     "arena": "Centre des glaces Gilles-Chabot 1",
+     "away": {
+      "name": "LA CAPITALE Rafales A4",
+      "id": 102051
+     },
+     "home": {
+      "name": "LA CAPITALE Rafales A1",
+      "id": 102046
+     },
+     "score": null
+    },
+    {
+     "num": 86,
+     "gameId": 435510,
+     "division": "Mix Novice A",
+     "date": "2027-01-23",
+     "time": "16:30",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "THETFORD MINES Firebirds",
+      "id": 102312
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101761
+     },
+     "score": null
+    },
+    {
+     "num": 34,
+     "gameId": 435425,
+     "division": "Fém Junior A",
+     "date": "2027-01-23",
+     "time": "17:00",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "LONGUEUIL-ST-HUBERT Faucons",
+      "id": 101990
+     },
+     "home": {
+      "name": "GATINEAU Vortex Legault",
+      "id": 102272
+     },
+     "score": null
+    },
+    {
+     "num": 40,
+     "gameId": 435432,
+     "division": "Fém Junior B",
+     "date": "2027-01-23",
+     "time": "17:30",
+     "arena": "Centre des glaces Gilles-Chabot 1",
+     "away": {
+      "name": "BELLECHASSE Rebelles",
+      "id": 102377
+     },
+     "home": {
+      "name": "VDR",
+      "id": 102118
+     },
+     "score": null
+    },
+    {
+     "num": 41,
+     "gameId": 435433,
+     "division": "Fém Junior B",
+     "date": "2027-01-23",
+     "time": "17:30",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101771
+     },
+     "home": {
+      "name": "LÉVIS Colibris B1",
+      "id": 101991
+     },
+     "score": null
+    },
+    {
+     "num": 49,
+     "gameId": 435442,
+     "division": "Fém Cadette A",
+     "date": "2027-01-23",
+     "time": "18:00",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "LA CAPITALE Rafales",
+      "id": 102234
+     },
+     "home": {
+      "name": "REPENTIGNY Huskies",
+      "id": 101793
+     },
+     "score": null
+    },
+    {
+     "num": 133,
+     "gameId": 437518,
+     "division": "Fém Benjamine B",
+     "date": "2027-01-23",
+     "time": "18:30",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "DEUX-MONTAGNES Coyotes",
+      "id": 101943
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101768
+     },
+     "score": null
+    },
+    {
+     "num": 131,
+     "gameId": 437516,
+     "division": "Fém Benjamine B",
+     "date": "2027-01-23",
+     "time": "18:45",
+     "arena": "Centre des glaces Gilles-Chabot 1",
+     "away": {
+      "name": "LONGUEUIL-ST-HUBERT Faucons",
+      "id": 101923
+     },
+     "home": {
+      "name": "AMRA - Cavanagh",
+      "id": 102831
+     },
+     "score": null
+    },
+    {
+     "num": 60,
+     "gameId": 435477,
+     "division": "Fém Cadette B",
+     "date": "2027-01-23",
+     "time": "19:15",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "LONGUEUIL-ST-HUBERT Faucons",
+      "id": 103193
+     },
+     "home": {
+      "name": "ST-HYACINTHE Abeilles",
+      "id": 101809
+     },
+     "score": null
+    },
+    {
+     "num": 46,
+     "gameId": 435439,
+     "division": "Fém Cadette A",
+     "date": "2027-01-23",
+     "time": "19:45",
+     "arena": "Centre des glaces Gilles-Chabot 1",
+     "away": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101772
+     },
+     "home": {
+      "name": "LÉVIS Colibris A2",
+      "id": 102194
+     },
+     "score": null
+    },
+    {
+     "num": 147,
+     "gameId": 437585,
+     "division": "Fém Inter B",
+     "date": "2027-01-23",
+     "time": "19:45",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "BOUCHERVILLE Orbite B1",
+      "id": 101776
+     },
+     "home": {
+      "name": "LÉVIS Colibris B3",
+      "id": 101801
+     },
+     "score": null
+    },
+    {
+     "num": 165,
+     "gameId": 437749,
+     "division": "Fém Inter B",
+     "date": "2027-01-23",
+     "time": "20:15",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "LONGUEUIL-ST-HUBERT Faucons B2",
+      "id": 101790
+     },
+     "home": {
+      "name": "VDR",
+      "id": 101799
+     },
+     "score": null
+    },
+    {
+     "num": 55,
+     "gameId": 435472,
+     "division": "Fém Cadette B",
+     "date": "2027-01-23",
+     "time": "20:45",
+     "arena": "Centre des glaces Gilles-Chabot 1",
+     "away": {
+      "name": "BELLECHASSE Rebelles",
+      "id": 102551
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101773
+     },
+     "score": null
+    },
+    {
+     "num": 79,
+     "gameId": 435502,
+     "division": "Fém Open A",
+     "date": "2027-01-23",
+     "time": "20:45",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "BOUCHERVILLE Orbite",
+      "id": 101778
+     },
+     "home": {
+      "name": "LONGUEUIL-ST-HUBERT Faucons 2",
+      "id": 101794
+     },
+     "score": null
+    },
+    {
+     "num": 65,
+     "gameId": 435483,
+     "division": "Fém Inter A",
+     "date": "2027-01-23",
+     "time": "21:15",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "LA CAPITALE Rafales A1",
+      "id": 102046
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite A2",
+      "id": 101775
+     },
+     "score": null
+    },
+    {
+     "num": 64,
+     "gameId": 435482,
+     "division": "Fém Inter A",
+     "date": "2027-01-23",
+     "time": "21:45",
+     "arena": "Centre des glaces Gilles-Chabot 1",
+     "away": {
+      "name": "BOUCHERVILLE Orbite A1",
+      "id": 101774
+     },
+     "home": {
+      "name": "LA CAPITALE Rafales A4",
+      "id": 102051
+     },
+     "score": null
+    },
+    {
+     "num": 82,
+     "gameId": 435505,
+     "division": "Fém Open A",
+     "date": "2027-01-23",
+     "time": "21:45",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "LONGUEUIL-ST-HUBERT Faucons 1",
+      "id": 101786
+     },
+     "home": {
+      "name": "SAINTE-JULIE Avalanches",
+      "id": 101788
+     },
+     "score": null
+    },
+    {
+     "num": 144,
+     "gameId": 437582,
+     "division": "Fém Benjamine B",
+     "date": "2027-01-24",
+     "time": "07:00",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "Demi-finale Groupe A Pos. 3",
+      "id": null
+     },
+     "home": {
+      "name": "Demi-finale Groupe A Pos. 2",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 143,
+     "gameId": 437581,
+     "division": "Fém Benjamine B",
+     "date": "2027-01-24",
+     "time": "07:30",
+     "arena": "Centre des glaces Gilles-Chabot 2",
+     "away": {
+      "name": "Demi-finale Groupe A Pos. 4",
+      "id": null
+     },
+     "home": {
+      "name": "Demi-finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 162,
+     "gameId": 437600,
+     "division": "Fém Inter B",
+     "date": "2027-01-24",
+     "time": "07:30",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "Demi-finale Groupe A Pos. 3",
+      "id": null
+     },
+     "home": {
+      "name": "Demi-finale Groupe A Pos. 2",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 105,
+     "gameId": 435532,
+     "division": "Mix Novice C",
+     "date": "2027-01-24",
+     "time": "08:15",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "Finale Groupe A Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 119,
+     "gameId": 437174,
+     "division": "Mix Moustique C",
+     "date": "2027-01-24",
+     "time": "08:45",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "BKRA Flames C2",
+      "id": 103242
+     },
+     "home": {
+      "name": "BOUCHERVILLE Orbite C2",
+      "id": 104540
+     },
+     "score": null
+    },
+    {
+     "num": 161,
+     "gameId": 437599,
+     "division": "Fém Inter B",
+     "date": "2027-01-24",
+     "time": "08:45",
+     "arena": "Centre des glaces Gilles-Chabot 2",
+     "away": {
+      "name": "Demi-finale Groupe A Pos. 4",
+      "id": null
+     },
+     "home": {
+      "name": "Demi-finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 118,
+     "gameId": 437173,
+     "division": "Mix Moustique C",
+     "date": "2027-01-24",
+     "time": "09:00",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "LONGUEUIL-ST-HUBERT Faucons C2",
+      "id": 104586
+     },
+     "home": {
+      "name": "4-CITÉS Stars C2",
+      "id": 103843
+     },
+     "score": null
+    },
+    {
+     "num": 98,
+     "gameId": 435524,
+     "division": "Mix Novice B",
+     "date": "2027-01-24",
+     "time": "09:30",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "Finale Groupe A Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 91,
+     "gameId": 435516,
+     "division": "Mix Novice A",
+     "date": "2027-01-24",
+     "time": "10:00",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "Finale Groupe A Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 7,
+     "gameId": 435393,
+     "division": "Fém Atome C",
+     "date": "2027-01-24",
+     "time": "10:45",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "Finale Groupe A Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 23,
+     "gameId": 435413,
+     "division": "Fém Atome B",
+     "date": "2027-01-24",
+     "time": "11:15",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "Finale Groupe A Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 30,
+     "gameId": 435421,
+     "division": "Fém Benjamine C",
+     "date": "2027-01-24",
+     "time": "12:00",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "Finale Groupe A Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 145,
+     "gameId": 437583,
+     "division": "Fém Benjamine B",
+     "date": "2027-01-24",
+     "time": "12:30",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "Finale Gagnant match 0144",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Gagnant match 0143",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 44,
+     "gameId": 435437,
+     "division": "Fém Junior B",
+     "date": "2027-01-24",
+     "time": "13:15",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "Finale Groupe A Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 37,
+     "gameId": 435429,
+     "division": "Fém Junior A",
+     "date": "2027-01-24",
+     "time": "13:45",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "Finale Groupe A Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 61,
+     "gameId": 435479,
+     "division": "Fém Cadette B",
+     "date": "2027-01-24",
+     "time": "14:30",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "Finale Groupe A Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 51,
+     "gameId": 435445,
+     "division": "Fém Cadette A",
+     "date": "2027-01-24",
+     "time": "15:00",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "Finale Groupe A Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 163,
+     "gameId": 437601,
+     "division": "Fém Inter B",
+     "date": "2027-01-24",
+     "time": "15:45",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "Finale Gagnant match 0162",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Gagnant match 0161",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 68,
+     "gameId": 435487,
+     "division": "Fém Inter A",
+     "date": "2027-01-24",
+     "time": "16:15",
+     "arena": "Centre des glaces Gilles-Chabot 4",
+     "away": {
+      "name": "Finale Groupe A Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 84,
+     "gameId": 435508,
+     "division": "Fém Open A",
+     "date": "2027-01-24",
+     "time": "17:00",
+     "arena": "Centre des glaces Gilles-Chabot 3",
+     "away": {
+      "name": "Finale Groupe A Pos. 2",
       "id": null
      },
      "home": {
