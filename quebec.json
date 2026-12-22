@@ -1,6 +1,6 @@
 {
  "source": "https://membres.ringuette-quebec.qc.ca/cedules_liste_web.asp",
- "updatedAt": "2026-12-21T21:07:42.187Z",
+ "updatedAt": "2026-12-22T02:42:51.069Z",
  "leagues": [
   {
    "id": 104,
@@ -1278,7 +1278,11 @@
    "arena": "Slush Puppie C - Gatineau",
    "home": "Outaouais",
    "away": "Rive-Sud",
-   "detailId": 23425
+   "detailId": 23425,
+   "score": {
+    "away": 9,
+    "home": 2
+   }
   },
   {
    "num": 2039,
