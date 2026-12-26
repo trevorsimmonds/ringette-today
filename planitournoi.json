@@ -1,7 +1,7 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-22T09:29:35.645Z",
- "today": "2026-12-22",
+ "updatedAt": "2026-12-26T20:23:13.517Z",
+ "today": "2026-12-26",
  "tournaments": [
   {
    "id": 23692,
@@ -3835,12 +3835,12 @@
     "Fém U12-Atome C": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u12-atome-c-90888/45e-edition-du-tournoi-annuel-de-b.k.r.a.-23683.html",
     "Fém U12-Atome A": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u12-atome-a-90886/45e-edition-du-tournoi-annuel-de-b.k.r.a.-23683.html",
     "Fém U14-Benjamine A": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u14-benjamine-a-90889/45e-edition-du-tournoi-annuel-de-b.k.r.a.-23683.html",
+    "Mix U10-Novice B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/mixte-u10-novice-b-90905/45e-edition-du-tournoi-annuel-de-b.k.r.a.-23683.html",
     "Fém U12-Atome B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u12-atome-b-90887/45e-edition-du-tournoi-annuel-de-b.k.r.a.-23683.html",
     "Fém U14-Benjamine C": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u14-benjamine-c-90891/45e-edition-du-tournoi-annuel-de-b.k.r.a.-23683.html",
     "Fém U14-Benjamine B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u14-benjamine-b-90890/45e-edition-du-tournoi-annuel-de-b.k.r.a.-23683.html",
-    "Mix U10-Novice B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/mixte-u10-novice-b-90905/45e-edition-du-tournoi-annuel-de-b.k.r.a.-23683.html",
-    "Fém U19-Cadette A": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u19-cadette-a-90895/45e-edition-du-tournoi-annuel-de-b.k.r.a.-23683.html",
-    "Fém +21-Intermediarie B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-21-intermediarie-b-90902/45e-edition-du-tournoi-annuel-de-b.k.r.a.-23683.html"
+    "Fém +21-Intermediarie B": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-21-intermediarie-b-90902/45e-edition-du-tournoi-annuel-de-b.k.r.a.-23683.html",
+    "Fém U19-Cadette A": "https://www.planitournoi.com/tournois/ringuette/canada/quebec/classements/division/feminin-u19-cadette-a-90895/45e-edition-du-tournoi-annuel-de-b.k.r.a.-23683.html"
    },
    "games": [
     {
@@ -3862,14 +3862,14 @@
     },
     {
      "num": 2,
-     "gameId": 437291,
+     "gameId": 438055,
      "division": "Fém U12-Atome C",
      "date": "2027-01-11",
      "time": "18:00",
      "arena": "Beaconsfield",
      "away": {
-      "name": "Phénix",
-      "id": 103491
+      "name": "4 Cités",
+      "id": 104600
      },
      "home": {
       "name": "BKRA Flames",
@@ -3912,8 +3912,42 @@
      "score": null
     },
     {
+     "num": 11,
+     "gameId": 437981,
+     "division": "Mix U10-Novice B",
+     "date": "2027-01-12",
+     "time": "18:00",
+     "arena": "Kirkland",
+     "away": {
+      "name": "BKRA Flames Blue",
+      "id": 102048
+     },
+     "home": {
+      "name": "BKRA Flames Red",
+      "id": 101748
+     },
+     "score": null
+    },
+    {
+     "num": 12,
+     "gameId": 438028,
+     "division": "Fém U12-Atome B",
+     "date": "2027-01-12",
+     "time": "18:00",
+     "arena": "Beaconsfield",
+     "away": {
+      "name": "PCRA Power",
+      "id": 103014
+     },
+     "home": {
+      "name": "BKRA Flames",
+      "id": 102165
+     },
+     "score": null
+    },
+    {
      "num": 13,
-     "gameId": 437302,
+     "gameId": 437972,
      "division": "Fém U12-Atome A",
      "date": "2027-01-12",
      "time": "18:55",
@@ -3930,24 +3964,24 @@
     },
     {
      "num": 14,
-     "gameId": 437368,
+     "gameId": 438029,
      "division": "Fém U12-Atome B",
      "date": "2027-01-12",
      "time": "18:55",
      "arena": "Beaconsfield",
      "away": {
-      "name": "Phénix",
-      "id": 103589
+      "name": "4 Cités",
+      "id": 102772
      },
      "home": {
-      "name": "PCRA Power",
-      "id": 103014
+      "name": "Phénix",
+      "id": 103589
      },
      "score": null
     },
     {
      "num": 15,
-     "gameId": 437336,
+     "gameId": 438012,
      "division": "Fém U14-Benjamine C",
      "date": "2027-01-12",
      "time": "19:50",
@@ -3964,7 +3998,7 @@
     },
     {
      "num": 16,
-     "gameId": 437377,
+     "gameId": 438047,
      "division": "Fém U14-Benjamine B",
      "date": "2027-01-12",
      "time": "19:50",
@@ -3980,42 +4014,42 @@
      "score": null
     },
     {
-     "num": 21,
-     "gameId": 437311,
-     "division": "Mix U10-Novice B",
-     "date": "2027-01-13",
-     "time": "18:00",
+     "num": 17,
+     "gameId": 438001,
+     "division": "Fém +21-Intermediarie B",
+     "date": "2027-01-12",
+     "time": "20:45",
      "arena": "Kirkland",
      "away": {
-      "name": "BKRA Flames Blue",
-      "id": 102048
+      "name": "PCRA Power (Windmills)",
+      "id": 103594
      },
      "home": {
-      "name": "BKRA Flames Red",
-      "id": 101748
+      "name": "BKRA Flames Colella",
+      "id": 103793
      },
      "score": null
     },
     {
-     "num": 22,
-     "gameId": 437369,
-     "division": "Fém U12-Atome B",
-     "date": "2027-01-13",
-     "time": "18:00",
+     "num": 18,
+     "gameId": 438002,
+     "division": "Fém +21-Intermediarie B",
+     "date": "2027-01-12",
+     "time": "20:45",
      "arena": "Beaconsfield",
      "away": {
-      "name": "4 Cités",
-      "id": 102772
+      "name": "Tornades Des Moulins 1",
+      "id": 103678
      },
      "home": {
-      "name": "BKRA Flames",
-      "id": 102165
+      "name": "MER-1",
+      "id": 101684
      },
      "score": null
     },
     {
      "num": 23,
-     "gameId": 437303,
+     "gameId": 437973,
      "division": "Fém U12-Atome A",
      "date": "2027-01-13",
      "time": "18:55",
@@ -4032,11 +4066,28 @@
     },
     {
      "num": 24,
-     "gameId": 437378,
-     "division": "Fém U14-Benjamine B",
+     "gameId": 438039,
+     "division": "Fém U12-Atome C",
      "date": "2027-01-13",
      "time": "18:55",
      "arena": "Beaconsfield",
+     "away": {
+      "name": "Phénix",
+      "id": 103491
+     },
+     "home": {
+      "name": "4 Cités",
+      "id": 104600
+     },
+     "score": null
+    },
+    {
+     "num": 25,
+     "gameId": 438048,
+     "division": "Fém U14-Benjamine B",
+     "date": "2027-01-13",
+     "time": "19:50",
+     "arena": "Kirkland",
      "away": {
       "name": "Intrépides",
       "id": 103433
@@ -4048,25 +4099,8 @@
      "score": null
     },
     {
-     "num": 25,
-     "gameId": 437347,
-     "division": "Fém U19-Cadette A",
-     "date": "2027-01-13",
-     "time": "19:50",
-     "arena": "Kirkland",
-     "away": {
-      "name": "Rockets",
-      "id": 102828
-     },
-     "home": {
-      "name": "BKRA Flames",
-      "id": 102166
-     },
-     "score": null
-    },
-    {
      "num": 26,
-     "gameId": 437353,
+     "gameId": 438023,
      "division": "Fém U14-Benjamine A",
      "date": "2027-01-13",
      "time": "19:50",
@@ -4083,14 +4117,31 @@
     },
     {
      "num": 27,
-     "gameId": 437325,
-     "division": "Fém +21-Intermediarie B",
+     "gameId": 437995,
+     "division": "Fém U19-Cadette A",
      "date": "2027-01-13",
      "time": "20:45",
      "arena": "Kirkland",
      "away": {
-      "name": "PCRA Power (Windmills)",
-      "id": 103594
+      "name": "Rockets",
+      "id": 102828
+     },
+     "home": {
+      "name": "BKRA Flames",
+      "id": 102166
+     },
+     "score": null
+    },
+    {
+     "num": 28,
+     "gameId": 438003,
+     "division": "Fém +21-Intermediarie B",
+     "date": "2027-01-13",
+     "time": "20:45",
+     "arena": "Beaconsfield",
+     "away": {
+      "name": "MER 2",
+      "id": 101714
      },
      "home": {
       "name": "BKRA Flames Colella",
@@ -4099,59 +4150,8 @@
      "score": null
     },
     {
-     "num": 28,
-     "gameId": 437326,
-     "division": "Fém +21-Intermediarie B",
-     "date": "2027-01-13",
-     "time": "20:45",
-     "arena": "Beaconsfield",
-     "away": {
-      "name": "Ste-Julie Avalanches",
-      "id": 103771
-     },
-     "home": {
-      "name": "MER 2",
-      "id": 101714
-     },
-     "score": null
-    },
-    {
-     "num": 31,
-     "gameId": 437358,
-     "division": "Fém U12-Atome C",
-     "date": "2027-01-14",
-     "time": "18:00",
-     "arena": "Kirkland",
-     "away": {
-      "name": "4 Cités",
-      "id": 104600
-     },
-     "home": {
-      "name": "BKRA Flames",
-      "id": 103270
-     },
-     "score": null
-    },
-    {
-     "num": 32,
-     "gameId": 437370,
-     "division": "Fém U12-Atome B",
-     "date": "2027-01-14",
-     "time": "18:00",
-     "arena": "Beaconsfield",
-     "away": {
-      "name": "Phénix",
-      "id": 103589
-     },
-     "home": {
-      "name": "4 Cités",
-      "id": 102772
-     },
-     "score": null
-    },
-    {
      "num": 33,
-     "gameId": 437379,
+     "gameId": 438049,
      "division": "Fém U14-Benjamine B",
      "date": "2027-01-14",
      "time": "18:55",
@@ -4168,7 +4168,7 @@
     },
     {
      "num": 34,
-     "gameId": 437337,
+     "gameId": 438013,
      "division": "Fém U14-Benjamine C",
      "date": "2027-01-14",
      "time": "18:55",
@@ -4185,24 +4185,24 @@
     },
     {
      "num": 35,
-     "gameId": 437327,
+     "gameId": 438004,
      "division": "Fém +21-Intermediarie B",
      "date": "2027-01-14",
      "time": "19:50",
      "arena": "Kirkland",
      "away": {
-      "name": "MER 2",
-      "id": 101714
-     },
-     "home": {
       "name": "BKRA Flames Colella",
       "id": 103793
+     },
+     "home": {
+      "name": "Tornades Des Moulins 1",
+      "id": 103678
      },
      "score": null
     },
     {
      "num": 36,
-     "gameId": 437348,
+     "gameId": 437996,
      "division": "Fém U19-Cadette A",
      "date": "2027-01-14",
      "time": "19:50",
@@ -4218,25 +4218,25 @@
      "score": null
     },
     {
-     "num": 38,
-     "gameId": 437328,
+     "num": 37,
+     "gameId": 438005,
      "division": "Fém +21-Intermediarie B",
      "date": "2027-01-14",
      "time": "20:45",
-     "arena": "Beaconsfield",
+     "arena": "Kirkland",
      "away": {
-      "name": "Tornades Des Moulins 1",
-      "id": 103678
+      "name": "Ste-Julie Avalanches",
+      "id": 103771
      },
      "home": {
-      "name": "MER-1",
-      "id": 101684
+      "name": "MER 2",
+      "id": 101714
      },
      "score": null
     },
     {
      "num": 50,
-     "gameId": 437338,
+     "gameId": 438014,
      "division": "Fém U14-Benjamine C",
      "date": "2027-01-15",
      "time": "09:50",
@@ -4253,7 +4253,7 @@
     },
     {
      "num": 51,
-     "gameId": 437312,
+     "gameId": 437982,
      "division": "Mix U10-Novice B",
      "date": "2027-01-15",
      "time": "09:50",
@@ -4270,7 +4270,7 @@
     },
     {
      "num": 53,
-     "gameId": 437304,
+     "gameId": 437974,
      "division": "Fém U12-Atome A",
      "date": "2027-01-15",
      "time": "09:50",
@@ -4287,7 +4287,7 @@
     },
     {
      "num": 54,
-     "gameId": 437313,
+     "gameId": 437983,
      "division": "Mix U10-Novice B",
      "date": "2027-01-15",
      "time": "10:45",
@@ -4304,24 +4304,24 @@
     },
     {
      "num": 55,
-     "gameId": 437317,
-     "division": "Mix U10-Novice C",
+     "gameId": 438040,
+     "division": "Fém U12-Atome C",
      "date": "2027-01-15",
      "time": "10:45",
      "arena": "Kirkland",
      "away": {
-      "name": "CORA FUN3 Docking",
-      "id": 102488
+      "name": "Gatineau Vortex - Panthères",
+      "id": 103961
      },
      "home": {
-      "name": "PCRA Power",
-      "id": 103502
+      "name": "Phénix",
+      "id": 103491
      },
      "score": null
     },
     {
      "num": 57,
-     "gameId": 437339,
+     "gameId": 438015,
      "division": "Fém U14-Benjamine C",
      "date": "2027-01-15",
      "time": "10:50",
@@ -4338,11 +4338,28 @@
     },
     {
      "num": 58,
-     "gameId": 437318,
+     "gameId": 437987,
      "division": "Mix U10-Novice C",
      "date": "2027-01-15",
      "time": "11:40",
      "arena": "Beaconsfield",
+     "away": {
+      "name": "CORA FUN3 Docking",
+      "id": 102488
+     },
+     "home": {
+      "name": "PCRA Power",
+      "id": 103502
+     },
+     "score": null
+    },
+    {
+     "num": 59,
+     "gameId": 437988,
+     "division": "Mix U10-Novice C",
+     "date": "2027-01-15",
+     "time": "11:40",
+     "arena": "Kirkland",
      "away": {
       "name": "BKRA Flames Red",
       "id": 102443
@@ -4354,25 +4371,8 @@
      "score": null
     },
     {
-     "num": 59,
-     "gameId": 437359,
-     "division": "Fém U12-Atome C",
-     "date": "2027-01-15",
-     "time": "11:40",
-     "arena": "Kirkland",
-     "away": {
-      "name": "4 Cités",
-      "id": 104600
-     },
-     "home": {
-      "name": "Arnprior Devils U12C Edwards",
-      "id": 102872
-     },
-     "score": null
-    },
-    {
      "num": 60,
-     "gameId": 437354,
+     "gameId": 438024,
      "division": "Fém U14-Benjamine A",
      "date": "2027-01-15",
      "time": "11:45",
@@ -4389,14 +4389,14 @@
     },
     {
      "num": 61,
-     "gameId": 437360,
-     "division": "Fém U12-Atome C",
+     "gameId": 438030,
+     "division": "Fém U12-Atome B",
      "date": "2027-01-15",
      "time": "12:35",
      "arena": "Beaconsfield",
      "away": {
-      "name": "CORA U12C CAREY",
-      "id": 102984
+      "name": "PCRA Power",
+      "id": 103014
      },
      "home": {
       "name": "Kingston Panthers",
@@ -4406,7 +4406,7 @@
     },
     {
      "num": 62,
-     "gameId": 437380,
+     "gameId": 438050,
      "division": "Fém U14-Benjamine B",
      "date": "2027-01-15",
      "time": "12:35",
@@ -4423,14 +4423,14 @@
     },
     {
      "num": 63,
-     "gameId": 437371,
+     "gameId": 438031,
      "division": "Fém U12-Atome B",
      "date": "2027-01-15",
      "time": "12:45",
      "arena": "Westwood",
      "away": {
-      "name": "PCRA Power",
-      "id": 103014
+      "name": "BKRA Flames",
+      "id": 102165
      },
      "home": {
       "name": "FALCONS-Hariski",
@@ -4440,7 +4440,7 @@
     },
     {
      "num": 64,
-     "gameId": 437340,
+     "gameId": 438016,
      "division": "Fém U14-Benjamine C",
      "date": "2027-01-15",
      "time": "13:30",
@@ -4457,7 +4457,7 @@
     },
     {
      "num": 65,
-     "gameId": 437361,
+     "gameId": 438041,
      "division": "Fém U12-Atome C",
      "date": "2027-01-15",
      "time": "13:30",
@@ -4467,31 +4467,31 @@
       "id": 103270
      },
      "home": {
-      "name": "Gatineau Vortex - Panthères",
-      "id": 103961
+      "name": "CORA U12C CAREY",
+      "id": 102984
      },
      "score": null
     },
     {
      "num": 66,
-     "gameId": 437372,
+     "gameId": 438032,
      "division": "Fém U12-Atome B",
      "date": "2027-01-15",
      "time": "14:25",
      "arena": "Beaconsfield",
      "away": {
-      "name": "WORA U12B Gorham Cole",
-      "id": 104602
+      "name": "4 Cités",
+      "id": 102772
      },
      "home": {
-      "name": "BKRA Flames",
-      "id": 102165
+      "name": "WORA U12B Gorham Cole",
+      "id": 104602
      },
      "score": null
     },
     {
      "num": 67,
-     "gameId": 437305,
+     "gameId": 437975,
      "division": "Fém U12-Atome A",
      "date": "2027-01-15",
      "time": "14:25",
@@ -4508,7 +4508,7 @@
     },
     {
      "num": 70,
-     "gameId": 437349,
+     "gameId": 437997,
      "division": "Fém U19-Cadette A",
      "date": "2027-01-15",
      "time": "16:05",
@@ -4525,7 +4525,7 @@
     },
     {
      "num": 71,
-     "gameId": 437306,
+     "gameId": 437976,
      "division": "Fém U12-Atome A",
      "date": "2027-01-15",
      "time": "16:05",
@@ -4542,7 +4542,7 @@
     },
     {
      "num": 72,
-     "gameId": 437319,
+     "gameId": 437989,
      "division": "Mix U10-Novice C",
      "date": "2027-01-15",
      "time": "17:05",
@@ -4559,31 +4559,48 @@
     },
     {
      "num": 73,
-     "gameId": 437362,
-     "division": "Fém U12-Atome C",
+     "gameId": 438033,
+     "division": "Fém U12-Atome B",
      "date": "2027-01-15",
      "time": "17:05",
      "arena": "Kirkland",
      "away": {
-      "name": "Arnprior Devils U12C Edwards",
-      "id": 102872
+      "name": "BKRA Flames",
+      "id": 102165
      },
      "home": {
-      "name": "Phénix",
-      "id": 103491
+      "name": "Kingston Panthers",
+      "id": 105806
      },
      "score": null
     },
     {
      "num": 74,
-     "gameId": 437363,
-     "division": "Fém U12-Atome C",
+     "gameId": 438034,
+     "division": "Fém U12-Atome B",
      "date": "2027-01-15",
      "time": "18:00",
      "arena": "Beaconsfield",
      "away": {
-      "name": "CORA U12C CAREY",
-      "id": 102984
+      "name": "FALCONS-Hariski",
+      "id": 105767
+     },
+     "home": {
+      "name": "Phénix",
+      "id": 103589
+     },
+     "score": null
+    },
+    {
+     "num": 75,
+     "gameId": 438042,
+     "division": "Fém U12-Atome C",
+     "date": "2027-01-15",
+     "time": "18:00",
+     "arena": "Kirkland",
+     "away": {
+      "name": "Arnprior Devils U12C Edwards",
+      "id": 102872
      },
      "home": {
       "name": "Gatineau Vortex - Panthères",
@@ -4592,25 +4609,8 @@
      "score": null
     },
     {
-     "num": 75,
-     "gameId": 437355,
-     "division": "Fém U14-Benjamine A",
-     "date": "2027-01-15",
-     "time": "18:00",
-     "arena": "Kirkland",
-     "away": {
-      "name": "CRTR",
-      "id": 105726
-     },
-     "home": {
-      "name": "Faucons LSH",
-      "id": 103855
-     },
-     "score": null
-    },
-    {
      "num": 76,
-     "gameId": 437381,
+     "gameId": 438051,
      "division": "Fém U14-Benjamine B",
      "date": "2027-01-15",
      "time": "18:55",
@@ -4627,24 +4627,24 @@
     },
     {
      "num": 77,
-     "gameId": 437341,
-     "division": "Fém U14-Benjamine C",
+     "gameId": 438025,
+     "division": "Fém U14-Benjamine A",
      "date": "2027-01-15",
-     "time": "19:00",
+     "time": "18:55",
      "arena": "Kirkland",
      "away": {
-      "name": "GCRA Devils U14 D'Aoust",
-      "id": 103380
+      "name": "CRTR",
+      "id": 105726
      },
      "home": {
-      "name": "Tornades Des Moulins",
-      "id": 105765
+      "name": "Faucons LSH",
+      "id": 103855
      },
      "score": null
     },
     {
      "num": 78,
-     "gameId": 437342,
+     "gameId": 438017,
      "division": "Fém U14-Benjamine C",
      "date": "2027-01-15",
      "time": "19:50",
@@ -4661,24 +4661,24 @@
     },
     {
      "num": 79,
-     "gameId": 437329,
-     "division": "Fém +21-Intermediarie B",
+     "gameId": 438018,
+     "division": "Fém U14-Benjamine C",
      "date": "2027-01-15",
      "time": "19:55",
      "arena": "Kirkland",
      "away": {
-      "name": "PCRA Power (Windmills)",
-      "id": 103594
+      "name": "GCRA Devils U14 D'Aoust",
+      "id": 103380
      },
      "home": {
-      "name": "MER 2",
-      "id": 101714
+      "name": "Tornades Des Moulins",
+      "id": 105765
      },
      "score": null
     },
     {
      "num": 80,
-     "gameId": 437350,
+     "gameId": 437998,
      "division": "Fém U19-Cadette A",
      "date": "2027-01-15",
      "time": "20:45",
@@ -4695,11 +4695,28 @@
     },
     {
      "num": 81,
-     "gameId": 437330,
+     "gameId": 438006,
      "division": "Fém +21-Intermediarie B",
      "date": "2027-01-15",
      "time": "20:50",
      "arena": "Kirkland",
+     "away": {
+      "name": "PCRA Power (Windmills)",
+      "id": 103594
+     },
+     "home": {
+      "name": "Ste-Julie Avalanches",
+      "id": 103771
+     },
+     "score": null
+    },
+    {
+     "num": 82,
+     "gameId": 438007,
+     "division": "Fém +21-Intermediarie B",
+     "date": "2027-01-15",
+     "time": "21:45",
+     "arena": "Beaconsfield",
      "away": {
       "name": "MER-1",
       "id": 101684
@@ -4711,59 +4728,42 @@
      "score": null
     },
     {
-     "num": 82,
-     "gameId": 437331,
-     "division": "Fém +21-Intermediarie B",
-     "date": "2027-01-15",
-     "time": "21:45",
-     "arena": "Beaconsfield",
-     "away": {
-      "name": "BKRA Flames Colella",
-      "id": 103793
-     },
-     "home": {
-      "name": "Tornades Des Moulins 1",
-      "id": 103678
-     },
-     "score": null
-    },
-    {
      "num": 84,
-     "gameId": 437320,
-     "division": "Mix U10-Novice C",
+     "gameId": 438043,
+     "division": "Fém U12-Atome C",
      "date": "2027-01-16",
      "time": "07:15",
      "arena": "Beaconsfield",
      "away": {
-      "name": "CORA FUN3 Docking",
-      "id": 102488
+      "name": "Arnprior Devils U12C Edwards",
+      "id": 102872
      },
      "home": {
-      "name": "BKRA Flames Red",
-      "id": 102443
+      "name": "Phénix",
+      "id": 103491
      },
      "score": null
     },
     {
      "num": 85,
-     "gameId": 437364,
+     "gameId": 438044,
      "division": "Fém U12-Atome C",
      "date": "2027-01-16",
      "time": "07:15",
      "arena": "Kirkland",
      "away": {
-      "name": "Phénix",
-      "id": 103491
-     },
-     "home": {
       "name": "CORA U12C CAREY",
       "id": 102984
+     },
+     "home": {
+      "name": "Gatineau Vortex - Panthères",
+      "id": 103961
      },
      "score": null
     },
     {
      "num": 86,
-     "gameId": 437382,
+     "gameId": 438052,
      "division": "Fém U14-Benjamine B",
      "date": "2027-01-16",
      "time": "08:10",
@@ -4780,31 +4780,31 @@
     },
     {
      "num": 87,
-     "gameId": 437365,
-     "division": "Fém U12-Atome C",
+     "gameId": 437977,
+     "division": "Fém U12-Atome A",
      "date": "2027-01-16",
      "time": "08:10",
      "arena": "Kirkland",
      "away": {
-      "name": "Gatineau Vortex - Panthères",
-      "id": 103961
+      "name": "Ste-Julie Avalanches",
+      "id": 103339
      },
      "home": {
-      "name": "Arnprior Devils U12C Edwards",
-      "id": 102872
+      "name": "CORA U12A Ice",
+      "id": 103320
      },
      "score": null
     },
     {
      "num": 88,
-     "gameId": 437373,
+     "gameId": 438035,
      "division": "Fém U12-Atome B",
      "date": "2027-01-16",
      "time": "09:05",
      "arena": "Beaconsfield",
      "away": {
-      "name": "BKRA Flames",
-      "id": 102165
+      "name": "WORA U12B Gorham Cole",
+      "id": 104602
      },
      "home": {
       "name": "FALCONS-Hariski",
@@ -4814,24 +4814,24 @@
     },
     {
      "num": 89,
-     "gameId": 437374,
+     "gameId": 438036,
      "division": "Fém U12-Atome B",
      "date": "2027-01-16",
-     "time": "09:05",
+     "time": "09:10",
      "arena": "Kirkland",
      "away": {
-      "name": "4 Cités",
-      "id": 102772
+      "name": "Kingston Panthers",
+      "id": 105806
      },
      "home": {
-      "name": "WORA U12B Gorham Cole",
-      "id": 104602
+      "name": "4 Cités",
+      "id": 102772
      },
      "score": null
     },
     {
      "num": 90,
-     "gameId": 437383,
+     "gameId": 438053,
      "division": "Fém U14-Benjamine B",
      "date": "2027-01-16",
      "time": "10:00",
@@ -4848,10 +4848,10 @@
     },
     {
      "num": 91,
-     "gameId": 437343,
+     "gameId": 438019,
      "division": "Fém U14-Benjamine C",
      "date": "2027-01-16",
-     "time": "10:00",
+     "time": "10:05",
      "arena": "Kirkland",
      "away": {
       "name": "Nepean Ravens U14C",
@@ -4865,7 +4865,7 @@
     },
     {
      "num": 92,
-     "gameId": 437314,
+     "gameId": 437984,
      "division": "Mix U10-Novice B",
      "date": "2027-01-16",
      "time": "10:55",
@@ -4882,41 +4882,41 @@
     },
     {
      "num": 93,
-     "gameId": 437307,
-     "division": "Fém U12-Atome A",
+     "gameId": 437990,
+     "division": "Mix U10-Novice C",
      "date": "2027-01-16",
-     "time": "10:55",
+     "time": "11:00",
      "arena": "Kirkland",
      "away": {
-      "name": "Ste-Julie Avalanches",
-      "id": 103339
+      "name": "PCRA Power",
+      "id": 103502
      },
      "home": {
-      "name": "Nepean Ravens",
-      "id": 105723
+      "name": "Arnprior Devils Fun3 Zoobkoff",
+      "id": 103040
      },
      "score": null
     },
     {
      "num": 94,
-     "gameId": 437366,
-     "division": "Fém U12-Atome C",
+     "gameId": 438037,
+     "division": "Fém U12-Atome B",
      "date": "2027-01-16",
      "time": "11:50",
      "arena": "Beaconsfield",
      "away": {
-      "name": "BKRA Flames",
-      "id": 103270
+      "name": "Phénix",
+      "id": 103589
      },
      "home": {
-      "name": "Kingston Panthers",
-      "id": 105806
+      "name": "PCRA Power",
+      "id": 103014
      },
      "score": null
     },
     {
      "num": 95,
-     "gameId": 437344,
+     "gameId": 438020,
      "division": "Fém U14-Benjamine C",
      "date": "2027-01-16",
      "time": "11:55",
@@ -4933,24 +4933,24 @@
     },
     {
      "num": 96,
-     "gameId": 437332,
+     "gameId": 438008,
      "division": "Fém +21-Intermediarie B",
      "date": "2027-01-16",
      "time": "12:00",
      "arena": "Westwood",
      "away": {
-      "name": "Tornades Des Moulins 1",
-      "id": 103678
+      "name": "PCRA Power (Windmills)",
+      "id": 103594
      },
      "home": {
-      "name": "Ste-Julie Avalanches",
-      "id": 103771
+      "name": "MER 2",
+      "id": 101714
      },
      "score": null
     },
     {
      "num": 97,
-     "gameId": 437384,
+     "gameId": 438054,
      "division": "Fém U14-Benjamine B",
      "date": "2027-01-16",
      "time": "12:45",
@@ -4967,24 +4967,24 @@
     },
     {
      "num": 98,
-     "gameId": 437321,
-     "division": "Mix U10-Novice C",
+     "gameId": 437978,
+     "division": "Fém U12-Atome A",
      "date": "2027-01-16",
      "time": "12:50",
      "arena": "Kirkland",
      "away": {
-      "name": "PCRA Power",
-      "id": 103502
+      "name": "BKRA Flames",
+      "id": 101493
      },
      "home": {
-      "name": "Arnprior Devils Fun3 Zoobkoff",
-      "id": 103040
+      "name": "CORA U12A Ice",
+      "id": 103320
      },
      "score": null
     },
     {
      "num": 99,
-     "gameId": 437315,
+     "gameId": 437985,
      "division": "Mix U10-Novice B",
      "date": "2027-01-16",
      "time": "13:40",
@@ -5001,10 +5001,10 @@
     },
     {
      "num": 100,
-     "gameId": 437333,
+     "gameId": 438009,
      "division": "Fém +21-Intermediarie B",
      "date": "2027-01-16",
-     "time": "13:45",
+     "time": "13:50",
      "arena": "Kirkland",
      "away": {
       "name": "GAARA Diablos",
@@ -5018,7 +5018,7 @@
     },
     {
      "num": 101,
-     "gameId": 437322,
+     "gameId": 437991,
      "division": "Mix U10-Novice C",
      "date": "2027-01-16",
      "time": "14:35",
@@ -5035,92 +5035,92 @@
     },
     {
      "num": 102,
-     "gameId": 437308,
-     "division": "Fém U12-Atome A",
+     "gameId": 437992,
+     "division": "Mix U10-Novice C",
      "date": "2027-01-16",
-     "time": "14:40",
+     "time": "14:45",
      "arena": "Kirkland",
      "away": {
-      "name": "BKRA Flames",
-      "id": 101493
+      "name": "CORA FUN3 Docking",
+      "id": 102488
      },
      "home": {
-      "name": "CORA U12A Ice",
-      "id": 103320
+      "name": "BKRA Flames Red",
+      "id": 102443
      },
      "score": null
     },
     {
      "num": 105,
-     "gameId": 437375,
-     "division": "Fém U12-Atome B",
+     "gameId": 438045,
+     "division": "Fém U12-Atome C",
      "date": "2027-01-16",
      "time": "16:25",
      "arena": "Beaconsfield",
      "away": {
-      "name": "PCRA Power",
-      "id": 103014
+      "name": "4 Cités",
+      "id": 104600
      },
      "home": {
-      "name": "WORA U12B Gorham Cole",
-      "id": 104602
+      "name": "CORA U12C CAREY",
+      "id": 102984
      },
      "score": null
     },
     {
      "num": 106,
-     "gameId": 437376,
-     "division": "Fém U12-Atome B",
+     "gameId": 438046,
+     "division": "Fém U12-Atome C",
      "date": "2027-01-16",
      "time": "16:35",
      "arena": "Kirkland",
      "away": {
-      "name": "FALCONS-Hariski",
-      "id": 105767
+      "name": "BKRA Flames",
+      "id": 103270
      },
      "home": {
-      "name": "Phénix",
-      "id": 103589
+      "name": "Arnprior Devils U12C Edwards",
+      "id": 102872
      },
      "score": null
     },
     {
      "num": 107,
-     "gameId": 437367,
-     "division": "Fém U12-Atome C",
+     "gameId": 438038,
+     "division": "Fém U12-Atome B",
      "date": "2027-01-16",
      "time": "17:20",
      "arena": "Beaconsfield",
      "away": {
-      "name": "Kingston Panthers",
-      "id": 105806
+      "name": "WORA U12B Gorham Cole",
+      "id": 104602
      },
      "home": {
-      "name": "4 Cités",
-      "id": 104600
+      "name": "BKRA Flames",
+      "id": 102165
      },
      "score": null
     },
     {
      "num": 108,
-     "gameId": 437309,
+     "gameId": 437979,
      "division": "Fém U12-Atome A",
      "date": "2027-01-16",
      "time": "17:30",
      "arena": "Kirkland",
      "away": {
-      "name": "Nepean Ravens",
-      "id": 105723
+      "name": "Ste-Julie Avalanches",
+      "id": 103339
      },
      "home": {
-      "name": "Blainville Mustangs",
-      "id": 105073
+      "name": "Nepean Ravens",
+      "id": 105723
      },
      "score": null
     },
     {
      "num": 109,
-     "gameId": 437356,
+     "gameId": 438026,
      "division": "Fém U14-Benjamine A",
      "date": "2027-01-16",
      "time": "18:15",
@@ -5137,7 +5137,7 @@
     },
     {
      "num": 110,
-     "gameId": 437345,
+     "gameId": 438021,
      "division": "Fém U14-Benjamine C",
      "date": "2027-01-16",
      "time": "18:30",
@@ -5154,7 +5154,7 @@
     },
     {
      "num": 111,
-     "gameId": 437357,
+     "gameId": 438027,
      "division": "Fém U14-Benjamine A",
      "date": "2027-01-16",
      "time": "19:15",
@@ -5171,7 +5171,7 @@
     },
     {
      "num": 112,
-     "gameId": 437346,
+     "gameId": 438022,
      "division": "Fém U14-Benjamine C",
      "date": "2027-01-16",
      "time": "19:25",
@@ -5188,7 +5188,7 @@
     },
     {
      "num": 113,
-     "gameId": 437351,
+     "gameId": 437999,
      "division": "Fém U19-Cadette A",
      "date": "2027-01-16",
      "time": "20:15",
@@ -5205,7 +5205,7 @@
     },
     {
      "num": 114,
-     "gameId": 437352,
+     "gameId": 438000,
      "division": "Fém U19-Cadette A",
      "date": "2027-01-16",
      "time": "20:20",
@@ -5222,7 +5222,7 @@
     },
     {
      "num": 115,
-     "gameId": 437334,
+     "gameId": 438010,
      "division": "Fém +21-Intermediarie B",
      "date": "2027-01-16",
      "time": "21:15",
@@ -5232,14 +5232,14 @@
       "id": 101684
      },
      "home": {
-      "name": "PCRA Power (Windmills)",
-      "id": 103594
+      "name": "Tornades Des Moulins 1",
+      "id": 103678
      },
      "score": null
     },
     {
      "num": 116,
-     "gameId": 437335,
+     "gameId": 438011,
      "division": "Fém +21-Intermediarie B",
      "date": "2027-01-16",
      "time": "21:20",
@@ -5256,7 +5256,7 @@
     },
     {
      "num": 117,
-     "gameId": 437323,
+     "gameId": 437993,
      "division": "Mix U10-Novice C",
      "date": "2027-01-17",
      "time": "08:00",
@@ -5273,7 +5273,7 @@
     },
     {
      "num": 118,
-     "gameId": 437324,
+     "gameId": 437994,
      "division": "Mix U10-Novice C",
      "date": "2027-01-17",
      "time": "08:00",
@@ -5290,7 +5290,7 @@
     },
     {
      "num": 119,
-     "gameId": 437316,
+     "gameId": 437986,
      "division": "Mix U10-Novice B",
      "date": "2027-01-17",
      "time": "08:55",
@@ -5307,42 +5307,42 @@
     },
     {
      "num": 120,
-     "gameId": 437310,
+     "gameId": 437980,
      "division": "Fém U12-Atome A",
      "date": "2027-01-17",
      "time": "08:55",
      "arena": "Kirkland",
      "away": {
-      "name": "Ste-Julie Avalanches",
-      "id": 103339
+      "name": "Nepean Ravens",
+      "id": 105723
      },
      "home": {
-      "name": "CORA U12A Ice",
-      "id": 103320
+      "name": "Blainville Mustangs",
+      "id": 105073
      },
      "score": null
     },
     {
      "num": 121,
-     "gameId": 437279,
+     "gameId": 437969,
      "division": "Fém U12-Atome B",
      "date": "2027-01-17",
      "time": "09:50",
      "arena": "Beaconsfield",
      "away": {
-      "name": "Demi-finale Groupe A Pos. 3",
+      "name": "Demi-finale Groupe A Pos. 4",
       "id": null
      },
      "home": {
-      "name": "Demi-finale Groupe A Pos. 2",
+      "name": "Demi-finale Groupe A Pos. 1",
       "id": null
      },
      "score": null
     },
     {
      "num": 122,
-     "gameId": 437282,
-     "division": "Fém U12-Atome C",
+     "gameId": 437970,
+     "division": "Fém U12-Atome B",
      "date": "2027-01-17",
      "time": "09:55",
      "arena": "Kirkland",
@@ -5378,7 +5378,7 @@
      "gameId": 437285,
      "division": "Fém U14-Benjamine A",
      "date": "2027-01-17",
-     "time": "10:50",
+     "time": "10:55",
      "arena": "Kirkland",
      "away": {
       "name": "Demi-finale Groupe A Pos. 3",
@@ -5392,28 +5392,11 @@
     },
     {
      "num": 125,
-     "gameId": 437289,
+     "gameId": 438057,
      "division": "Fém U14-Benjamine C",
      "date": "2027-01-17",
      "time": "11:50",
      "arena": "Beaconsfield",
-     "away": {
-      "name": "Demi-finale Groupe A Pos. 3",
-      "id": null
-     },
-     "home": {
-      "name": "Demi-finale Groupe A Pos. 2",
-      "id": null
-     },
-     "score": null
-    },
-    {
-     "num": 126,
-     "gameId": 437292,
-     "division": "Fém U19-Cadette A",
-     "date": "2027-01-17",
-     "time": "11:55",
-     "arena": "Kirkland",
      "away": {
       "name": "Demi-finale Groupe A Pos. 4",
       "id": null
@@ -5425,7 +5408,24 @@
      "score": null
     },
     {
-     "num": 127,
+     "num": 126,
+     "gameId": 438058,
+     "division": "Fém U14-Benjamine C",
+     "date": "2027-01-17",
+     "time": "11:55",
+     "arena": "Kirkland",
+     "away": {
+      "name": "Demi-finale Groupe A Pos. 3",
+      "id": null
+     },
+     "home": {
+      "name": "Demi-finale Groupe A Pos. 2",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 128,
      "gameId": 437293,
      "division": "Fém U19-Cadette A",
      "date": "2027-01-17",
@@ -5442,11 +5442,45 @@
      "score": null
     },
     {
-     "num": 128,
-     "gameId": 437386,
-     "division": "Fém +21-Intermediarie B",
+     "num": 127,
+     "gameId": 437292,
+     "division": "Fém U19-Cadette A",
      "date": "2027-01-17",
      "time": "12:55",
+     "arena": "Kirkland",
+     "away": {
+      "name": "Demi-finale Groupe A Pos. 4",
+      "id": null
+     },
+     "home": {
+      "name": "Demi-finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 129,
+     "gameId": 438060,
+     "division": "Fém +21-Intermediarie B",
+     "date": "2027-01-17",
+     "time": "13:50",
+     "arena": "Beaconsfield",
+     "away": {
+      "name": "Demi-finale Groupe A Pos. 4",
+      "id": null
+     },
+     "home": {
+      "name": "Demi-finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 130,
+     "gameId": 438061,
+     "division": "Fém +21-Intermediarie B",
+     "date": "2027-01-17",
+     "time": "13:55",
      "arena": "Kirkland",
      "away": {
       "name": "Demi-finale Groupe A Pos. 3",
@@ -5459,48 +5493,14 @@
      "score": null
     },
     {
-     "num": 129,
-     "gameId": 437298,
-     "division": "Mix U10-Novice B",
-     "date": "2027-01-17",
-     "time": "13:50",
-     "arena": "Beaconsfield",
-     "away": {
-      "name": "Finale Groupe A Pos. 2",
-      "id": null
-     },
-     "home": {
-      "name": "Finale Groupe A Pos. 1",
-      "id": null
-     },
-     "score": null
-    },
-    {
-     "num": 130,
+     "num": 131,
      "gameId": 437300,
      "division": "Mix U10-Novice C",
      "date": "2027-01-17",
-     "time": "13:55",
-     "arena": "Kirkland",
-     "away": {
-      "name": "Finale Groupe A Pos. 2",
-      "id": null
-     },
-     "home": {
-      "name": "Finale Groupe A Pos. 1",
-      "id": null
-     },
-     "score": null
-    },
-    {
-     "num": 131,
-     "gameId": 437280,
-     "division": "Fém U12-Atome B",
-     "date": "2027-01-17",
-     "time": "15:00",
+     "time": "14:50",
      "arena": "Beaconsfield",
      "away": {
-      "name": "Finale Gagnant match 121",
+      "name": "Finale Groupe A Pos. 2",
       "id": null
      },
      "home": {
@@ -5511,10 +5511,10 @@
     },
     {
      "num": 132,
-     "gameId": 437277,
-     "division": "Fém U12-Atome A",
+     "gameId": 437298,
+     "division": "Mix U10-Novice B",
      "date": "2027-01-17",
-     "time": "15:05",
+     "time": "14:55",
      "arena": "Kirkland",
      "away": {
       "name": "Finale Groupe A Pos. 2",
@@ -5528,44 +5528,10 @@
     },
     {
      "num": 133,
-     "gameId": 437283,
+     "gameId": 438056,
      "division": "Fém U12-Atome C",
      "date": "2027-01-17",
-     "time": "16:10",
-     "arena": "Beaconsfield",
-     "away": {
-      "name": "Finale Gagnant match 122",
-      "id": null
-     },
-     "home": {
-      "name": "Finale Groupe A Pos. 1",
-      "id": null
-     },
-     "score": null
-    },
-    {
-     "num": 134,
-     "gameId": 437286,
-     "division": "Fém U14-Benjamine A",
-     "date": "2027-01-17",
-     "time": "16:15",
-     "arena": "Kirkland",
-     "away": {
-      "name": "Finale Gagnant match 124",
-      "id": null
-     },
-     "home": {
-      "name": "Finale Gagnant match 123",
-      "id": null
-     },
-     "score": null
-    },
-    {
-     "num": 135,
-     "gameId": 437287,
-     "division": "Fém U14-Benjamine B",
-     "date": "2027-01-17",
-     "time": "17:20",
+     "time": "16:00",
      "arena": "Beaconsfield",
      "away": {
       "name": "Finale Groupe A Pos. 2",
@@ -5578,14 +5544,48 @@
      "score": null
     },
     {
-     "num": 136,
-     "gameId": 437290,
-     "division": "Fém U14-Benjamine C",
+     "num": 134,
+     "gameId": 437277,
+     "division": "Fém U12-Atome A",
      "date": "2027-01-17",
-     "time": "17:25",
+     "time": "16:05",
      "arena": "Kirkland",
      "away": {
-      "name": "Finale Gagnant match 125",
+      "name": "Finale Groupe A Pos. 2",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Groupe A Pos. 1",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 135,
+     "gameId": 437971,
+     "division": "Fém U12-Atome B",
+     "date": "2027-01-17",
+     "time": "17:10",
+     "arena": "Beaconsfield",
+     "away": {
+      "name": "Finale Gagnant match 122",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Gagnant match 121",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 136,
+     "gameId": 437287,
+     "division": "Fém U14-Benjamine B",
+     "date": "2027-01-17",
+     "time": "17:15",
+     "arena": "Kirkland",
+     "away": {
+      "name": "Finale Groupe A Pos. 2",
       "id": null
      },
      "home": {
@@ -5596,34 +5596,68 @@
     },
     {
      "num": 137,
-     "gameId": 437294,
-     "division": "Fém U19-Cadette A",
+     "gameId": 438059,
+     "division": "Fém U14-Benjamine C",
      "date": "2027-01-17",
-     "time": "18:30",
+     "time": "18:20",
      "arena": "Beaconsfield",
      "away": {
-      "name": "Finale Gagnant match 127",
+      "name": "Finale Gagnant match 126",
       "id": null
      },
      "home": {
-      "name": "Finale Gagnant match 126",
+      "name": "Finale Gagnant match 125",
       "id": null
      },
      "score": null
     },
     {
      "num": 138,
-     "gameId": 437387,
-     "division": "Fém +21-Intermediarie B",
+     "gameId": 437286,
+     "division": "Fém U14-Benjamine A",
      "date": "2027-01-17",
-     "time": "18:35",
+     "time": "18:25",
      "arena": "Kirkland",
+     "away": {
+      "name": "Finale Gagnant match 124",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Gagnant match 123",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 139,
+     "gameId": 437294,
+     "division": "Fém U19-Cadette A",
+     "date": "2027-01-17",
+     "time": "19:30",
+     "arena": "Beaconsfield",
      "away": {
       "name": "Finale Gagnant match 128",
       "id": null
      },
      "home": {
-      "name": "Finale Groupe A Pos. 1",
+      "name": "Finale Gagnant match 127",
+      "id": null
+     },
+     "score": null
+    },
+    {
+     "num": 140,
+     "gameId": 438062,
+     "division": "Fém +21-Intermediarie B",
+     "date": "2027-01-17",
+     "time": "19:35",
+     "arena": "Kirkland",
+     "away": {
+      "name": "Finale Gagnant match 130",
+      "id": null
+     },
+     "home": {
+      "name": "Finale Gagnant match 129",
       "id": null
      },
      "score": null
