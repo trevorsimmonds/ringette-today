@@ -1,7 +1,7 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-26T20:23:13.517Z",
- "today": "2026-12-26",
+ "updatedAt": "2026-12-29T04:53:20.287Z",
+ "today": "2026-12-28",
  "tournaments": [
   {
    "id": 23692,
@@ -4939,12 +4939,12 @@
      "time": "12:00",
      "arena": "Westwood",
      "away": {
-      "name": "PCRA Power (Windmills)",
-      "id": 103594
+      "name": "MER-1",
+      "id": 101684
      },
      "home": {
-      "name": "MER 2",
-      "id": 101714
+      "name": "PCRA Power (Windmills)",
+      "id": 103594
      },
      "score": null
     },
@@ -5228,8 +5228,8 @@
      "time": "21:15",
      "arena": "Beaconsfield",
      "away": {
-      "name": "MER-1",
-      "id": 101684
+      "name": "MER 2",
+      "id": 101714
      },
      "home": {
       "name": "Tornades Des Moulins 1",
