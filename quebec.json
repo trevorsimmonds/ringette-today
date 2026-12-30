@@ -1,6 +1,6 @@
 {
  "source": "https://membres.ringuette-quebec.qc.ca/cedules_liste_web.asp",
- "updatedAt": "2026-12-23T19:04:47.170Z",
+ "updatedAt": "2026-12-30T23:42:37.274Z",
  "leagues": [
   {
    "id": 104,
@@ -1334,7 +1334,11 @@
    "arena": "Sportsplex 2 - Nepean",
    "home": "Nepean",
    "away": "West Ottawa",
-   "detailId": 23427
+   "detailId": 23427,
+   "score": {
+    "away": 4,
+    "home": 5
+   }
   },
   {
    "num": 1056,
