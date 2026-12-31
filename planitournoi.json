@@ -1,7 +1,7 @@
 {
  "source": "https://www.planitournoi.com/search.php?byPage=100&lang=fr&sport_link=ringuette",
- "updatedAt": "2026-12-29T04:53:20.287Z",
- "today": "2026-12-28",
+ "updatedAt": "2026-12-31T07:13:11.739Z",
+ "today": "2026-12-31",
  "tournaments": [
   {
    "id": 23692,
@@ -4031,23 +4031,6 @@
      "score": null
     },
     {
-     "num": 18,
-     "gameId": 438002,
-     "division": "Fém +21-Intermediarie B",
-     "date": "2027-01-12",
-     "time": "20:45",
-     "arena": "Beaconsfield",
-     "away": {
-      "name": "Tornades Des Moulins 1",
-      "id": 103678
-     },
-     "home": {
-      "name": "MER-1",
-      "id": 101684
-     },
-     "score": null
-    },
-    {
      "num": 23,
      "gameId": 437973,
      "division": "Fém U12-Atome A",
@@ -4185,18 +4168,18 @@
     },
     {
      "num": 35,
-     "gameId": 438004,
+     "gameId": 438002,
      "division": "Fém +21-Intermediarie B",
      "date": "2027-01-14",
      "time": "19:50",
      "arena": "Kirkland",
      "away": {
-      "name": "BKRA Flames Colella",
-      "id": 103793
-     },
-     "home": {
       "name": "Tornades Des Moulins 1",
       "id": 103678
+     },
+     "home": {
+      "name": "MER-1",
+      "id": 101684
      },
      "score": null
     },
@@ -4728,6 +4711,23 @@
      "score": null
     },
     {
+     "num": 83,
+     "gameId": 438004,
+     "division": "Fém +21-Intermediarie B",
+     "date": "2027-01-15",
+     "time": "21:45",
+     "arena": "Kirkland",
+     "away": {
+      "name": "BKRA Flames Colella",
+      "id": 103793
+     },
+     "home": {
+      "name": "Tornades Des Moulins 1",
+      "id": 103678
+     },
+     "score": null
+    },
+    {
      "num": 84,
      "gameId": 438043,
      "division": "Fém U12-Atome C",
@@ -5103,18 +5103,18 @@
     },
     {
      "num": 108,
-     "gameId": 437979,
+     "gameId": 437980,
      "division": "Fém U12-Atome A",
      "date": "2027-01-16",
      "time": "17:30",
      "arena": "Kirkland",
      "away": {
-      "name": "Ste-Julie Avalanches",
-      "id": 103339
-     },
-     "home": {
       "name": "Nepean Ravens",
       "id": 105723
+     },
+     "home": {
+      "name": "Blainville Mustangs",
+      "id": 105073
      },
      "score": null
     },
@@ -5307,18 +5307,18 @@
     },
     {
      "num": 120,
-     "gameId": 437980,
+     "gameId": 437979,
      "division": "Fém U12-Atome A",
      "date": "2027-01-17",
      "time": "08:55",
      "arena": "Kirkland",
      "away": {
-      "name": "Nepean Ravens",
-      "id": 105723
+      "name": "Ste-Julie Avalanches",
+      "id": 103339
      },
      "home": {
-      "name": "Blainville Mustangs",
-      "id": 105073
+      "name": "Nepean Ravens",
+      "id": 105723
      },
      "score": null
     },
