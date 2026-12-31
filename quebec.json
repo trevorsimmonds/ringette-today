@@ -1,6 +1,6 @@
 {
  "source": "https://membres.ringuette-quebec.qc.ca/cedules_liste_web.asp",
- "updatedAt": "2026-12-30T23:42:37.274Z",
+ "updatedAt": "2026-12-31T17:17:39.325Z",
  "leagues": [
   {
    "id": 104,
@@ -960,7 +960,11 @@
    "arena": "Ray Friel 1 - Ottawa",
    "home": "Eastern surge",
    "away": "Eastern rush",
-   "detailId": 23329
+   "detailId": 23329,
+   "score": {
+    "away": 4,
+    "home": 8
+   }
   },
   {
    "num": 1041,
@@ -1432,7 +1436,11 @@
    "arena": "Cardelrec A - West Ottawa",
    "home": "Eastern surge",
    "away": "Laurentides",
-   "detailId": 23344
+   "detailId": 23344,
+   "score": {
+    "away": 1,
+    "home": 9
+   }
   },
   {
    "num": 1060,
