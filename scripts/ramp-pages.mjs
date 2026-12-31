@@ -8,9 +8,20 @@ export const decodeEntities = (s) => String(s).replace(/&(#x[0-9a-f]+|#\d+|\w+);
 
 // Playoff placeholders: "1st Place U14AA", "Winner Semi 1 U19B", "BLUE SEMI WINNER",
 // "Quarter Final U10 - Div. C 1st", "U12B Final", "U19B: 1st Ranked Team" (Burlington), plain "Home"/"Away" (Sudbury), or no name at all.
+// RAMP shorthand for playoff placeholders: "WSF" = winner of a semi-final,
+// "LSF" = loser, "WQF" = winner of a quarter-final (Whitby and Cambridge 2027
+// put "WSF" on both sides of the final). Spelled out, so the app reads them
+// like "Winner Semi 1": "WSF" → "Winner Semi-Final", "WSF2" → "Winner Semi-Final 2".
+export const slotLabel = (name) => {
+  const n = String(name ?? '').trim();
+  const m = /^([WL])\.?\s*([SQ])\.?\s*F\.?\s*(\d*)$/i.exec(n);
+  if (!m) return n;
+  return `${m[1].toUpperCase() === 'W' ? 'Winner' : 'Loser'} ${m[2].toUpperCase() === 'S' ? 'Semi-Final' : 'Quarter-Final'}${m[3] ? ` ${m[3]}` : ''}`;
+};
+
 export const isSlot = (name) => {
   const n = String(name ?? '').trim();
-  return !n || /^(home|away)$/i.test(n)
+  return !n || /^(home|away)$/i.test(n) || slotLabel(n) !== n
     || /^(\d+\s*(st|nd|rd|th)\b|winner|loser|tbd|tba|to be determined|semi|final|pool|group|quarter)/i.test(n)
     || /\b(semi|winner|loser|quarter final|\d+(st|nd|rd|th) (place|ranked))\b|\bfinal$/i.test(n);
 };

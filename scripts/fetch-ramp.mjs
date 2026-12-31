@@ -23,9 +23,9 @@
 // Needs Node 18+ (built-in fetch). No packages.
 import { readFile, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
-import { decodeEntities, isSlot, parseLiveScore, parseGameTeams, isFinalPage } from './ramp-pages.mjs';
+import { decodeEntities, isSlot, slotLabel, parseLiveScore, parseGameTeams, isFinalPage } from './ramp-pages.mjs';
 
-export { decodeEntities, isSlot, parseLiveScore, parseGameTeams, isFinalPage };
+export { decodeEntities, isSlot, slotLabel, parseLiveScore, parseGameTeams, isFinalPage };
 
 const HEADERS = { 'User-Agent': 'RingetteToday schedule reader (github.com/trevorsimmonds/ringette-today)' };
 const LOOKAHEAD_DAYS = 31;   // tournaments starting within this many days…
@@ -130,7 +130,7 @@ function toGame(ev) {
     date: start.date, time: start.time,
     endDate: end && end.time ? end.date : null, endTime: end && end.time ? end.time : null,
     arena, division,
-    home: matchup.slice(0, vs).trim(), away: matchup.slice(vs + 4).trim(),
+    home: slotLabel(matchup.slice(0, vs)), away: slotLabel(matchup.slice(vs + 4)),  // "WSF" → "Winner Semi-Final"
     score, notes: notes.join(' · '),
     cancelled: /cancel/i.test(`${summary} ${notes.join(' ')}`),
     tournament,

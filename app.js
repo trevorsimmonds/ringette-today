@@ -339,7 +339,7 @@
     [/^(west ottawa( wild)?|wora)$/, 'west ottawa'],  // WORA: West Ottawa Ringette Association
     [/^nepean( ravens)?$/, 'nepean'],
     [/^ottawa( ice)?$/, 'ottawa ice'],
-    [/^(cora( city of ottawa)?|city of ottawa)( ice)?$/, 'ottawa ice'],  // City of Ottawa Ringette Association
+    [/^(cora( city of ottawa)?|city of ottawa)( ice| ringette association)?$/, 'ottawa ice'],  // City of Ottawa Ringette Association (spelled out at Pierrefonds 2027)
     [/^eastern( ontario)? rush$/, 'eastern rush'],
     [/^eastern( ontario)? surge$/, 'eastern surge'],
     [/^(gcra|gloucester cumberland( devils)?)$/, 'gcra'],
@@ -618,6 +618,15 @@
         out = { key: `bldg:${name}`, name, pad: `${kind} ${m[3].toUpperCase()}` };
       }
     }
+    // Just a number on the end: "Iroquois Park Sports Centre 5" (Whitby 2027),
+    // "Centre des glaces Gilles-Chabot 2" (building "Iroquois Park Sports
+    // Centre", pad "Pad 5"). One or two digits only, so "Arena 2000" stays a
+    // name, and at least two words before the number, so a bare "Rink 2" or
+    // "Centre 1" isn't taken for a building.
+    if (out.key.startsWith('rink:')) {
+      const m = /^(\S*[a-z]\S*(?:\s+\S+)+?)\s+#?(\d{1,2})$/i.exec(arena.trim());
+      if (m) out = { key: `bldg:${m[1]}`, name: m[1], pad: `Pad ${m[2]}` };
+    }
     buildingCache.set(arena, out);
     return out;
   }
@@ -685,7 +694,7 @@
   // "Highest Ranked Winner of Semi-Final" and "2nd Highest Ranked Winner…"
   // (Burlington) are two different semis, though not which one is which.
   const semiRef = (l) => {
-    const m = /semi\s*-?\s*(\d+)/i.exec(l) || /of game\s*#?\s*(\d+)/i.exec(l);
+    const m = /semi\s*-?\s*(\d+)/i.exec(l) || /semi\s*-?\s*final\s*(\d+)/i.exec(l) || /of game\s*#?\s*(\d+)/i.exec(l);
     if (m) return m[1];
     const r = /(?:(\d+)(?:st|nd|rd|th)\s+)?highest ranked (?:winner|loser)/i.exec(l);
     if (r) return `rank ${r[1] || 1}`;
@@ -694,7 +703,7 @@
   };
   const isSlotName = (n) => {
     const x = String(n ?? '').trim();
-    return !x || x === 'TBD' || /^(home|away)$/i.test(x)
+    return !x || x === 'TBD' || /^(home|away)$/i.test(x) || /^[WL]\.?\s*[SQ]\.?\s*F\.?\s*\d*$/i.test(x)  // "WSF": the job spells it out
       || /^(\d+\s*(st|nd|rd|th)\b|winner|loser|tbd|tba|to be determined|semi|final|pool|group|quarter)/i.test(x)
       || /\b(semi|winner|loser|quarter final|\d+(st|nd|rd|th) (place|ranked))\b|\bfinal$/i.test(x);
   };
@@ -717,6 +726,16 @@
     const places = ls.map((l) => [...l.matchAll(/\b(\d+)(?:st|nd|rd|th)\b/gi)].map((m) => m[1]).join());
     const pools = ls.map((l) => [...l.matchAll(POOL_WORD)].map((m) => m[0].toLowerCase()).join());
     return places.sort().join('|') === '1|2' && pools[0] === pools[1];
+  };
+  // How many semis a division's later games are fed by: "Winner Semi 1" and
+  // "Winner Semi 2" name two; one "Winner Semi" (no number) names one; and a
+  // final with "Winner Semi-Final" on both sides ("WSF vs WSF", Whitby 2027)
+  // is fed by two. Mixed wording (some numbered, some not): -1, unknown.
+  const semisNamed = (fed) => {
+    const refs = fed.flatMap((g) => [g.homeSlot, g.awaySlot].filter((l) => semiKind(l))).map(semiRef);
+    if (refs.every(Boolean)) return new Set(refs).size;
+    if (refs.some(Boolean)) return -1;
+    return Math.max(...fed.map((g) => [g.homeSlot, g.awaySlot].filter((l) => semiKind(l)).length));
   };
   const bracketKey = (g) => `${g.tournament ? `t${g.tournament.aid}` : `l${g.league ? g.league.key : ''}`}|${g.baseDivision}|${poolOf(g)}`;
   function computeBrackets(all) {
@@ -760,9 +779,7 @@
       }
       const firstFed = Math.min(...fed.map((g) => g.start.getTime()));
       const semis = list.filter((g) => !semiKind(g.homeSlot) && !semiKind(g.awaySlot) && g.start.getTime() < firstFed);
-      const labels = fed.flatMap((g) => [g.homeSlot, g.awaySlot].filter((l) => semiKind(l)));
-      const nums = labels.map(semiRef);
-      const expected = nums.every(Boolean) ? new Set(nums).size : nums.some(Boolean) ? -1 : 1;
+      const expected = semisNamed(fed);
       if (expected < 1 || semis.length !== expected) continue;
       if (semis.some((x) => isSlotName(x.home.name) || isSlotName(x.away.name))) continue;  // semi teams not known yet
       for (const x of semis) x.round = 'Semi-final';
@@ -1813,20 +1830,46 @@
   // wording it doesn't understand, games the live-score helper can't look up,
   // a missing time zone, data the GitHub jobs haven't refreshed, missing logos.
   // With probe (default), it also asks the helper for one game per tournament.
-  // Returns { summary, problems, headsUp, tournaments }; nothing is sent anywhere.
+  // Returns { summary, problems, headsUp, tournaments }. It asks GitHub's public
+  // API when each job last ran; nothing about the user is sent anywhere.
   const LOCAL_TEAM = /\b(west ottawa|wora|ottawa|nepean|gloucester|cumberland|gcra|cora|metcalfe|kanata|orl[eé]ans|arnprior|clarence|rockland|kingston|kra|upper ottawa valley|eastern ontario)\b/i;
   const STANDINGS_LABEL = /\b\d+\s*(st|nd|rd|th|er|e|ème)\b|\bplace\b|\bpos\.?\s*\d|\bgroup|\bgroupe|\bpool|\bmeilleure?|\bbest\b|\bpremier|\bdeuxi[eè]me|\bclassement|\bseed/i;
   const PT_REF_LABEL = /\b(winner|loser) of game\s*\w+/i;
+  const GITHUB_REPO = 'trevorsimmonds/ringette-today';  // the check asks GitHub when each job last ran
   window.ringetteTodayCheck = async ({ days = 10, probe = true } = {}) => {
     await load({ force: true });
     const nowMs = Date.now(), until = nowMs + days * DAY;
     const problems = [], headsUp = [], tournaments = [];
     const add = (list, tournament, what, detail) => list.push({ tournament, what, detail });
     const hours = (d) => (d ? (nowMs - d.getTime()) / 3600000 : Infinity);
-    // Data freshness (the jobs run every 15–60 minutes; GitHub sometimes skips runs).
-    if (hours(state.rampUpdatedAt) > 3) add(problems, null, 'RAMP data is stale', `ramp.json last changed ${state.rampUpdatedAt ? fmtAgo(state.rampUpdatedAt) : 'never'}: is the "Update RAMP schedules" job running?`);
-    if (hours(state.ptUpdatedAt) > 3) add(problems, null, 'Quebec tournament data is stale', `planitournoi.json last changed ${state.ptUpdatedAt ? fmtAgo(state.ptUpdatedAt) : 'never'}: is the "Update Quebec tournaments" job running?`);
-    if (hours(state.lerqUpdatedAt) > 30) add(headsUp, null, 'LERQ data is old', `quebec.json last changed ${state.lerqUpdatedAt ? fmtAgo(state.lerqUpdatedAt) : 'never'} (the job runs every 3 hours).`);
+    // Data freshness: when each job last ran successfully, from GitHub's public
+    // API (no token; only the check asks, never the app). The data files'
+    // updatedAt only moves when the data changes, so a quiet week looked stale.
+    // GitHub skips many scheduled runs, so a few hours' gap is only a heads-up.
+    // If GitHub can't be reached: the file dates, as a heads-up only.
+    const JOBS = [
+      { file: 'ramp.yml', name: 'Update RAMP schedules', data: 'ramp.json', at: state.rampUpdatedAt, warn: 3, bad: 12 },
+      { file: 'planitournoi.yml', name: 'Update Quebec tournaments', data: 'planitournoi.json', at: state.ptUpdatedAt, warn: 3, bad: 12 },
+      { file: 'lerq.yml', name: 'Update LERQ schedule', data: 'quebec.json', at: state.lerqUpdatedAt, warn: 30 },
+      { file: 'practices.yml', name: 'Update practices', data: 'practices.json', at: state.practicesUpdatedAt, warn: 6 },
+    ];
+    await Promise.all(JOBS.map(async (j) => {
+      try {
+        const r = await fetch(`https://api.github.com/repos/${GITHUB_REPO}/actions/workflows/${j.file}/runs?status=success&per_page=1`, { cache: 'no-store', headers: { Accept: 'application/vnd.github+json' } });
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        const run = ((await r.json()).workflow_runs || [])[0];
+        j.lastRun = run ? new Date(run.updated_at || run.created_at) : null;
+      } catch (err) { j.apiError = err.message || String(err); }
+    }));
+    for (const j of JOBS) {
+      if (j.apiError) {
+        if (hours(j.at) > j.warn) add(headsUp, null, `Couldn't check the "${j.name}" job`, `GitHub didn't answer (${j.apiError}); ${j.at ? `${j.data} last changed ${fmtAgo(j.at)}, which may just mean nothing changed` : `no date in ${j.data} to go by`}.`);
+        continue;
+      }
+      const h = hours(j.lastRun), when = j.lastRun ? fmtAgo(j.lastRun) : 'never';
+      if (j.bad && h > j.bad) add(problems, null, `"${j.name}" job isn't running`, `Last successful run ${when}: check the job's runs on GitHub (failures, or GitHub skipping its schedule).`);
+      else if (h > j.warn) add(headsUp, null, `"${j.name}" job ran a while ago`, `Last successful run ${when}. GitHub often skips scheduled runs; worth a look if it keeps growing.`);
+    }
     for (const [aid, games] of state.tourGames) {
       const pt = String(aid).startsWith('pt');
       const meta = pt ? state.ptTournaments.find((t) => `pt${t.id}` === String(aid)) : state.tournaments.find((t) => t.aid === aid);
@@ -1887,8 +1930,7 @@
           if (!fed.length) continue;
           const firstFed = Math.min(...fed.map((g) => g.start.getTime()));
           const before = inPool.filter((g) => !semiKind(g.homeSlot) && !semiKind(g.awaySlot) && g.start.getTime() < firstFed);
-          const refs = fed.flatMap((g) => [g.homeSlot, g.awaySlot].filter((l) => semiKind(l))).map(semiRef);
-          const expected = refs.every(Boolean) ? new Set(refs).size : refs.some(Boolean) ? -1 : 1;
+          const expected = semisNamed(fed);
           if (expected !== before.length) add(problems, name, 'Semi-finals don\'t line up', `${div}${pool ? ` (${pool})` : ''}: the final names ${expected < 1 ? 'its semis in mixed wording' : `${expected} semi-final(s)`} but the app finds ${before.length} playoff game(s) before it, so it can't show possible finals.`);
         }
       }

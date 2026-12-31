@@ -6,7 +6,7 @@ import { readFile, writeFile, mkdtemp, mkdir, copyFile, readdir } from 'node:fs/
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { parseIcs, parseMenu, seasonOf, withIds, isSlot, parseLiveScore, addLiveScores, parseGameTeams, fillPlayoffTeams, splitVs } from '../scripts/fetch-ramp.mjs';
+import { parseIcs, parseMenu, seasonOf, withIds, isSlot, slotLabel, parseLiveScore, addLiveScores, parseGameTeams, fillPlayoffTeams, splitVs } from '../scripts/fetch-ramp.mjs';
 
 const dir = new URL('./ramp/', import.meta.url).pathname;
 const script = new URL('../scripts/fetch-ramp.mjs', import.meta.url).pathname;
@@ -26,6 +26,15 @@ const g557 = ics.find((g) => g.gid === 2040557);
 check(g557 && g557.score && g557.score.home === 1 && g557.score.away === 7, 'calendar: score is home - away (McWaters 1, Gorham 7)');
 const resched = ics.find((g) => g.gid === 2072875);
 check(resched && !resched.score && resched.notes === 'Rescheduled from 29-Nov-2026', 'calendar: unplayed game has no score; notes kept');
+
+// "WSF vs WSF" finals (Whitby and Cambridge 2027): RAMP's shorthand for "winner of a semi-final".
+const wsf = parseIcs(['BEGIN:VCALENDAR', 'BEGIN:VEVENT', 'DTSTART;TZID=America/Toronto:20270110T133000', 'DTEND;TZID=America/Toronto:20270110T143000',
+  'LOCATION:Iroquois Park Sports Centre 5\\, 500 Victoria St W\\, Whitby', 'SUMMARY:Whitby Ringette Tournament: U19B: WSF vs WSF', 'UID:tournamentgame-2167170', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n'));
+check(wsf.length === 1 && wsf[0].home === 'Winner Semi-Final' && wsf[0].away === 'Winner Semi-Final', '"WSF vs WSF" read as Winner Semi-Final on both sides');
+check(isSlot('WSF') && isSlot('Winner Semi-Final') && !isSlot('Whitby U19B') && slotLabel('LSF') === 'Loser Semi-Final' && slotLabel('WSF2') === 'Winner Semi-Final 2' && slotLabel('WSFX') === 'WSFX', 'WSF/LSF/WQF are placeholders, other names untouched');
+await fillPlayoffTeams(wsf, 'https://example.invalid', 'America/Toronto', Date.parse('2026-12-31T12:00:00Z'), async () => { throw Object.assign(new Error('no'), { unavailable: true }); });
+check(wsf[0].homeSlot === 'Winner Semi-Final' && wsf[0].awaySlot === 'Winner Semi-Final', 'WSF final keeps its labels as homeSlot/awaySlot (the app reads the bracket from them)');
+check(!withIds(wsf, { teams: [], titles: new Map() }, 3190, 15174).unmatched.length, 'WSF not reported as a team name missing from the menu');
 
 // Menus
 const menu = parseMenu(await read('ncrrl.com_'), 1648);

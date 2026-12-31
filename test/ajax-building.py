@@ -27,10 +27,11 @@ async def main():
         r = await pg.evaluate("ringetteTodayCheck({ probe: false })")
         flagged = [x for x in r['problems'] if x['what'] == 'Pads not grouped']
         check(not flagged, f'Thursday check: no ungrouped pads with the real data {[x["detail"][:80] for x in flagged]}')
-        # A naming the app doesn't know ("Don Beer #1", "#2", "#3") gets flagged.
+        # A naming the app doesn't know ("Don Beer A", "B", "C") gets flagged. ("Don Beer #1"
+        # used to be the example, but a trailing number is now read as a pad.)
         import json, re
         data = open('ramp.json').read()
-        data = re.sub(r'Don Beer Arena (\d)', r'Don Beer #\1', data)
+        data = re.sub(r'Don Beer Arena (\d)', lambda m: 'Don Beer ' + 'ABC'[int(m[1]) - 1], data)
         ctx2 = await b.new_context(timezone_id='America/Toronto')
         async def route(rt):
             u = rt.request.url
@@ -44,7 +45,7 @@ async def main():
         r = await pg2.evaluate("ringetteTodayCheck({ probe: false })")
         flagged = [x for x in r['problems'] if x['what'] == 'Pads not grouped']
         print('   ', [x['detail'][:120] for x in flagged])
-        check(len(flagged) == 1 and 'Don Beer #1' in flagged[0]['detail'] and 'Ajax' in flagged[0]['tournament'], 'Thursday check: flags "Don Beer #1/#2/#3" as pads not grouped')
+        check(len(flagged) == 1 and 'Don Beer A' in flagged[0]['detail'] and 'Ajax' in flagged[0]['tournament'], 'Thursday check: flags "Don Beer A/B/C" as pads not grouped')
         check(not errs, 'no page errors')
         print('All checks passed' if not bad else f'{bad} check(s) failed')
         await b.close(); sys.exit(1 if bad else 0)
